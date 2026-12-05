@@ -37,7 +37,7 @@
     },
     "standardOfProof": [
       [
-        "Every test is read against the investigation's standard of proof: Pass from 65 per cent and Fail to 35 per cent, with Inconclusive between, unless you change it. A new investigation records the default set at Settings > Method and wording > Standard of proof, and its Details tab shows and changes its own. Leave it as it is for this walkthrough."
+        "The standard of proof is the line from which a Pass is stated: Pass from 65 per cent, unless you change it. You still answer Pass or Fail yourself. A new investigation records the default set at Settings > Method and wording > Standard of proof, and its Details tab shows and changes its own. Leave it as it is for this walkthrough."
       ]
     ],
     "lookFirst": [
@@ -217,24 +217,24 @@
       "where": [
         "Timeline tab",
         "+ Event",
-        "Date, Time, Event",
+        "Time, Date, What happened",
         "Done"
       ],
       "body": [
         [
-          "Press + Event. The card opens with today's date filled in and the Event left blank; fill both in. Write the Event in one short sentence, ",
-          {
-            "enter": "FL-3 reverses onto delivery driver's foot at Dock 2"
-          },
-          ", then its Date and Time. The timeline is kept in UTC, so use the UTC time from the notification and leave Source on UTC: ",
-          {
-            "enter": "13/04/2026"
-          },
-          " and ",
+          "Press + Event. The card opens on the occurrence date with the Time box empty and the cursor in it. The timeline is kept in UTC, so type the UTC time from the notification, check its Date and leave Clock the time was read from on UTC: ",
           {
             "enter": "21:40"
           },
-          ". Leave the rest of the card for now, including Duration (an event can later be given a duration that ends at a later event), and press Done."
+          " and ",
+          {
+            "enter": "13/04/2026"
+          },
+          ". Then write What happened in one short sentence, ",
+          {
+            "enter": "FL-3 reverses onto delivery driver's foot at Dock 2"
+          },
+          ". Leave the rest of the card for now, including the folds below it (Time to another event can later draw the time to a later event), and press Done."
         ],
         [
           "Building the sequence before the map is the method's order: a factor is easier to judge once you know when it sat."
@@ -245,8 +245,8 @@
           "id": "gs-timeline-event",
           "src": "guide-images/gs-timeline-event.png",
           "file": "gs-timeline-event.png",
-          "alt": "The Timeline event card with the Event line reading FL-3 reverses onto delivery driver's foot at Dock 2, Date 13/04/2026, Time 21:40:00 with Source UTC and Accuracy To the minute, and the UTC reading beneath.",
-          "caption": "Only the Event and its time are needed to start.",
+          "alt": "The Timeline event card with What happened reading FL-3 reverses onto delivery driver's foot at Dock 2, Date 13/04/2026, Time 21:40 with Clock the time was read from on UTC, and the read-back line under them with Known at its right.",
+          "caption": "Only What happened and its time are needed to start.",
           "displayWidth": 760
         }
       ],
@@ -275,21 +275,21 @@
           "."
         ],
         [
-          "Its Existence is established through evidence like any other object's. Under Record the evidence - test Existence, leave the box on Conclusive and write what the evidence shows: ",
+          "Its Existence is established through evidence like any other object's. Under 1 Existence, press + Add the first point for or against and write what the evidence shows: ",
           {
             "enter": "The incident notification records FL-3 reversing out of trailer bay 2 and running over the driver's left foot at 07:40 local. The driver's account describes the same."
           },
-          " Move the slider to 100 per cent and, in the line beneath it, say why: ",
+          " Then answer Standard of proof met? with Pass, move the slider to 100 per cent, where it reads stated plainly, and, in the Evaluation box, say why: ",
           {
             "enter": "The depot's own report, made the same morning, and the driver's account agree."
           }
         ],
         [
-          "A second step, Prove the significance, opens once Existence passes. Write why the occurrence matters: ",
+          "A second step, Prove the significance, opens once Existence has passed. Write why the occurrence matters: ",
           {
             "enter": "A pedestrian was struck by a moving forklift. The injury was bruising, but the same contact could have crushed the foot."
           },
-          " Then Save."
+          " Then Save and close."
         ]
       ],
       "figures": [
@@ -297,14 +297,14 @@
           "id": "gs-critical-event",
           "src": "guide-images/gs-critical-event.png",
           "file": "gs-critical-event.png",
-          "alt": "The critical event's form, headed Critical Event: the Title, the Existence evidence, the slider at 100 per cent reading virtually certain with a Pass, the note beneath, and Proof of significance filled in.",
+          "alt": "The critical event's form, headed Critical event: the Title, 1 Existence marked PASS with its one point, the Evaluation, Pass chosen with the slider at 100 per cent reading stated plainly, and Prove the significance filled in.",
           "caption": "The critical event's Existence, recorded from the evidence like any other object's.",
           "displayWidth": 990
         }
       ],
       "see": [
         [
-          "A rounded object in the Occurrence Events lane carrying your title, its form headed Critical Event, and Pass beside the Existence question."
+          "A rounded object in the Occurrence Events lane carrying your title, its form headed Critical event, and Pass beside Standard of proof met?"
         ]
       ],
       "number": 5
@@ -317,7 +317,7 @@
         "click in Local Conditions",
         "double-click it",
         "Title",
-        "Hypothesising an event or condition that"
+        "Kind"
       ],
       "body": [
         [
@@ -331,7 +331,7 @@
           ". \"Forklift safety\" or \"communication issue\" cannot be tested."
         ],
         [
-          "Then choose under Hypothesising an event or condition that. Increased risk is right here. Decreased risk is for something that helped, such as a defence that worked, and Neutral for context that bears on risk neither way. This choice, with the test results, decides what the object is classified as."
+          "Then choose its Kind. Safety factor (increased risk) is right here, and it is the kind that is tested for Influence. Reduced risk is for something that helped, such as a defence that worked, and Factor (explains what happened) for context that bears on risk neither way. This choice, with the test results, decides which tests the object is asked and what it is classified as."
         ]
       ],
       "figures": [
@@ -339,14 +339,14 @@
           "id": "gs-factor",
           "src": "guide-images/gs-factor.png",
           "file": "gs-factor.png",
-          "alt": "The top of the object form: the Title reading FL-3 in service with its reversing beeper not working, and Hypothesising an event or condition that with Increased risk selected.",
-          "caption": "Title and risk direction at the top of the object form.",
+          "alt": "The top of the object form: the Title reading FL-3 in service with its reversing beeper not working, and Kind with Safety factor (increased risk) chosen.",
+          "caption": "Title and Kind at the top of the object form.",
           "displayWidth": 990
         }
       ],
       "see": [
         [
-          "The object in Local Conditions with its title, and its form showing Increased risk selected."
+          "The object in Local Conditions with its title, and its form showing Safety factor (increased risk) selected as its Kind."
         ]
       ],
       "number": 6
@@ -356,43 +356,47 @@
       "title": "Test it: Existence, then Influence, then Importance only if needed",
       "where": [
         "Object form",
-        "Record the evidence - test Existence",
-        "Conclusive or Argument",
+        "1 Existence",
+        "+ Add a point",
+        "Pass",
         "the slider"
       ],
       "body": [
         [
-          "The form asks up to three questions, each appearing only when the one before it calls for it."
+          "The form asks up to three questions, each asked only when the one before it calls for it. Each is answered Pass or Fail by you, and nothing decides it for you."
         ],
         [
-          "Existence first: did this event or condition actually exist or occur? The pre-start check says so in writing. Leave it Conclusive and write what the evidence shows: ",
+          "Existence first: did this event or condition actually exist or occur? The pre-start check says so in writing. Press + Add the first point for or against and write what the evidence shows: ",
           {
             "enter": "The pre-start check at 06:52 records the reversing beeper as not working, reported to the shift supervisor. The notification has FL-3 working at Dock 2 at 07:40."
           },
-          " Set the slider to 100 per cent and note why: ",
+          " Press Pass beside Standard of proof met?, set the slider that appears to 100 per cent, where it reads stated plainly, and note why in the Evaluation box: ",
           {
             "enter": "The operator's own record, made that morning."
           }
         ],
         [
-          "Influence follows a Pass: did it influence this occurrence? Here the evidence cuts both ways, so choose Argument beside Test Influence and the box splits in two. Under Evidence for influence: ",
+          "Influence follows a Pass: did it influence this occurrence? Here the evidence cuts both ways, so add one point for: ",
           {
             "enter": "The driver heard no beeping, and was walking behind a forklift that was reversing."
           },
-          " Under Evidence against influence: ",
+          " Then add a point, press its rating bubble, which reads supports, and choose opposes, which makes it a point against: ",
           {
             "enter": "The dock was busy and the roller door was running, so a working beeper might not have been heard."
           },
-          " Set the slider to 90 per cent, which reads as very likely, and say in Reasoning for this test, beneath it, why one side carried it: ",
+          " Press Pass, set the slider to 90 per cent, which reads as very likely, and say in the Evaluation box why one side carried it: ",
           {
             "enter": "A working beeper would very likely have warned him; the noise does not outweigh his account."
           }
         ],
         [
-          "A Pass on Influence makes an increased-risk object a contributing factor, and testing is done. Had Influence failed, the last question, Importance, would appear: is it important enough to address anyway? Where the evidence is not there yet, press Insufficient evidence rather than guessing."
+          "The Influence block says No arrow leaves this object yet: the answer you give here goes onto the first arrow you draw from the factor, in step 9."
         ],
         [
-          "At or above Pass from (65 per cent by default) a test reads Pass; at or below Fail to (35 per cent by default) it reads Fail; in between, Inconclusive. The exported tables print each box as numbered points (F1, F2 for, A1, A2 against) and Reasoning for this test as Reasoning, so write all three for a reader who has only the tables."
+          "A Pass on Influence makes a safety factor a contributing factor, and testing is done. Had you pressed Fail, a contribution would not have been shown, and the last question, Important to report?, would appear. Where you are not ready to answer, leave both buttons alone: the test reads To be assessed and nothing from it goes to the report."
+        ],
+        [
+          "The standard of proof is one line (Pass from 65 per cent by default): the slider starts there after a Pass and runs to 100. A Fail has no percentage and no probability word. The exported tables print the points (F1, F2 for, A1, A2 against) with their ratings, and the Evaluation under them, so write both for a reader who has only the tables."
         ]
       ],
       "figures": [
@@ -400,14 +404,14 @@
           "id": "gs-test",
           "src": "guide-images/gs-test.png",
           "file": "gs-test.png",
-          "alt": "The two tests on the factor's form. Existence in Conclusive mode with its summary, the slider at 100 per cent and a Pass. Influence in Argument mode with Evidence for influence and Evidence against influence side by side, the slider at 90 per cent reading very likely, and a Pass.",
-          "caption": "Existence and Influence both passed. What you write in Reasoning for this test, under each slider, is what the tables print as Reasoning.",
+          "alt": "The two tests on the factor's form. Existence with one point for, rated supports, its Evaluation, and Pass with the slider at 100 per cent reading stated plainly. Influence with the line saying no arrow leaves the object yet, point F1 rated supports and point A1 rated opposes, its Evaluation, and Pass with the slider at 90 per cent reading very likely.",
+          "caption": "Existence and Influence both passed. What you write in the Evaluation box is what the tables print under the points.",
           "displayWidth": 613
         }
       ],
       "see": [
         [
-          "Pass beside each question, and the heading of the form naming the classification: Contributing Safety Factor."
+          "Pass beside each question, and the heading of the form naming the classification: Contributing factor."
         ]
       ],
       "number": 7
@@ -422,7 +426,7 @@
       ],
       "body": [
         [
-          "The right-hand column of the form ends with Supporting material. Press Link evidence…: the form steps aside, kept as you left it, and the Evidence tab opens with a banner naming the object. Click FL-3 pre-start check, 14/04/2026 and Delivery driver's written account to pick them, then press Link 2 items in the banner. The form comes back with both added, still to be saved. Pasting or dropping straight into this panel also works, and captures and links in one step. Save."
+          "The right-hand column of the form ends with Supporting material. Press Link evidence…: the form steps aside, kept as you left it, and the Evidence tab opens with a banner naming the object. Click FL-3 pre-start check, 14/04/2026 and Delivery driver's written account to pick them, then press Link 2 items in the banner. The form comes back with both added, still to be saved. Pasting or dropping straight into this panel also works, and captures and links in one step. Save and close."
         ],
         [
           "Then open the critical event and link Incident notification DEP-0412 to it the same way, so its Existence rests on the item it cites."
@@ -457,6 +461,9 @@
       "body": [
         [
           "Hover the factor, drag from one of the small ports on its edge and drop on the critical event. Every arrow is a claim that one thing led to another: if you cannot say in one sentence how the source led to the target, the arrow is not ready to draw."
+        ],
+        [
+          "Double-click the arrow and the factor's form opens on it, with Arrow to followed by the critical event's title under the Influence banner."
         ]
       ],
       "figures": [
@@ -464,14 +471,14 @@
           "id": "gs-arrow",
           "src": "guide-images/gs-arrow.png",
           "file": "gs-arrow.png",
-          "alt": "The AcciMap with the factor FL-3 in service with its reversing beeper not working in Local Conditions and a solid green arrow running down to the critical event Forklift FL-3 ran over the delivery driver's foot in Occurrence Events. Each object has an amber dot in its corner.",
-          "caption": "Solid green: the arrow's source has passed Influence.",
+          "alt": "The AcciMap with the factor FL-3 in service with its reversing beeper not working in Local Conditions and a grey dashed arrow running down to the critical event Forklift FL-3 ran over the delivery driver's foot in Occurrence Events. Each object has an amber dot in its corner.",
+          "caption": "Dashed and grey until the factor is finalised; heavy, solid and green after.",
           "displayWidth": 1049
         }
       ],
       "see": [
         [
-          "An arrow from the factor to the critical event, solid green because the factor has passed Influence. An arrow from an object whose Influence is still open stays grey and dashed."
+          "An arrow from the factor to the critical event. The Influence answer you gave the factor went onto this arrow, its first. The arrow is dashed and grey until you finalise the factor in the next step, then heavy, solid and green. An arrow from an object that is not yet finalised is grey and dashed, and one from an object whose Influence did not pass is pale, thin and dotted."
         ]
       ],
       "number": 9
@@ -482,11 +489,11 @@
       "where": [
         "Object form",
         "Finalise",
-        "Close"
+        "Save and close"
       ],
       "body": [
         [
-          "When the tests and the evidence are settled, press Finalise at the foot of the form, which saves any unsaved edits in the form along with the lock, then Close. Do the same for the critical event. If new evidence arrives later, press Re-open and work the tests again."
+          "When the tests and the evidence are settled, the strip at the foot of the form reads Ready to finalise. Press Finalise there, which saves any unsaved edits in the form along with the lock, then Save and close. Until then the strip says what is still to do. Do the same for the critical event. If new evidence arrives later, press Re-open and work the tests again."
         ]
       ],
       "figures": [
@@ -495,13 +502,13 @@
           "src": "guide-images/gs-finalised.png",
           "file": "gs-finalised.png",
           "alt": "The same two objects and arrow, with the dot in each object's corner now green.",
-          "caption": "Finalised: the corner dots turn from amber to green.",
+          "caption": "Finalised: the corner dots turn from amber to green, and the arrow turns green with them.",
           "displayWidth": 1049
         }
       ],
       "see": [
         [
-          "The small dot in each object's corner turns from amber to green, and the Objects tile on the Dashboard reads 2 / 2."
+          "The small dot in each object's corner turns from amber to green, and the AcciMap objects tile on the Dashboard reads 2 / 2."
         ]
       ],
       "number": 10
@@ -518,7 +525,7 @@
       ],
       "body": [
         [
-          "Because this occurrence is invented, first open the Details tab and tick Fictional case under Report labelling, so every export carries the fictional-case label."
+          "Because this occurrence is invented, first open the Details tab and tick Fictional case at the top of the form, so every export carries the fictional-case label."
         ],
         [
           "Choose File, Export…, tick Evidence and Argument Tables (.docx) under Word documents and press Export selected. The tables, the images and the report-drafting collation are all yours at Free. A timestamped snapshot of the investigation, an ",
