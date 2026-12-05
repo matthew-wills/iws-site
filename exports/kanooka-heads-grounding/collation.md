@@ -1,10 +1,10 @@
 # Investigation collation: Grounding on Boolarong Bank, Merrandi Channel, Kanooka Heads (Fictional case study for training. Not a real investigation.)
 
-Purpose: this is a structured collation of a safety investigation built with the E/I/I method (Existence / Influence / Importance), for drafting the investigation report. Categories were assigned by testing, not assumption: contributing safety factors passed Existence and Influence; other risk factors failed Influence but passed Importance; excluded hypotheses failed testing and are retained as part of the investigative record. A test marked Inconclusive is NOT a finding and must never be reported as one, but it must still be reported. The investigation examined the matter and could not settle it, and the report says so plainly: what the evidence did and did not support, the argument on each side where one was recorded, why it could not be resolved, and what would be needed to resolve it. Any test note below carries the investigator's own explanation and is the basis for that discussion. Passing over an unresolved matter in silence is a worse error than reporting it as unresolved. Ground every statement in the material below; do not invent facts.
+Purpose: this is a structured collation of a safety investigation built with the E/I/I method (Existence / Influence / Importance), for drafting the investigation report. Categories were assigned by testing, not assumption: contributing safety factors passed Existence and Influence; other risk factors failed Influence but passed Importance; excluded hypotheses failed testing and are retained as part of the investigative record. A matter that could not be determined is NOT a finding and must still be reported. The investigation examined the matter and could not settle it, and the report says so plainly: what the evidence did and did not support, the argument on each side where one was recorded, why it could not be resolved, and what would be needed to resolve it. Any test note below carries the investigator's own explanation and is the basis for that discussion. Passing over an unresolved matter in silence is a worse error than reporting it as unresolved. Ground every statement in the material below; do not invent facts.
 
-Standard of proof: Likely or probable (Pass from 65%, Fail to 35%).
+Standard of proof: "Likely or probable", under which a proposition is taken as established where the evidence makes it likely or higher.
 
-Generated: 2026-11-15T17:49:50.692Z
+Generated: 2026-12-05T12:07:05.848Z
 
 ## Sources requested for this section that are empty
 
@@ -19,7 +19,7 @@ naming what is missing, and draft the rest from what IS here.
 
 ### Grounding on Boolarong Bank with 38 passengers embarked
 - Lane: Occurrence Events
-- Tests: Existence Pass - virtually certain / Influence Not tested / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Not tested / Importance Not tested
 - Finalised: yes
 - Evidence: MV Tarrakin Star, a 24.4 m aluminium catamaran passenger ferry certificated for 96 passengers, made contact with Boolarong Bank at 6.8 kt over the ground at 18:12:04 local on 07/07/2026 while inbound on service TF18, and came to rest within 11 m, heeled 4 degrees to starboard, 74 m west of the charted centreline of the Merrandi Channel and 54 m outside the dredged channel, on a falling tide in darkness. 38 passengers, a master, a deckhand and a kiosk attendant were on board. Furrows consistent with the starboard hull and skeg run 11 m from the point of first contact on a heading of 197 degrees.
 - Significance: Substantial damage: starboard hull bottom plating set up over 4.1 m with a 180 mm split in way of the No. 2 void and progressive flooding of that void to approximately 260 mm by the time the vessel refloated; starboard propeller blades bent and the shaft bent 1.4 mm; starboard rudder stock distorted 3 degrees; starboard skeg torn away. Nil serious injuries; one passenger reported a grazed shin and two were treated at the wharf for distress. All 38 passengers were transferred ashore by the port workboat by 19:26. The vessel refloated on the tide at 00:20 and was withdrawn from service. The Merrandi Channel was closed to commercial traffic for 19 hours. The vessel came to rest where the bed is 0.50 m below chart datum; 30 m further west the bed is 0.35 m higher again, and there it would have taken the ground harder and taken a larger list.
@@ -137,9 +137,9 @@ naming what is missing, and draft the rest from what IS here.
     point of first contact on a heading of 197 degrees.
   ```
 
-## Causal chains (objects that passed Influence only)
+## Causal chains (objects that passed Influence, and established factors that explain what happened)
 
-One line per object that passed Influence and leads, through other such objects, to the critical event, naming what its arrows lead to. Read the lines in order to follow a chain. An object that failed Influence, was inconclusive at it, was not yet tested at it, or was excluded is in none of these chains, and neither is a positive event; each object considered and not found contributing is listed under its own heading with the safety factors.
+One line per object that leads, through other such objects, to the critical event, naming what its arrows lead to: a safety factor that passed Influence, or an established factor that only explains what happened. Read the lines in order to follow a chain. A safety factor not shown to have contributed or not yet tested at Influence, an unsupported hypothesis and a positive event are in none of these chains. Each object considered and not found contributing is listed under its own heading with the safety factors.
 
 - Clearing of the beacon's sightline deferred unfunded for three works rounds -> No. 4 beacon screened by mangroves from the channel, 0.84 to 0.34 nm
 - Defect procedure never requires a fault that cleared itself to be recorded -> Chart plotter display froze during the channel transit and did not recover
@@ -156,7 +156,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Clearing of the beacon's sightline deferred unfunded for three works rounds
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - very likely / Importance Not tested
 - Note on Existence: Documented in the Authority's own register and measured on site.
 - Note on Influence: The step from the deferral to the screening is arithmetic on the Authority's own figures: funded in 2023, the canopy stands about 0.7 m below the lantern on 07/07/2026 rather than 1.6 m above it. The 10% allows that the growth may not have been even over the seven years, since the register gives two measurements and the work order's description and nothing in between.
 - Finalised: yes
@@ -221,7 +221,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Last service moved into darkness without reopening the daylight-only risk assessment
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: Both documents are current controlled copies and neither is in dispute: RRA-07 issue 2 carries the daylight restriction and names the approver, and CHG-2026-014 carries the approval, the 'timetable change only' assessment and the 'No' against route risk assessment review. There is no issue 3 and no night passage plan. What the Operations Manager understood the restriction to mean goes to why the change was approved that way, not to whether it was, and that uncertainty is carried under Influence.
 - Note on Influence: Argued. Accepted at 85%: the restriction names the plan, so a review that read it could not have ended without one, and a night plan written for this channel is the document most likely to say what to do when the primary fix is lost. The Against goes to how good that plan would have been, not to whether there would have been one.
 - Finalised: yes
@@ -313,7 +313,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### No night passage plan or hold point for loss of the primary fix
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - very likely / Importance Not tested
 - Note on Existence: The manual text and the appendix are documentary, and the absence of a night plan was confirmed by the operator.
 - Note on Influence: The master had 114 seconds between the freeze and crossing the channel edge, and a crash stop begun before about 18:11:40 would still have stopped the vessel short of the contact point, on flat water with no other traffic. A named hold point would have applied throughout. The 10% allows that a master who did not think of stopping unprompted might not have applied a written rule under the same pressure.
 - Finalised: yes
@@ -400,7 +400,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Defect procedure never requires a fault that cleared itself to be recorded
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: The manual text is documentary: no provision in OPS-9 requires a fault that has cleared itself to be recorded, and both masters read it that way without being asked.
 - Note on Influence: Argued. Accepted at 75%: a year of recorded freezes on the vessel's primary means of position fixing is unlikely to have gone to nobody, and a single bench test was enough to name the fix. The Against goes to how quickly, which the record cannot answer, and the report should carry both.
 - Finalised: yes
@@ -460,9 +460,9 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Aids code set no notice or availability duty for beacons off declared channels
 - Lane: External Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The code's text and the channel's status are documentary and not in dispute.
-- Note on Influence: Argued and failed at 30%. The evidence does not leave the question open: each mechanism the code withholds runs into a fact the record settles against it. What remains is that nobody using the channel was ever told anything about its aids, which is an Importance question.
+- Note on Influence: Argued and failed. The evidence does not leave the question open: each mechanism the code withholds runs into a fact the record settles against it. What remains is that nobody using the channel was ever told anything about its aids, which is an Importance question.
 - Note on Importance: A standing gap in what the users of an undeclared channel are told, which the Authority can close by its own practice whatever the code requires.
 - Finalised: yes
 - Evidence: WAN-2 section 4.2 applies an availability target of 99.0 per cent, an obligation to record availability, and an obligation to notify a change of character, position or range by notice to mariners, only where an aid stands on a declared shipping channel. The Merrandi Channel is not one, so section 4.3 applies instead and requires only that the responsible authority can demonstrate an inspection interval it has set itself. Neither 4.3 nor the services agreement that sets that interval asks for availability to be recorded or for any user of the channel to be told of a defect, a deferral or a change. Section 4.1, which requires every aid to be maintained so that it performs the function for which it was established, has no channel threshold and is not part of this proposition.
@@ -577,9 +577,9 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Beacon's range halved by solar conversion with no notice to channel users
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The conversion, the lantern rating, the hydrographic lodgement and the absence of any local notice are all documentary, and the range was measured independently.
-- Note on Influence: Argued and failed at 20%. The one mechanism left is the light's conspicuity against the floodlights in the seconds after it cleared the islet, which is the floodlight object's question and stays unresolved there; this object adds nothing to it that the record can carry.
+- Note on Influence: Argued and failed. The one mechanism left is the light's conspicuity against the floodlights in the seconds after it cleared the islet, which is the floodlight object's question and stays unresolved there; this object adds nothing to it that the record can carry.
 - Note on Importance: A change to an aid that reached no user of the channel; answered in part by LNM-2026-14 and the release of the register (sa-3).
 - Finalised: yes
 - Evidence: The No. 4 beacon was converted from a mains supply to a solar lantern in 11/2025 under the Council's waterways energy programme. The replacement lantern is rated at a nominal 3 nautical miles against the 6 of the lantern it replaced; the character, Fl G 2.5s, did not change. A notification was lodged with the hydrographic service on 04/02/2026 and the chart correction was still pending on 07/07/2026. No local notice to mariners was issued and no operator using the channel was informed. The investigator's measurement from the port workboat on 18/07/2026 gives a luminous range of 2.6 nm. Tarrakin Ferries' passage plan appendix, issue 2 and current, records the No. 4 beacon at 6 M.
@@ -676,9 +676,9 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Darkness transit rostered to close a split duty within 20 minutes of the spread limit
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The roster, the duty record and the operator's limits are documentary.
-- Note on Influence: Argued and failed at 25%. Failed on the evidence, not dismissed: the roster's only path to this occurrence runs through a fatigue the record does not establish.
+- Note on Influence: Argued and failed on the evidence, not dismissed: the roster's only path to this occurrence runs through a fatigue the record does not establish.
 - Note on Importance: A standing exposure built into the winter roster rather than a one-day event; it recurs on every darkness transit of the timetable.
 - Finalised: yes
 - Evidence: In the winter timetable TF18 closes the afternoon half of a split duty, 05:40 to 08:40 and 13:00 to 19:20, worked by the master on that line on every day of a 12 days on, 2 days off tour. That is 9 hours 20 minutes of duty across a 13 hour 40 minute spread, against the operator's limits of 10 hours of duty and 14 hours of spread, so the darkness transit falls in the last hour and a quarter of a spread that ends 20 minutes inside the limit, on days nine to twelve of the tour as on the rest. No relief master is rostered; a master who reports unfit is covered by extending another master's tour. On 07/07/2026 the master was on day nine, and had made 26 of the 30 darkness transits before it.
@@ -727,7 +727,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Forward saloon lifejacket locker blocked by a 2019 counter fitted without re-survey
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - very likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: Measured on the vessel, with the refit notice and the 2011 approved arrangement on file.
 - Note on Influence: The vessel grounded with the locker where it was and would have grounded with it anywhere. All 38 passengers were in lifejackets within about eight minutes and ashore within 74. There is no path by which this affected the grounding or its outcome.
 - Note on Importance: A degraded escape defence still in place, created by a refit that triggered no re-survey; whether it is fleet-wide waits on the operator's and the regulator's answers.
@@ -762,7 +762,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### No. 4 beacon screened by mangroves from the channel, 0.84 to 0.34 nm
 - Lane: Local Conditions
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: Measured on site from the inbound track at the same time of night, and recorded in the Authority's own register for nearly three years. Eleven days is no reason to doubt a mangrove canopy. The doubt the measurement does carry is geometric, because the vessel was west of the inbound track, and that goes to Influence.
 - Note on Influence: Argued. Accepted at 85%: the turn was made at the plotter, but it was held and went unnoticed because the one reference that would have shown it was screened over the minute and a half that mattered. The 37 seconds are the floodlight object's question and do not undo the screening before them.
 - Finalised: yes
@@ -770,7 +770,7 @@ One line per object that passed Influence and leads, through other such objects,
 - Evidence for influence: With the plotter frozen the beacon was the only means of fixing left, and it was screened while the new heading was held. The bridge audio has 'Right. Where's four' at 18:08:31 and 'There's four' at 18:10:02, 91 seconds apart; the vessel was 0.47 nm north of the beacon when he began looking, crossed the channel's western edge at about 0.40 nm, inside the screened arc, and was 0.25 nm north when he called it. Seen on the starboard bow where it belongs, the light would have shown the vessel drawing west within a minute of the turn, while it was still in the channel.
 - Evidence against influence: The heading change began at 18:07:06, while the master was at the frozen plotter and before he started looking for the beacon, so the beacon's absence cannot have caused the turn, only its going unnoticed. The light was also clear of the islet for at least the last 37 seconds of the search before he called it (0.34 nm at about 18:09:25, called at 0.25 nm), and for longer from the vessel's own track west of the inbound one, so for part of the search there was something to see and it was not seen.
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                   about twenty five minutes across to the town wharf tonight.
@@ -895,7 +895,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Chart plotter display froze during the channel transit and did not recover
 - Lane: Local Conditions
-- Tests: Existence Pass - virtually certain / Influence Pass - extremely likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - extremely likely / Importance Not tested
 - Note on Existence: Three independent records place the freeze at 18:07:06 and none of them is contradicted: the unit's own event log, the bridge audio to the second, and the master's account. That the 46 hour bench test could not reproduce the fault and found no physical defect goes to what caused the freeze, which is a question for the firmware and the maintenance chain, not to whether the display froze during the transit. The doubt was carried here until 04/10/2026 and has been moved to where it belongs.
 - Note on Influence: The vessel held the centreline while the plotter worked. The heading change began at the second of the freeze, while the master was at the screen, and his search for the beacon began 85 seconds after it, with no position fix of any kind in between.
 - Finalised: yes
@@ -926,7 +926,7 @@ One line per object that passed Influence and leads, through other such objects,
   11/2024, which had not been applied to this unit.
   ```
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                   about twenty five minutes across to the town wharf tonight.
@@ -999,7 +999,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Heading eased five degrees to starboard without a decision to turn
 - Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Pass - virtually certain / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - stated plainly (state it as fact, with no probability word) / Importance Not tested
 - Note on Existence: The recorded heading, rate of turn and rudder angle, and the master's own account, agree.
 - Note on Influence: With no current and no wind effect at that state of tide, the westing that took the vessel out of the dredged channel is this heading change and nothing else.
 - Finalised: yes
@@ -1067,7 +1067,7 @@ One line per object that passed Influence and leads, through other such objects,
   is developing at the moment of contact but had not reached full.
   ```
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                   about twenty five minutes across to the town wharf tonight.
@@ -1140,7 +1140,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Transit continued at eight knots from the plotter freeze until the shallow alarm
 - Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Pass - extremely likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - extremely likely / Importance Not tested
 - Note on Existence: Recorded track, the engine recorder, the recorded audio and the master's own account agree.
 - Note on Influence: The vessel crossed the channel's western edge 114 seconds after the freeze, and a crash stop begun at any point before about 18:11:40 stops it short of the contact point. A stop in the first 114 seconds leaves it in the channel; a stop after the sighting leaves it on the bank's margin, upright and not holed.
 - Finalised: yes
@@ -1208,7 +1208,7 @@ One line per object that passed Influence and leads, through other such objects,
   is developing at the moment of contact but had not reached full.
   ```
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                   about twenty five minutes across to the town wharf tonight.
@@ -1314,7 +1314,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Vessel left the dredged channel on the bank side
 - Lane: Occurrence Events
-- Tests: Existence Pass - virtually certain / Influence Pass - virtually certain / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - stated plainly (state it as fact, with no probability word) / Importance Not tested
 - Note on Existence: Recorded track, corroborated by the surveyed grounding position and the physical marks on the bed.
 - Note on Influence: The grounding follows directly and only from the vessel being outside the dredged channel.
 - Finalised: yes
@@ -1437,7 +1437,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Shallow alarm at its 2019 setting of 0.9 m gave sixteen seconds' warning
 - Lane: Occurrence Events
-- Tests: Existence Pass - virtually certain / Influence Pass - extremely likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - extremely likely / Importance Not tested
 - Note on Existence: The alarm log, the bridge audio and the recorded speed all agree to the second.
 - Note on Influence: Sixteen seconds at seven knots is 58 m against a 92 m crash stop. On the surveyed 1 in 70 slope a setting of about 1.6 m under the keel would have sounded about 107 m short of the contact, enough for a crash stop with four seconds to react, and still would not sound in the dredged channel at low water. A setting that gave forty seconds would, which is why the setting has to be chosen for the channel rather than simply raised.
 - Finalised: yes
@@ -1518,13 +1518,13 @@ One line per object that passed Influence and leads, through other such objects,
   ```
 - Led to: Grounding on Boolarong Bank with 38 passengers embarked
 
-## Other risk factors (failed Influence, passed Importance)
+## Other factors that increased risk (not shown to have contributed, passed Importance - never written as having contributed)
 
 ### Aids code set no notice or availability duty for beacons off declared channels (safety issue)
 - Lane: External Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The code's text and the channel's status are documentary and not in dispute.
-- Note on Influence: Argued and failed at 30%. The evidence does not leave the question open: each mechanism the code withholds runs into a fact the record settles against it. What remains is that nobody using the channel was ever told anything about its aids, which is an Importance question.
+- Note on Influence: Argued and failed. The evidence does not leave the question open: each mechanism the code withholds runs into a fact the record settles against it. What remains is that nobody using the channel was ever told anything about its aids, which is an Importance question.
 - Note on Importance: A standing gap in what the users of an undeclared channel are told, which the Authority can close by its own practice whatever the code requires.
 - Finalised: yes
 - Evidence: WAN-2 section 4.2 applies an availability target of 99.0 per cent, an obligation to record availability, and an obligation to notify a change of character, position or range by notice to mariners, only where an aid stands on a declared shipping channel. The Merrandi Channel is not one, so section 4.3 applies instead and requires only that the responsible authority can demonstrate an inspection interval it has set itself. Neither 4.3 nor the services agreement that sets that interval asks for availability to be recorded or for any user of the channel to be told of a defect, a deferral or a change. Section 4.1, which requires every aid to be maintained so that it performs the function for which it was established, has no channel threshold and is not part of this proposition.
@@ -1639,9 +1639,9 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Beacon's range halved by solar conversion with no notice to channel users (safety issue)
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The conversion, the lantern rating, the hydrographic lodgement and the absence of any local notice are all documentary, and the range was measured independently.
-- Note on Influence: Argued and failed at 20%. The one mechanism left is the light's conspicuity against the floodlights in the seconds after it cleared the islet, which is the floodlight object's question and stays unresolved there; this object adds nothing to it that the record can carry.
+- Note on Influence: Argued and failed. The one mechanism left is the light's conspicuity against the floodlights in the seconds after it cleared the islet, which is the floodlight object's question and stays unresolved there; this object adds nothing to it that the record can carry.
 - Note on Importance: A change to an aid that reached no user of the channel; answered in part by LNM-2026-14 and the release of the register (sa-3).
 - Finalised: yes
 - Evidence: The No. 4 beacon was converted from a mains supply to a solar lantern in 11/2025 under the Council's waterways energy programme. The replacement lantern is rated at a nominal 3 nautical miles against the 6 of the lantern it replaced; the character, Fl G 2.5s, did not change. A notification was lodged with the hydrographic service on 04/02/2026 and the chart correction was still pending on 07/07/2026. No local notice to mariners was issued and no operator using the channel was informed. The investigator's measurement from the port workboat on 18/07/2026 gives a luminous range of 2.6 nm. Tarrakin Ferries' passage plan appendix, issue 2 and current, records the No. 4 beacon at 6 M.
@@ -1736,9 +1736,9 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Darkness transit rostered to close a split duty within 20 minutes of the spread limit (safety issue)
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The roster, the duty record and the operator's limits are documentary.
-- Note on Influence: Argued and failed at 25%. Failed on the evidence, not dismissed: the roster's only path to this occurrence runs through a fatigue the record does not establish.
+- Note on Influence: Argued and failed on the evidence, not dismissed: the roster's only path to this occurrence runs through a fatigue the record does not establish.
 - Note on Importance: A standing exposure built into the winter roster rather than a one-day event; it recurs on every darkness transit of the timetable.
 - Finalised: yes
 - Evidence: In the winter timetable TF18 closes the afternoon half of a split duty, 05:40 to 08:40 and 13:00 to 19:20, worked by the master on that line on every day of a 12 days on, 2 days off tour. That is 9 hours 20 minutes of duty across a 13 hour 40 minute spread, against the operator's limits of 10 hours of duty and 14 hours of spread, so the darkness transit falls in the last hour and a quarter of a spread that ends 20 minutes inside the limit, on days nine to twelve of the tour as on the rest. No relief master is rostered; a master who reports unfit is covered by extending another master's tour. On 07/07/2026 the master was on day nine, and had made 26 of the 30 darkness transits before it.
@@ -1787,7 +1787,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Forward saloon lifejacket locker blocked by a 2019 counter fitted without re-survey (safety issue)
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - very likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: Measured on the vessel, with the refit notice and the 2011 approved arrangement on file.
 - Note on Influence: The vessel grounded with the locker where it was and would have grounded with it anywhere. All 38 passengers were in lifejackets within about eight minutes and ashore within 74. There is no path by which this affected the grounding or its outcome.
 - Note on Importance: A degraded escape defence still in place, created by a refit that triggered no re-survey; whether it is fleet-wide waits on the operator's and the regulator's answers.
@@ -1818,9 +1818,110 @@ One line per object that passed Influence and leads, through other such objects,
   counter is fitted to the operator's two other 24 m vessels.
   ```
 
+### Unshielded boat ramp floodlights aligned behind the No. 4 beacon from the north
+- Lane: Local Conditions
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
+- Note on Existence: Measured from the port workboat on the inbound track. The floodlights, their output, their shielding and their alignment are not in dispute.
+- Note on Influence: Failed: a contribution is not shown, and the object is kept rather than dropped. The alignment is real and the masters' accounts are consistent and independent; whether the floodlights delayed the sighting in the seconds after the light cleared the islet, and so the moment the held heading was noticed, cannot be established either way on the evidence available. The report owes the reader this reasoning rather than silence, and the Authority owes the channel a lighting assessment however this test lands.
+- Note on Importance: A lighting arrangement made with no assessment against the channel's aids, behind the beacon a master falls back on when the plotter fails. The Authority owes the channel a lighting assessment whatever the Influence test says.
+- Finalised: no
+- Evidence: The survey on 18/07/2026 found 14 unshielded LED floodlights on 12 m columns at the new boat ramp, each presenting about 4,800 candela toward the channel, commissioned on 22/05/2026, ten days before the winter timetable began. From 0.5 nm north of the beacon the array lies behind it within 4 degrees of the same bearing and within 1.5 degrees of the same elevation, and it is continuously lit while the beacon flashes green for 0.4 seconds every 2.5 seconds. The Port Authority's aids to navigation officer was not consulted on the development and no assessment against the channel's aids was required or made.
+- Evidence for influence: The master described looking 'into a wall of light' and called the beacon 'a nothing' against the town and the new car park, and the outgoing master independently called it 'washed out altogether from up the top'. For at least the last 37 seconds before the master called the beacon it was clear of the islet and not seen, which is the stretch in which the floodlights, rather than the canopy, stood between him and the light.
+- Evidence against influence: Over most of the search the beacon was screened by the canopy and would not have been visible against a black background either. The heading change began at the plotter, before the search, so the floodlights cannot have caused the turn. No measurement exists of what could be seen on the night, only a survey eleven days later, nothing establishes a detection threshold for a 0.4 second green flash against that background, and the master himself said twice that he could not tell whether the lights were why he could not see the beacon.
+- Importance: It was not shown to have contributed to this occurrence and it is still worth reporting. Fourteen unshielded floodlights, each presenting about 4,800 candela toward the channel, stand behind the No. 4 beacon from 0.5 nm north, within 4 degrees of its bearing and 1.5 degrees of its elevation, continuously lit behind a green flash of 0.4 seconds every 2.5 seconds. They were commissioned ten days before the winter timetable began, with no assessment against the channel's aids and without the Authority's aids to navigation officer being consulted. Both masters describe the beacon as lost against them, and wherever the canopy does not screen the light, the array is the background it has to be picked out against.
+- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
+                  about twenty five minutes across to the town wharf tonight.
+                  It's dark and it's a bit fresh out on the aft deck, so if
+                  you'd rather be inside there's plenty of room.
+  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
+                  eight for Kanooka Heads, thirty eight passengers.
+  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
+                  channel's clear.
+  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
+  08:04:10  DEC   Want me to stay up?
+  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
+                  the wharf.
+  08:05:33  MAS   [Bridge, to himself] Two ... good.
+  08:07:11  MAS   Oh, come on.
+  08:07:26  MAS   [Sound consistent with repeated screen taps.]
+  08:07:44  MAS   (unintelligible) frozen again.
+  08:08:31  MAS   Right. Where's four.
+  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
+  08:10:02  MAS   [To himself] There's four. Bring her back.
+  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
+  08:11:50  MAS   No no no.
+  08:11:52  [Sound consistent with both throttles being moved together.]
+  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
+             9 seconds.]
+  08:12:16  KIO   (unintelligible) is everyone alright back there?
+  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
+  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
+                  have touched the bottom. The vessel is stopped and she is
+                  safe. Please stay in your seats, my crew are coming round to
+                  you now, and I'll be back to you in one minute.
+  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
+                  Control, Tarrakin Star. We are aground on Boolarong Bank,
+                  west side of the Merrandi Channel, abeam number four. Thirty
+                  eight passengers, three crew, no injuries reported, no
+                  pollution. Vessel is stable, we are upright, I am not
+                  attempting to refloat. Request the workboat for a passenger
+                  transfer.
+  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
+                  abeam number four, thirty eight passengers, three crew, no
+                  injuries, not refloating. Workboat is being called now.
+                  Confirm you are not taking water?
+  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
+                  now, I'll come back to you. Be aware the tide is falling, she
+                  will sit down further.
+  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
+                  have run aground in the channel. Nobody is hurt and the
+                  vessel is not in danger. My crew are handing out lifejackets
+                  now and I would like everyone to put one on and keep it on.
+                  We are not going into the water. A boat is coming out from
+                  the town to take you off and it will be about half an hour.
+  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
+                  inches on the sounding rod.
+  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
+                  moves.
+  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
+                  number two starboard void, approximately seventy five
+                  millimetres on the sounding rod, being monitored ten minutely.
+                  No ingress anywhere else. No change to my intentions.
+  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
+                  saloon I had to go round the servery for, the locker's behind
+                  the counter and there's people standing at it.
+  08:22:51  MAS   Yeah. Write that one down.
+  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
+                  port quarter now.
+  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
+                  passengers ashore, crew of three remaining on board.
+  ```
+- Why Foreshore lighting survey from the port workboat, 18/07/2026 matters: The one measurement bearing on the background lighting hypothesis. Fourteen unshielded floodlights sit behind the beacon within four degrees of the same bearing from the inbound track. It shows a condition; it does not show an effect on detection.
+- Attached extract (Kanooka Heads foreshore lighting survey) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  The Kanooka Heads foreshore redevelopment was commissioned on 22/05/2026, four
+  weeks after the winter timetable was approved and ten days before it began.
+  It includes 14 LED floodlights on 12 m columns lighting the new boat ramp
+  and car park, 300 m east of the town wharf.
+  
+  Measured from the port workboat on the inbound track: each floodlight
+  presents about 4,800 candela toward the channel and none is shielded to
+  seaward. From 0.5 nm north of the No. 4 beacon the floodlight array lies
+  behind the beacon within 4 degrees of the same bearing and within 1.5 degrees
+  of the same elevation, and the array is continuously lit while the beacon
+  flashes green for 0.4 seconds every 2.5 seconds.
+  
+  The redevelopment was approved by the Council's planning unit. The Port
+  Authority's aids to navigation officer was not consulted, and no assessment
+  of the lighting against the channel's aids was carried out or required.
+  ```
+
 ### Plotter fault passed on verbally at the change of master and not entered in the defect book
 - Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: Established by the defect book, the maintenance system and both masters' own accounts.
 - Note on Influence: Failed. The freeze at 18:07 was a firmware fault. An entry made at 13:05 would have been reviewed by the Operations Manager at the end of the week, and nothing written that afternoon could have applied firmware to the unit, or taken the vessel off TF18, by 18:07. The defect chain that does reach the freeze runs through the procedure, tested on its own object: a year of freezes that were never written down, of which these two are the last.
 - Note on Importance: The instance of the procedure gap, worth addressing with it rather than as a matter for the two men.
@@ -1906,12 +2007,11 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Engines stopped and no attempt made to refloat on a falling tide
 - Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Not a contribution test - this reduced risk (say what it limited; never say it contributed)
 - Note on Existence: Recorded audio and the engine recorder throughout, with the survey confirming the breach.
-- Note on Influence: Recorded as a decrease in risk. The breach was in the compartment the vessel was sitting on; refloating it into 3.2 m of water with the ingress unassessed would have put a flooding compartment into deep water with the passengers still aboard.
 - Finalised: yes
 - Evidence: Both engines were stopped 27 seconds after contact and were not restarted. The master's pan pan at 18:13:04 states 'I am not attempting to refloat' as a decision already made, 60 seconds after the vessel came to rest. He directed the No. 2 starboard void to be sounded, reported 75 mm of ingress to Port Control at 18:17:05 and had it sounded ten minutely thereafter. Passengers were addressed within 36 seconds of the impact and again at 18:14:52, and lifejackets were issued to all 38. The survey later confirmed a 180 mm split in the starboard hull plating in way of that void, with ingress reaching approximately 260 mm by the time the vessel refloated on the tide at 00:20. His reasoning in interview: falling tide, unknown bottom, thirty eight people aboard, and a vessel that cannot sink while it is on the bank.
-- Significance: The vessel was holed. Backing a holed vessel off a bank into the channel on a falling tide, at night, with 38 passengers aboard and no assessment of the damage, is the decision that turns a grounding into something else. That decision was never taken, and the decision against it was made inside a minute.
+- What it limited: The vessel was holed. Backing a holed vessel off a bank into the channel on a falling tide, at night, with 38 passengers aboard and no assessment of the damage, is the decision that turns a grounding into something else. That decision was never taken, and the decision against it was made inside a minute. The breach was in the compartment the vessel was sitting on; refloating it into 3.2 m of water with the ingress unassessed would have put a flooding compartment into deep water with the passengers still aboard.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1974,7 +2074,7 @@ One line per object that passed Influence and leads, through other such objects,
   is developing at the moment of contact but had not reached full.
   ```
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                   about twenty five minutes across to the town wharf tonight.
@@ -2069,16 +2169,16 @@ One line per object that passed Influence and leads, through other such objects,
   ```
 - Led to: Grounding on Boolarong Bank with 38 passengers embarked
 
-## Excluded hypotheses (retain in report as ruled out)
+## Excluded hypotheses (not supported by the evidence - retain in report as considered and not supported, never as ruled out and never as the opposite being true)
 
 ### Tide set down below prediction over Boolarong Bank
 - Lane: Local Conditions
-- Tests: Existence Fail - very unlikely / Influence Not tested / Importance Not tested
-- Note on Existence: The gauge record and the tide table are independent of each other and of the vessel, and they agree to within 0.03 m at the moment of the grounding, which is the ordinary scatter between a gauge and a table rather than a set-down. Taken at face value it changes nothing: at the predicted height there would have been 1.44 m of water against an effective draught of 1.53 m, and the vessel would have touched at the predicted tide as well. The 5% is the standing of the hypothesis and not of those readings, which are themselves settled.
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: The gauge record and the tide table are independent of each other and of the vessel, and they agree to within 0.03 m at the moment of the grounding, which is the ordinary scatter between a gauge and a table rather than a set-down. Taken at face value it changes nothing: at the predicted height there would have been 1.44 m of water against an effective draught of 1.53 m, and the vessel would have touched at the predicted tide as well. The Fail is the standing of the hypothesis and not of those readings, which are themselves settled.
 - Finalised: yes
 - Evidence: Hypothesis tested because the vessel grounded three hours into a falling tide with a two-day westerly behind it, and a set-down of a few tenths would have mattered. It fails, and what refutes it is measurement rather than argument. The Port Authority's gauge at Kanooka Heads read 0.91 m at 18:12. The height predicted for that minute was 0.94 m, so the stand was 0.03 m under the tide table, and the gauge's largest departure from the table in the twelve hours to 20:00 was 0.07 m. With the bed at the contact point surveyed at 0.50 m below chart datum there was 1.41 m of water over it, against a static draught of 1.35 m and a calculated squat of 0.18 m at 6.8 kt. The vessel touched because it was 54 m outside a channel dredged to 3.2 m, not because the water was lower than the chart and the tide table said it would be.
 - Why MET-TIDE-0093-070726, retrieved 09/07/2026 matters: Disposes of the weather and the tide as factors and establishes the one environmental condition that matters: a transit made 35 minutes after the end of civil twilight with no moon, in which every reference available to the master was an artificial light.
-- Attached extract (Tide predictions and gauge record, weather observations, light and moon) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (Tide predictions and gauge record, weather observations, light and moon) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   Kanooka River entrance, 07/07/2026 (local, UTC+10)
   Predicted high water   15:20   1.66 m above chart datum
@@ -2139,8 +2239,8 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Steering or propulsion failure before the vessel left the centreline
 - Lane: Occurrence Events
-- Tests: Existence Fail - very unlikely / Influence Not tested / Importance Not tested
-- Note on Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The 5% is the standing of the hypothesis and not of the traces, which are themselves settled.
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The Fail is the standing of the hypothesis and not of the traces, which are themselves settled.
 - Finalised: yes
 - Evidence: Hypothesis tested because a five degree heading change followed by a steady set out of the channel is what a jammed rudder or a lost engine looks like from outside. It fails, on two independent grounds, and what refutes it is measurement rather than argument. The engine recorder gives both engines at 1,780 and 1,784 rpm within 12 rpm of each other from 18:03 to 18:11:52 with no alarm, no excursion and no throttle movement; steering gear hydraulic pressure holds continuously at 96 to 99 bar against a normal band of 90 to 105; and rudder angle follows helm demand within 1.5 degrees throughout. The rate of turn on the recorder peaks at 6 degrees per minute and returns to zero, which is a heading applied and then held, not a sheer. Separately, the whole steering system was removed and function tested on 12/07/2026 and every component was serviceable with no internal leakage and no sign of a pre-existing defect. The bridge audio contains no steering or engine remark at any point.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
@@ -2229,113 +2329,13 @@ One line per object that passed Influence and leads, through other such objects,
     point of first contact on a heading of 197 degrees.
   ```
 
-## Unresolved matters (examined, testing inconclusive - no conclusion may be drawn, but each MUST be discussed in the report: what the evidence showed, the argument either way, and why it could not be settled)
-
-### Unshielded boat ramp floodlights aligned behind the No. 4 beacon from the north
-- Lane: Local Conditions
-- Tests: Existence Pass - virtually certain / Influence Inconclusive - about as likely as not / Importance Not tested
-- Note on Existence: Measured from the port workboat on the inbound track. The floodlights, their output, their shielding and their alignment are not in dispute.
-- Note on Influence: Inconclusive, and recorded as inconclusive rather than dropped. The alignment is real and the masters' accounts are consistent and independent; whether the floodlights delayed the sighting in the seconds after the light cleared the islet, and so the moment the held heading was noticed, cannot be established either way on the evidence available. The report owes the reader this reasoning rather than silence, and the Authority owes the channel a lighting assessment however this test lands.
-- Finalised: no
-- Evidence: The survey on 18/07/2026 found 14 unshielded LED floodlights on 12 m columns at the new boat ramp, each presenting about 4,800 candela toward the channel, commissioned on 22/05/2026, ten days before the winter timetable began. From 0.5 nm north of the beacon the array lies behind it within 4 degrees of the same bearing and within 1.5 degrees of the same elevation, and it is continuously lit while the beacon flashes green for 0.4 seconds every 2.5 seconds. The Port Authority's aids to navigation officer was not consulted on the development and no assessment against the channel's aids was required or made.
-- Evidence for influence: The master described looking 'into a wall of light' and called the beacon 'a nothing' against the town and the new car park, and the outgoing master independently called it 'washed out altogether from up the top'. For at least the last 37 seconds before the master called the beacon it was clear of the islet and not seen, which is the stretch in which the floodlights, rather than the canopy, stood between him and the light.
-- Evidence against influence: Over most of the search the beacon was screened by the canopy and would not have been visible against a black background either. The heading change began at the plotter, before the search, so the floodlights cannot have caused the turn. No measurement exists of what could be seen on the night, only a survey eleven days later, nothing establishes a detection threshold for a 0.4 second green flash against that background, and the master himself said twice that he could not tell whether the lights were why he could not see the beacon.
-- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
-  ```
-  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
-                  about twenty five minutes across to the town wharf tonight.
-                  It's dark and it's a bit fresh out on the aft deck, so if
-                  you'd rather be inside there's plenty of room.
-  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
-                  eight for Kanooka Heads, thirty eight passengers.
-  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
-                  channel's clear.
-  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
-  08:04:10  DEC   Want me to stay up?
-  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
-                  the wharf.
-  08:05:33  MAS   [Bridge, to himself] Two ... good.
-  08:07:11  MAS   Oh, come on.
-  08:07:26  MAS   [Sound consistent with repeated screen taps.]
-  08:07:44  MAS   (unintelligible) frozen again.
-  08:08:31  MAS   Right. Where's four.
-  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
-  08:10:02  MAS   [To himself] There's four. Bring her back.
-  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
-  08:11:50  MAS   No no no.
-  08:11:52  [Sound consistent with both throttles being moved together.]
-  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
-             9 seconds.]
-  08:12:16  KIO   (unintelligible) is everyone alright back there?
-  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
-  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
-                  have touched the bottom. The vessel is stopped and she is
-                  safe. Please stay in your seats, my crew are coming round to
-                  you now, and I'll be back to you in one minute.
-  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
-                  Control, Tarrakin Star. We are aground on Boolarong Bank,
-                  west side of the Merrandi Channel, abeam number four. Thirty
-                  eight passengers, three crew, no injuries reported, no
-                  pollution. Vessel is stable, we are upright, I am not
-                  attempting to refloat. Request the workboat for a passenger
-                  transfer.
-  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
-                  abeam number four, thirty eight passengers, three crew, no
-                  injuries, not refloating. Workboat is being called now.
-                  Confirm you are not taking water?
-  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
-                  now, I'll come back to you. Be aware the tide is falling, she
-                  will sit down further.
-  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
-                  have run aground in the channel. Nobody is hurt and the
-                  vessel is not in danger. My crew are handing out lifejackets
-                  now and I would like everyone to put one on and keep it on.
-                  We are not going into the water. A boat is coming out from
-                  the town to take you off and it will be about half an hour.
-  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
-                  inches on the sounding rod.
-  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
-                  moves.
-  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
-                  number two starboard void, approximately seventy five
-                  millimetres on the sounding rod, being monitored ten minutely.
-                  No ingress anywhere else. No change to my intentions.
-  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
-                  saloon I had to go round the servery for, the locker's behind
-                  the counter and there's people standing at it.
-  08:22:51  MAS   Yeah. Write that one down.
-  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
-                  port quarter now.
-  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
-                  passengers ashore, crew of three remaining on board.
-  ```
-- Why Foreshore lighting survey from the port workboat, 18/07/2026 matters: The one measurement bearing on the background lighting hypothesis. Fourteen unshielded floodlights sit behind the beacon within four degrees of the same bearing from the inbound track. It shows a condition; it does not show an effect on detection.
-- Attached extract (Kanooka Heads foreshore lighting survey) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  The Kanooka Heads foreshore redevelopment was commissioned on 22/05/2026, four
-  weeks after the winter timetable was approved and ten days before it began.
-  It includes 14 LED floodlights on 12 m columns lighting the new boat ramp
-  and car park, 300 m east of the town wharf.
-  
-  Measured from the port workboat on the inbound track: each floodlight
-  presents about 4,800 candela toward the channel and none is shielded to
-  seaward. From 0.5 nm north of the No. 4 beacon the floodlight array lies
-  behind the beacon within 4 degrees of the same bearing and within 1.5 degrees
-  of the same elevation, and the array is continuously lit while the beacon
-  flashes green for 0.4 seconds every 2.5 seconds.
-  
-  The redevelopment was approved by the Council's planning unit. The Port
-  Authority's aids to navigation officer was not consulted, and no assessment
-  of the lighting against the channel's aids was carried out or required.
-  ```
-- Led to: Heading eased five degrees to starboard without a decision to turn
+## Unresolved matters (examined, could not be determined - no conclusion may be drawn, but each MUST be discussed in the report: what the evidence showed, the argument either way, and why it could not be determined)
 
 ### Master fatigued during the channel transit
 - Lane: Local Conditions
-- Tests: Existence Inconclusive - about as likely as not / Influence Not tested / Importance Not tested
-- Note on Existence: Inconclusive at 50%, and recorded as tested rather than dropped. The duty and the sleep make fatigue plausible and his own account admits tiredness; the recorded performance shows no sign of it. No detailed fatigue assessment was made, because whatever it found the object would carry no arrow: every decision that mattered on the night is either answered by another factor (no plan, no hold point) or contradicted by the recorded data, so an established fatigue would still fail Influence on this record. Whether he was rostered into that position is tested on the roster object.
-- Finalised: yes
+- Tests: Existence Fail - could not be determined (say it could not be determined; never give it a probability word) / Influence Not tested / Importance Not tested
+- Note on Existence: Could not be determined, and closed as undetermined rather than dropped. The duty and the sleep make fatigue plausible and his own account admits tiredness; the recorded performance shows no sign of it. No detailed fatigue assessment was made, because whatever it found the object would carry no arrow: every decision that mattered on the night is either answered by another factor (no plan, no hold point) or contradicted by the recorded data, so an established fatigue would still fail Influence on this record. Whether he was rostered into that position is tested on the roster object.
+- Finalised: yes, closed as undetermined
 - Evidence for: Day nine of a twelve-day tour, on a split duty of 05:40 to 08:40 and 13:00 to 19:20 with a 13 hour 40 minute spread, the channel transit falling in its last hour and a quarter. The master's own fatigue diary gives 6 hours 15 minutes of sleep the night before, and in interview he said 'I was tired. I'd be lying if I said otherwise.' Having seen the beacon dead ahead at 18:10:02 and known he was off the line, he eased the vessel back to port rather than stopping, on his account because he took himself to be just outside the edge when he was nearly 40 m west of the centreline, which is the kind of misjudgement fatigue is expected to produce.
 - Evidence against: In the same answer he said 'I wasn't fighting to stay awake and I wasn't slow', and the recorded performance agrees with him. Helm work held the centreline to within 3 m for the first two minutes in the channel; the response to the shallow alarm was 4 seconds; the radio work after the grounding was complete and correct at the first attempt; and the decision not to refloat was made in about thirty seconds and was right. Six and a quarter hours is what he says is normal for him on a split, and nothing else in the record bears on his state.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
@@ -2400,7 +2400,7 @@ One line per object that passed Influence and leads, through other such objects,
   is developing at the moment of contact but had not reached full.
   ```
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
-- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                   about twenty five minutes across to the town wharf tonight.
@@ -2513,10 +2513,10 @@ One line per object that passed Influence and leads, through other such objects,
 
 Each of these was examined and is NOT a contributing factor, whatever its arrows on the map; its full record is under its own heading above. The report must still mention each one, say that it was considered, and explain from the reason recorded why it was not found to be contributing. Never describe one as having caused or contributed to the occurrence.
 
-- Tide set down below prediction over Boolarong Bank (excluded hypothesis; Existence Fail - very unlikely / Influence Not tested): reason recorded at Existence: The gauge record and the tide table are independent of each other and of the vessel, and they agree to within 0.03 m at the moment of the grounding, which is the ordinary scatter between a gauge and a table rather than a set-down. Taken at face value it changes nothing: at the predicted height there would have been 1.44 m of water against an effective draught of 1.53 m, and the vessel would have touched at the predicted tide as well. The 5% is the standing of the hypothesis and not of those readings, which are themselves settled.
-- Unshielded boat ramp floodlights aligned behind the No. 4 beacon from the north (safety factor, influence not settled; Existence Pass - virtually certain / Influence Inconclusive - about as likely as not): reason recorded at Influence: Inconclusive, and recorded as inconclusive rather than dropped. The alignment is real and the masters' accounts are consistent and independent; whether the floodlights delayed the sighting in the seconds after the light cleared the islet, and so the moment the held heading was noticed, cannot be established either way on the evidence available. The report owes the reader this reasoning rather than silence, and the Authority owes the channel a lighting assessment however this test lands.
-- Plotter fault passed on verbally at the change of master and not entered in the defect book (other factor that increased risk; Existence Pass - virtually certain / Influence Fail - unlikely): reason recorded at Influence: Failed. The freeze at 18:07 was a firmware fault. An entry made at 13:05 would have been reviewed by the Operations Manager at the end of the week, and nothing written that afternoon could have applied firmware to the unit, or taken the vessel off TF18, by 18:07. The defect chain that does reach the freeze runs through the procedure, tested on its own object: a year of freezes that were never written down, of which these two are the last.
-- Steering or propulsion failure before the vessel left the centreline (excluded hypothesis; Existence Fail - very unlikely / Influence Not tested): reason recorded at Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The 5% is the standing of the hypothesis and not of the traces, which are themselves settled.
+- Tide set down below prediction over Boolarong Bank (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: The gauge record and the tide table are independent of each other and of the vessel, and they agree to within 0.03 m at the moment of the grounding, which is the ordinary scatter between a gauge and a table rather than a set-down. Taken at face value it changes nothing: at the predicted height there would have been 1.44 m of water against an effective draught of 1.53 m, and the vessel would have touched at the predicted tide as well. The Fail is the standing of the hypothesis and not of those readings, which are themselves settled.
+- Unshielded boat ramp floodlights aligned behind the No. 4 beacon from the north (other factor that increased risk; Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute)): reason recorded at Influence: Failed: a contribution is not shown, and the object is kept rather than dropped. The alignment is real and the masters' accounts are consistent and independent; whether the floodlights delayed the sighting in the seconds after the light cleared the islet, and so the moment the held heading was noticed, cannot be established either way on the evidence available. The report owes the reader this reasoning rather than silence, and the Authority owes the channel a lighting assessment however this test lands.
+- Plotter fault passed on verbally at the change of master and not entered in the defect book (other factor that increased risk; Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute)): reason recorded at Influence: Failed. The freeze at 18:07 was a firmware fault. An entry made at 13:05 would have been reviewed by the Operations Manager at the end of the week, and nothing written that afternoon could have applied firmware to the unit, or taken the vessel off TF18, by 18:07. The defect chain that does reach the freeze runs through the procedure, tested on its own object: a year of freezes that were never written down, of which these two are the last.
+- Steering or propulsion failure before the vessel left the centreline (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The Fail is the standing of the hypothesis and not of the traces, which are themselves settled.
 
 ## Timeline (sequence of events, all times local time; corrections are the investigator's zone or clock adjustments)
 
@@ -2602,7 +2602,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     breach and progressive flooding of the No. 2 void were confirmed.
     ```
     Investigator note: Occurrence notification TFP-OCC-2026-0093
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -2737,7 +2737,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     is developing at the moment of contact but had not reached full.
     ```
     Investigator note: AIS track, engine monitoring recorder and steering data, service TF18
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -2832,7 +2832,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     11/2024, which had not been applied to this unit.
     ```
     Investigator note: Chart plotter internal event log and bench test
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -2903,7 +2903,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     ```
     Investigator note: VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local
 - 18:08:31 to 18:10:02 (1 m 31 s) [Bridge] Master begins looking for the No. 4 beacon; sights it 91 seconds later (recorded 08:08:31 UTC, correction +10:00) (established) - 'Right. Where's four' at 18:08:31; the wheelhouse window slid open at 18:09:40, in case it was the glass; 'There's four. Bring her back' at 18:10:02. The vessel was 0.47 nm north of the beacon when he began and 0.25 nm when he called it. The later range and visibility check found the beacon is not visible from the channel between 0.84 nm and 0.34 nm north of it, so it was screened for most of the search and clear of the islet for at least the last 37 seconds of it, from about 18:09:25. [Location: Merrandi Channel, 0.47 nm to 0.25 nm north of the No. 4 beacon] [Source: Voice recording: Bridge camera audio AUD-2026-0093, against the range and visibility check of 18/07/2026] [Factors: No. 4 beacon screened by mangroves from the channel, 0.84 to 0.34 nm]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -3103,7 +3103,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     trials figure for a crash stop from 8 kt is 92 m.
     ```
     Investigator note: Echo sounder alarm log and setting
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -3291,7 +3291,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
 **The response**
 
 - 18:13:04 [Port Control] Pan pan broadcast; Port Control called out the workboat (recorded 08:13:04 UTC, correction +10:00) (established) - Both engines had been stopped at 18:12:31 and were not restarted. Position, persons on board, injuries and pollution passed at the first attempt, with the decision not to refloat already made and stated. Port Control acknowledged and called the workboat at 18:13:29. [Location: Boolarong Bank] [Source: Voice recording: Port Control VHF channel 16 recording AUD-2026-0093] [Factors: Engines stopped and no attempt made to refloat on a falling tide]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -3362,7 +3362,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     ```
     Investigator note: VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local
 - 18:14:52 to 19:26:08 (1 h 11 m) [Vessel] Passengers mustered in lifejackets and transferred ashore (recorded 08:14:52 UTC, correction +10:00) (established) - All 38 in lifejackets by about 18:22, the forward saloon delayed by the locker behind the kiosk counter. The No. 2 starboard void was sounded at 18:16 and every ten minutes after. The workboat came alongside at 18:41 and the last passenger was ashore at 19:26. [Location: MV Tarrakin Star, aground on Boolarong Bank] [Source: Voice recording: Port Control VHF channel 16 and bridge camera audio AUD-2026-0093, with the deckhand's account] [Factors: Forward saloon lifejacket locker blocked by a 2019 counter fitted without re-survey]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
                     about twenty five minutes across to the town wharf tonight.
@@ -3464,6 +3464,8 @@ Attendees: Lead: Lead investigator, Fleet Safety; Assisting: Second investigator
 Background: Role at the time of the occurrence: Master, MV Tarrakin Star, on the day; Time in the role: 14 years as master, 11 of them on this route; Time with the organisation: 11 years with Tarrakin Ferries; Where normally based: Kanooka Heads; Experience on this type or equipment: Approximately 4,100 transits of the Merrandi Channel; Other ratings or qualifications held: Master's certificate, sheltered-waters passenger vessels, held since 2012; Total experience in the industry: Approximately 19 years in commercial marine operations; Most recent training or check: Route check 14/02/2026, satisfactory; Duty and rest in the days before the occurrence: Day nine of a twelve-day tour; split duty 05:40 to 08:40 (on another of the operator's vessels) and 13:00 to 19:20; 6 h 15 sleep the night before
 
 The investigator has finalised this record: it is settled, and stands as the account of what this person said.
+
+Whose words: the transcript below is this person's own words; any note windows after it are the investigator's account of what was said, not their words. Source: interview (statements made at interview).
 
 Transcript of the interview, as corrected by the investigator. This is a machine-generated transcript (automatic speech recognition), so it can mishear words, names and figures. Speakers are named by the role the investigator assigned them. It is still the authoritative record of what was said: where the notes below differ from it, the transcript is what happened.
 
@@ -3587,6 +3589,8 @@ Attendees: Lead: Lead investigator, Fleet Safety; Assisting: Second investigator
 Background: Role at the time of the occurrence: Master, MV Tarrakin Star, morning shift on the day; Time in the role: 9 years as master, 4 of them on this route; Time with the organisation: 6 years with Tarrakin Ferries; Where normally based: Kanooka Heads; Experience on this type or equipment: Approximately 1,400 transits of the Merrandi Channel; Other ratings or qualifications held: Master's certificate, sheltered-waters passenger vessels; Total experience in the industry: Approximately 15 years in commercial marine operations; Most recent training or check: Route check 09/11/2025, satisfactory; Duty and rest in the days before the occurrence: Morning shift 05:40 to 13:05 on the day; day six of a twelve-day tour
 
 The investigator has finalised this record: it is settled, and stands as the account of what this person said.
+
+Whose words: this file holds the investigator's account of this interview and no word-for-word transcript of it, so nothing below is quoted as this person's words, including anything in quotation marks. Source: interview (statements made at interview).
 
 The interview record, from the investigator's own write-up of what was said:
 

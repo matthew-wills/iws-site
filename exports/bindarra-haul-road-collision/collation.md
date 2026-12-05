@@ -1,10 +1,10 @@
 # Investigation collation: Haul truck and light vehicle collision, Bindarra Gold Mine (Fictional case study for training. Not a real investigation.)
 
-Purpose: this is a structured collation of a safety investigation built with the E/I/I method (Existence / Influence / Importance), for drafting the investigation report. Categories were assigned by testing, not assumption: contributing safety factors passed Existence and Influence; other risk factors failed Influence but passed Importance; excluded hypotheses failed testing and are retained as part of the investigative record. A test marked Inconclusive is NOT a finding and must never be reported as one, but it must still be reported. The investigation examined the matter and could not settle it, and the report says so plainly: what the evidence did and did not support, the argument on each side where one was recorded, why it could not be resolved, and what would be needed to resolve it. Any test note below carries the investigator's own explanation and is the basis for that discussion. Passing over an unresolved matter in silence is a worse error than reporting it as unresolved. Ground every statement in the material below; do not invent facts.
+Purpose: this is a structured collation of a safety investigation built with the E/I/I method (Existence / Influence / Importance), for drafting the investigation report. Categories were assigned by testing, not assumption: contributing safety factors passed Existence and Influence; other risk factors failed Influence but passed Importance; excluded hypotheses failed testing and are retained as part of the investigative record. A matter that could not be determined is NOT a finding and must still be reported. The investigation examined the matter and could not settle it, and the report says so plainly: what the evidence did and did not support, the argument on each side where one was recorded, why it could not be resolved, and what would be needed to resolve it. Any test note below carries the investigator's own explanation and is the basis for that discussion. Passing over an unresolved matter in silence is a worse error than reporting it as unresolved. Ground every statement in the material below; do not invent facts.
 
-Standard of proof: Likely or probable (Pass from 65%, Fail to 35%).
+Standard of proof: "Likely or probable", under which a proposition is taken as established where the evidence makes it likely or higher.
 
-Generated: 2026-11-15T19:14:08.788Z
+Generated: 2026-12-05T12:07:22.871Z
 
 ## Sources requested for this section that are empty
 
@@ -19,7 +19,7 @@ naming what is missing, and draft the rest from what IS here.
 
 ### Light vehicle driver seriously injured in a collision with a haul truck on the main ramp
 - Lane: Occurrence Events
-- Tests: Existence Pass - virtually certain / Influence Not tested / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Not tested / Importance Not tested
 - Finalised: yes
 - Evidence: At 02:47:12 on 12/08/2026 (18:47:12 UTC on 11/08/2026) a 220 t class rigid haul truck descending the main ramp of the Stage 4 open pit at Bindarra Gold Mine empty struck the right side of a light vehicle coming out of the RL 312 dewatering spur at 24 km/h, after braking from 37 km/h, pushed it 18.4 m down the ramp and rolled it onto its left side against the inner windrow. The light vehicle carried one occupant, a grade control technician employed by a survey subcontractor, on his third night shift at the mine. He was conscious throughout, was extricated through the rear of the vehicle 27 minutes after the collision, and was flown to the metropolitan trauma centre at 07:40.
 - Significance: A serious injury: a fractured left clavicle, three fractured left ribs and a small pneumothorax, treated at the surface medical facility and evacuated by air. The light vehicle was destroyed; its roll-over protection structure was deformed inward at the right rear mounting and the seatbelt webbing carried loading marks, so two defences were loaded to the point of showing it. The haul truck was damaged at the front left and returned to service on 14/08/2026. The Stage 4 pit stood down for 9 hours 15 minutes and the main ramp below RL 340 was closed for 22 hours. The occurrence was notified to the State Mines Inspectorate as a reportable injury.
@@ -126,9 +126,9 @@ naming what is missing, and draft the rest from what IS here.
   injuries were stable and the patient was conscious throughout.
   ```
 
-## Causal chains (objects that passed Influence only)
+## Causal chains (objects that passed Influence, and established factors that explain what happened)
 
-One line per object that passed Influence and leads, through other such objects, to the critical event, naming what its arrows lead to. Read the lines in order to follow a chain. An object that failed Influence, was inconclusive at it, was not yet tested at it, or was excluded is in none of these chains, and neither is a positive event; each object considered and not found contributing is listed under its own heading with the safety factors.
+One line per object that leads, through other such objects, to the critical event, naming what its arrows lead to: a safety factor that passed Influence, or an established factor that only explains what happened. Read the lines in order to follow a chain. A safety factor not shown to have contributed or not yet tested at Influence, an unsupported hypothesis and a positive event are in none of these chains. Each object considered and not found contributing is listed under its own heading with the safety factors.
 
 - Guideline sets no review trigger and no basis for the positive-call list -> Positive calls required only at listed intersections, added only at the annual review
 - Spur opened under a works order, so nothing was referred to anyone -> No stop control or warning sign at an intersection failing the sight distance rule; Collision alerts suppressed at the spur by a geofence operators knew nothing of
@@ -147,7 +147,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Guideline sets no review trigger and no basis for the positive-call list
 - Lane: External Influences
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: The guideline's text and the regulation it is made under are documentary and not in dispute.
 - Note on Influence: Argued, and accepted at 70% on the balance, at the standard of proof and no higher. The guideline bears on one path, the listing path: a defined trigger would have required the plan to be reopened when a road was added, and a stated basis for nomination would have given an intersection that fails the sight distance rule a claim on the list. The Against is real, because the mine could have done both on its own, and the 70% says only that the guideline made doing nothing the default. The report should say it is held at the comfort line rather than presenting it as settled.
 - Finalised: yes
@@ -266,7 +266,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Spur opened under a works order, so nothing was referred to anyone
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - very likely / Importance Not tested
 - Note on Existence: The procedure, the works order and the road register are documentary and agree with each other.
 - Note on Influence: Had a management of change been raised, clause 5.4 would have sent the new intersection to the plan's owner, with a survey showing it failing the clause 6.2 sight distance rule and so needing a stop control and the clause 6.4 signs, and to the technical services group, who configure the geofence the intersection was cut inside. Both referrals are standing parts of the procedure, and the three roads raised under one since the last review were referred. The 10% allows that a referral is not a control: the plan's owner might have left the spur to the annual review, and no out-of-cycle review has been held in the plan's eleven years.
 - Finalised: yes
@@ -364,7 +364,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Access cards issued with no check of the pit driving assessment
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: The standard, the gatehouse procedure, the card register and the training file are documentary and agree: no assessment was asked for and none was done.
 - Note on Influence: Argued, and accepted at 75%. What the assessment adds over what he did is how to approach a mouth he cannot see out of: stop, and look again, rather than slow. On the recorded times a stop at the mouth would very likely have shown him the truck. Held below the other influence findings because the record holds no copy of the assessment's content, and because he was already applying its first rule.
 - Finalised: yes
@@ -422,14 +422,14 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Positive calls required only at listed intersections, added only at the annual review
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - very likely / Importance Not tested
 - Note on Existence: The plan's text, its appendix and its review history are documentary.
 - Note on Influence: Had RL 312 been listed, the call would have been made: the operator called at every listed intersection he passed that night, the last of them 51 seconds before the collision, and the channel was open with the light vehicle on it. The 10% allows that a call made and not acknowledged still leaves a driver deciding whether to go.
 - Finalised: yes
 - Evidence: BIN-TMP-004 clause 4.3.1 requires a positive call on the pit channel before entering any intersection listed at Appendix B, and 4.3.2 requires no call anywhere else. Appendix B lists nine intersections. Its own note provides that the appendix is reviewed and reissued at the annual review, and that an intersection is added where it appears on the road layout drawing at Schedule 1 and the review assesses it as requiring positive communication. Schedule 1 is dated 12/11/2025 and is reissued at the annual review. No provision anywhere in the plan allows an intersection to be added between reviews, and no provision requires a new road to be referred to the plan's owner when it is cut. The RL 312 spur is on neither document. Eleven of the fourteen new Stage 4 roads since the last review were never referred, and no out-of-cycle review has been held in the plan's eleven year history. The pit channel recording shows the practice: HT-407 called, and was acknowledged, at the RL 360 crossover going up and coming down and at the ROM pad turn-off, the last of them 51 seconds before the collision, and made no call at the unlisted spur. The truck operator, the light vehicle driver and the night shift supervisor each described the same practice independently: calls are made at the nine intersections on the crib room board and nowhere else.
 - Significance: This is the mine's own defence against exactly this interaction, and at this intersection it was unarmed by its own terms. The next date on which the spur could have been listed is 12/11/2026, three months after the collision.
 - Why RAD-2026-0332, transcribed 17/08/2026, verified by a second investigator matters: What was actually said, in order, across the whole period. It shows the trucks calling at every listed intersection they passed, including HT-407 at the RL 360 crossover 51 seconds before the collision, and no call by either vehicle about the spur, the ramp or a light vehicle being anywhere in the pit. It also fixes the emergency response times from the collision onwards.
-- Attached extract (Pit channel radio extract, 02:20 to 02:52 local (18:20 to 18:52 UTC)) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (Pit channel radio extract, 02:20 to 02:52 local (18:20 to 18:52 UTC)) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   18:22:41  Dispatch      All Stage 4 units, crib's done, back to work please.
   18:22:49  HT-411        411 rolling.
@@ -659,7 +659,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### No stop control or warning sign at an intersection failing the sight distance rule
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: The signage examination, the works log and the plan's text agree, and the hazard report describes the same absence seven days earlier.
 - Note on Influence: Argued, and accepted at 75%. On the recorded times the truck was inside the light vehicle's 38 m of view from about 02:47:07.4, nearly two seconds before he reached the mouth, so a full stop there would very likely have shown it to him and he would have let it go, as the technician did a week earlier. Held below the other influence findings because the margin from a stop at 38 m is thin and the effect of a sign on the truck rests on the operator's own account.
 - Finalised: yes
@@ -785,7 +785,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Haul operators rostered for fourteen consecutive 12.5 hour night shifts
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The roster, the site access records and the contractor's fatigue standard are documentary.
 - Note on Influence: Failed on the evidence, not dismissed. The one mechanism the roster could have worked through here, a slow or absent response, is contradicted by the recorded data, and the sight line removes the margin a faster response would have needed.
 - Note on Importance: A standing exposure built into the roster rather than a feature of one night.
@@ -851,7 +851,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Night shift extrication waits on a second responder called from the village
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - very likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The roster, the response log and the post-incident review agree on the times.
 - Note on Influence: The collision, the injuries and their severity were complete before the emergency response was paged. There is no path by which the response time affected this occurrence or its outcome, and the post-incident review says so on clinical grounds.
 - Note on Importance: A known, structural gap in a last-line defence, on every night shift, that the site's own review has already measured at nine minutes.
@@ -885,7 +885,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Sight line of 41 m at the spur against a 96 m stopping distance
 - Lane: Local Conditions
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - very likely / Importance Not tested
 - Note on Existence: Surveyed to the eye heights of both vehicles by the mine survey department, and independently described by the hazard report seven days earlier.
 - Note on Influence: The geometry put the first sight of the light vehicle's beacon at 53 m and of the vehicle itself at 41 m, against a truck needing 96 m to stop from the posted speed, and about 68 m on brakes alone from 37 km/h at the recorded 0.78 m/s2. With twice the sight line, the same 1.4 second response and the same braking stop the truck short of the spur. The 10% allows that a sight line is only fatal once something is in it, and the other objects on the map are what put something in it.
 - Finalised: yes
@@ -965,14 +965,14 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Neither driver made a positive call before entering the intersection
 - Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Pass - likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - likely / Importance Not tested
 - Note on Existence: Established by a continuous recording of the whole period and confirmed by all three interviews.
 - Note on Influence: A call from either vehicle would have been heard by the other, by dispatch and by the supervisor, and the dispatcher was already tracking the truck closely enough to place it. Discounted from certainty because a call gives knowledge, not separation, and the two vehicles still had to resolve who went first over 41 m of sight line.
 - Finalised: yes
 - Evidence: The pit channel was logged continuously and the investigator listened to the whole period from the shift's return from crib to two minutes after the collision. There is no transmission by either vehicle about the RL 312 spur, the dewatering bore, or a light vehicle being anywhere in the Stage 4 pit. HT-407 called at each listed intersection it passed and was acknowledged: the RL 360 crossover going up at 02:28 and coming down at 02:46:21, and the ROM pad turn-off at 02:37. LV-118 made no transmission on the channel at all that shift beyond logging on at 18:04 (10:04 UTC), at the start of shift. No call was required: BIN-TMP-004 clause 4.3.2 requires none at an intersection not listed at Appendix B, and this one is not listed. The truck operator, the light vehicle driver and the night shift supervisor each described the same practice independently and without being led: calls are made at the nine intersections on the crib room board and at no others, and the supervisor said plainly that he has never corrected anybody for not calling elsewhere and that requiring calls everywhere would make the channel unusable.
 - Significance: The one action that would have put each vehicle in the other's knowledge was available, cost nothing, and was on neither driver's mind, because no document put it there and the local practice matched the document exactly: the same truck had called at the crossover 51 seconds earlier.
 - Why RAD-2026-0332, transcribed 17/08/2026, verified by a second investigator matters: What was actually said, in order, across the whole period. It shows the trucks calling at every listed intersection they passed, including HT-407 at the RL 360 crossover 51 seconds before the collision, and no call by either vehicle about the spur, the ramp or a light vehicle being anywhere in the pit. It also fixes the emergency response times from the collision onwards.
-- Attached extract (Pit channel radio extract, 02:20 to 02:52 local (18:20 to 18:52 UTC)) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (Pit channel radio extract, 02:20 to 02:52 local (18:20 to 18:52 UTC)) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
   18:22:41  Dispatch      All Stage 4 units, crib's done, back to work please.
   18:22:49  HT-411        411 rolling.
@@ -1072,7 +1072,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Light vehicle drove out of the spur onto the ramp without stopping
 - Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Pass - extremely likely / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - extremely likely / Importance Not tested
 - Note on Existence: His own account, volunteered and then corrected against his own interest, agrees with the collision awareness log and the scene measurements.
 - Note on Influence: Without the light vehicle on the ramp there is no collision, and driving out without stopping is the proximate step. Had he stopped at the mouth and looked again, the truck was already inside his view from there, and he would very likely have seen it and let it pass, as the technician did by reversing on 04/08. The 5% allows that a stop is only as good as the look from it, at 38 m.
 - Finalised: yes
@@ -1335,7 +1335,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### The haul truck's front left struck the right side of the light vehicle at 24 km/h
 - Lane: Occurrence Events
-- Tests: Existence Pass - virtually certain / Influence Pass - virtually certain / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - stated plainly (state it as fact, with no probability word) / Importance Not tested
 - Note on Existence: Recorded data, the damage pattern and the debris field all agree.
 - Note on Influence: The impact is the mechanism by which the convergence became an injury.
 - Finalised: yes
@@ -1420,7 +1420,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### The light vehicle was pushed 18 m down the ramp and rolled onto its left side
 - Lane: Occurrence Events
-- Tests: Existence Pass - virtually certain / Influence Pass - virtually certain / Importance Not tested
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Pass - stated plainly (state it as fact, with no probability word) / Importance Not tested
 - Note on Existence: Scene measurements, the vehicle examination and the medical record agree.
 - Note on Influence: The roll-over is how the collision produced the injuries that make this a serious occurrence.
 - Finalised: yes
@@ -1509,11 +1509,11 @@ One line per object that passed Influence and leads, through other such objects,
   ```
 - Led to: Light vehicle driver seriously injured in a collision with a haul truck on the main ramp
 
-## Other risk factors (failed Influence, passed Importance)
+## Other factors that increased risk (not shown to have contributed, passed Importance - never written as having contributed)
 
 ### Haul operators rostered for fourteen consecutive 12.5 hour night shifts (safety issue)
 - Lane: Organisational Influences
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The roster, the site access records and the contractor's fatigue standard are documentary.
 - Note on Influence: Failed on the evidence, not dismissed. The one mechanism the roster could have worked through here, a slow or absent response, is contradicted by the recorded data, and the sight line removes the margin a faster response would have needed.
 - Note on Importance: A standing exposure built into the roster rather than a feature of one night.
@@ -1579,7 +1579,7 @@ One line per object that passed Influence and leads, through other such objects,
 
 ### Night shift extrication waits on a second responder called from the village (safety issue)
 - Lane: Risk Controls
-- Tests: Existence Pass - virtually certain / Influence Fail - unlikely / Importance Pass - very likely
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: The roster, the response log and the post-incident review agree on the times.
 - Note on Influence: The collision, the injuries and their severity were complete before the emergency response was paged. There is no path by which the response time affected this occurrence or its outcome, and the post-incident review says so on clinical grounds.
 - Note on Importance: A known, structural gap in a last-line defence, on every night shift, that the site's own review has already measured at nine minutes.
@@ -1609,249 +1609,18 @@ One line per object that passed Influence and leads, through other such objects,
   injuries were stable and the patient was conscious throughout.
   ```
 
-## Positive events
-
-### Truck operator braked and steered right within 1.4 seconds of the beacon appearing
-- Lane: Individual Actions
-- Tests: Existence Pass - virtually certain / Influence Pass - very likely / Importance Not tested
-- Note on Existence: Recorded data throughout, corroborated by the scene marks.
-- Note on Influence: Recorded as a decrease in risk. Braking from 37 to 24 km/h in 4.6 seconds took about 58% of the impact energy out, since (24/37) squared is 0.42, and the steering input turned the truck away from the open edge.
-- Finalised: yes
-- Evidence: The download records the last steady data point at 02:47:06.0 (18:47:06.0 UTC) at 37 km/h, 53 m above the spur mouth, which is where the survey puts the first sight of a light vehicle's beacon over the crest, and service brake pressure rising from 0 to 620 kPa in 0.4 seconds from 02:47:07.4, 38.5 m above the mouth, with the retarder taken to maximum and 14 degrees of right steering input in the same movement. That is a 1.4 second response, inside the 1.5 seconds the plan's own stopping distance calculation allows. Mean deceleration from the brake application to the collision was 0.78 m/s2 net, against the unit's tested 0.80. Impact speed was 24 km/h, six seconds after the beacon came into view; with no braking it would have been 37 km/h. The scene shows the braked scuff deviating 1.4 m right over its first 20 m, away from the open side of the road and towards the wall; to his left was the pit edge and a drop of more than 100 m. He stopped 19 m below the intersection, called the collision, followed the dispatcher's instruction to stay in the cab until the ramp was stopped, then went down and stayed with the driver until the response team arrived.
-- Significance: The difference between a 37 km/h and a 24 km/h impact on the side of a light vehicle is the difference between the injuries actually sustained and a very different outcome. Steering towards the wall kept the push running down the ramp, so the vehicle came to rest against the pit side windrow rather than being driven through it and over the edge.
-- Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
-- Attached extract (Fleet management system download, HT-407) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  **Haul truck HT-407, descending the main ramp, empty.**
-  
-  | Time (UTC) | Speed | Position | Note |
-  | --- | --- | --- | --- |
-  | 18:45:58 | 39 km/h | RL 384, main ramp | Second cycle after the crib break; tray down, empty |
-  | 18:46:31 | 38 km/h | RL 351 | Retarder on the second position, steady descent |
-  | 18:47:06.0 | 37 km/h | RL 317, 53 m above the spur mouth | Last steady data point before the brake application |
-  | 18:47:07.4 | 37 km/h | RL 316, 38.5 m above the spur mouth | Service brake pressure rises from 0 to 620 kPa in 0.4 s; retarder to maximum; steering input 14 degrees right |
-  | 18:47:09.2 | 32 km/h | RL 314, 21.4 m above the spur mouth | CAS proximity event logged (see below); no alert raised in cab |
-  | 18:47:12.0 | 24 km/h | RL 312, spur intersection | Deceleration spike; collision |
-  | 18:47:19 | 0 km/h | 19 m below the intersection | Vehicle stationary, park brake applied |
-  
-  Braking analysis: 1.4 seconds elapsed between the last steady-state data
-  point and the first brake pressure rise, which is the operator's response
-  time on this download. Mean deceleration from the brake application to the
-  collision was 0.78 m/s2 net of the grade (37 km/h to 24 km/h in 4.6
-  seconds, over 39 m of road), against 0.80 m/s2 recorded for this unit in
-  the monthly brake performance test on 03/08/2026. On a 9.1 per cent descent
-  gravity takes about 0.88 m/s2 off what the brakes produce, which is why an
-  empty truck's net figure on this ramp sits near 0.8. The retarder and the
-  service brakes performed as specified throughout. Had no braking been
-  applied the collision speed would have been 37 km/h rather than 24 km/h.
-  The impact and the push took the truck to about 20 km/h, and it came to rest
-  about seven seconds after the collision.
-  
-  Road network: the FMS in-cab map for the Stage 4 pit was last published on
-  24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
-  31/07/2026. The in-cab display therefore showed the main ramp with no
-  intersection at RL 312 on the night of the occurrence. Publishing a revised
-  road network is a survey task raised by a management of change record; no
-  such record exists for the spur.
-  
-  **Light vehicle LV-118.** LV-118 is not dispatched and carries no FMS. Its
-  CAS transponder is a passive tag. Its movements are known only from the CAS
-  proximity log, the driver's account and the scene evidence.
-  ```
-- Why INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery matters: The physical record of the collision: where the braking began, where the impact was, how far the light vehicle was pushed, where it went over, and that the restraint and the roll-over protection did their work.
-- Attached extract (Scene examination, RL 312 intersection) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  The main ramp at RL 312 runs approximately north-west on a 9.1 per cent
-  descending grade, 24 m wide between windrows, surface dry and well
-  maintained, no corrugation or loose material beyond the normal running
-  surface. Traffic on the ramp keeps left, so a descending truck runs on the
-  open, pit side of the road and an ascending vehicle on the wall side. The RL
-  312 dewatering spur joins the ramp on a descending truck's left, the open
-  side, on the inside of a left-hand bend, at an included angle of 71
-  degrees. LV-118 was turning right out of the spur to go up the ramp, which
-  took it across the descending lane with its right side towards a truck
-  coming down.
-  
-  Marks recovered, measured from the up-ramp edge of the spur mouth:
-  
-  | Mark | Detail |
-  | --- | --- |
-  | HT-407 left front tyre, braked | Continuous scuff commencing 38.5 m up-ramp of the spur mouth and running 58 m to the truck's resting position |
-  | HT-407 steering | The scuff deviates 1.4 m to the right over its first 20 m, consistent with the 14 degree steering input on the download |
-  | Impact position | 6.2 m into the ramp from the spur mouth, 3.1 m out from the toe of the inner (pit side) windrow |
-  | LV-118 gouge | Continuous gouge from the impact position running 18.4 m down-ramp, changing at 11.2 m from tyre scuff to body panel gouge, which is where the vehicle went over |
-  | LV-118 rest position | On its left side, against the inner windrow, 18.4 m down-ramp of the impact position, facing down-ramp |
-  | Debris | Right-side glass and mirror fragments from 4.8 m to 14 m down-ramp of the impact position |
-  
-  LV-118 damage is concentrated on the right side from the B pillar forward.
-  The roll-over protection structure is deformed inward at the right rear
-  mounting but was not breached. The driver's seatbelt was found fastened and
-  the webbing showed loading marks. The 4.5 m amber beacon whip was sheared at
-  its base and recovered 9 m from the vehicle; its lamp was tested after
-  recovery and worked.
-  
-  HT-407 damage is confined to the front left bumper, the left mudguard and
-  the lower two steps of the access ladder. There is no damage above the
-  bumper line.
-  ```
-- Led to: Light vehicle driver seriously injured in a collision with a haul truck on the main ramp
-
-## Excluded hypotheses (retain in report as ruled out)
-
-### Ramp surface wet or slippery at and above the intersection
-- Lane: Local Conditions
-- Tests: Existence Fail - very unlikely / Influence Not tested / Importance Not tested
-- Note on Existence: Three independent sources agree: the weather record, the surface as examined, and the deceleration actually achieved, which is the figure the truck achieves dry.
-- Finalised: yes
-- Evidence: Hypothesis tested because an 18 m push down a 9 per cent grade invites a question about the surface. It fails. The met station records no precipitation on the night and the last rainfall at the site was 26 days before the occurrence. The water cart log puts the last pass on that section at 01:10 (17:10 UTC), 1 hour 37 minutes before, and the standing night shift instruction is a pass every 90 minutes, so the surface had been drying for longer than the interval rather than freshly watered. The investigator examined the ramp at 06:20 local and found it dry throughout, with no damp patches, ponding or greasy film at or above the intersection. The braked tyre scuff runs continuously for 58 m with no sign of a locked or sliding wheel, and the download gives a mean deceleration of 0.78 m/s2 net, against the unit's own tested 0.80 and 0.82 on the same dry grade. There is no evidence of a wet or slippery surface from any source.
-- Why INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery matters: The physical record of the collision: where the braking began, where the impact was, how far the light vehicle was pushed, where it went over, and that the restraint and the roll-over protection did their work.
-- Attached extract (Scene examination, RL 312 intersection) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  The main ramp at RL 312 runs approximately north-west on a 9.1 per cent
-  descending grade, 24 m wide between windrows, surface dry and well
-  maintained, no corrugation or loose material beyond the normal running
-  surface. Traffic on the ramp keeps left, so a descending truck runs on the
-  open, pit side of the road and an ascending vehicle on the wall side. The RL
-  312 dewatering spur joins the ramp on a descending truck's left, the open
-  side, on the inside of a left-hand bend, at an included angle of 71
-  degrees. LV-118 was turning right out of the spur to go up the ramp, which
-  took it across the descending lane with its right side towards a truck
-  coming down.
-  
-  Marks recovered, measured from the up-ramp edge of the spur mouth:
-  
-  | Mark | Detail |
-  | --- | --- |
-  | HT-407 left front tyre, braked | Continuous scuff commencing 38.5 m up-ramp of the spur mouth and running 58 m to the truck's resting position |
-  | HT-407 steering | The scuff deviates 1.4 m to the right over its first 20 m, consistent with the 14 degree steering input on the download |
-  | Impact position | 6.2 m into the ramp from the spur mouth, 3.1 m out from the toe of the inner (pit side) windrow |
-  | LV-118 gouge | Continuous gouge from the impact position running 18.4 m down-ramp, changing at 11.2 m from tyre scuff to body panel gouge, which is where the vehicle went over |
-  | LV-118 rest position | On its left side, against the inner windrow, 18.4 m down-ramp of the impact position, facing down-ramp |
-  | Debris | Right-side glass and mirror fragments from 4.8 m to 14 m down-ramp of the impact position |
-  
-  LV-118 damage is concentrated on the right side from the B pillar forward.
-  The roll-over protection structure is deformed inward at the right rear
-  mounting but was not breached. The driver's seatbelt was found fastened and
-  the webbing showed loading marks. The 4.5 m amber beacon whip was sheared at
-  its base and recovered 9 m from the vehicle; its lamp was tested after
-  recovery and worked.
-  
-  HT-407 damage is confined to the front left bumper, the left mudguard and
-  the lower two steps of the access ladder. There is no damage above the
-  bumper line.
-  ```
-- Why Met station, water cart log and fixed dust monitor records, night of 11 to 12/08/2026 matters: Disposes of the road surface as a factor and gives the dust hypothesis everything there is to give it: a water cart pass seven minutes overdue and a particulate reading well above the shift mean and well below the site trigger. It is not a measurement of what could be seen.
-- Attached extract (Light, surface, weather and dust records) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
-  ```
-  **Light.** The occurrence was at 02:47 local, in darkness. There is no fixed
-  lighting anywhere in the Stage 4 pit; the only lighting is vehicle lighting
-  and the light plants at the loading face, 1.1 km away and out of sight
-  behind the crest. Moonset was at 23:18 local the previous evening.
-  
-  **Surface and weather.** Bindarra met station, ROM pad: wind south-east 8
-  km/h, temperature 9 degrees, no precipitation. The last recorded rainfall at
-  the site was 26 days before the occurrence. The investigator examined the
-  ramp surface at 06:20 local and found it dry throughout, with no damp
-  patches, ponding or greasy film at or above the intersection.
-  
-  **Water cart and dust.** The water cart log records the main ramp between RL
-  280 and RL 400 last watered at 01:10 local (17:10 UTC), 1 hour 37 minutes
-  before the occurrence. The standing instruction on night shift is a ramp pass
-  every 90 minutes, so a pass was 7 minutes overdue. The fixed dust monitor on
-  the RL 328 bench beside the ramp, 180 m up-ramp of the intersection and above
-  the grade break, logged PM10 at 142
-  micrograms per cubic metre in the 02:40 to 02:50 local interval (18:40 to
-  18:50 UTC), against a shift mean of 88 and a site trigger of 250. That is a
-  measure of airborne particulate at the monitor head. Nothing at Bindarra
-  measures visibility, and no measurement exists of what could be seen from
-  either cab on the night.
-  ```
-
-### Service brakes delivered less than their tested deceleration during the stop
-- Lane: Occurrence Events
-- Tests: Existence Fail - very unlikely / Influence Not tested / Importance Not tested
-- Note on Existence: Two performance tests either side of the occurrence and the occurrence download itself agree to within 5 per cent, and no defect history exists.
-- Finalised: yes
-- Evidence: Hypothesis tested because a 220 tonne truck that does not stop in the distance available raises the brakes first. It fails. The monthly brake performance test on 03/08/2026, eight days before, gave a mean deceleration of 0.80 m/s2 net in the empty condition on a 9 per cent descending grade. The test repeated on 14/08/2026 before the unit returned to service gave 0.82. The download of the occurrence itself gives 0.78 over the 4.6 seconds of braking, 37 km/h to 24 km/h, which is inside the normal scatter of the two tests. Service brake pressure rose from 0 to 620 kPa in 0.4 seconds, the retarder was at maximum throughout, and no brake, retarder or park brake defect was raised against the unit in the twelve months before the occurrence. The pre-start check sheet for 11/08/2026 is complete and records no defects. The braking system performed to specification before, during and after the occurrence.
-- Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
-- Attached extract (Fleet management system download, HT-407) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  **Haul truck HT-407, descending the main ramp, empty.**
-  
-  | Time (UTC) | Speed | Position | Note |
-  | --- | --- | --- | --- |
-  | 18:45:58 | 39 km/h | RL 384, main ramp | Second cycle after the crib break; tray down, empty |
-  | 18:46:31 | 38 km/h | RL 351 | Retarder on the second position, steady descent |
-  | 18:47:06.0 | 37 km/h | RL 317, 53 m above the spur mouth | Last steady data point before the brake application |
-  | 18:47:07.4 | 37 km/h | RL 316, 38.5 m above the spur mouth | Service brake pressure rises from 0 to 620 kPa in 0.4 s; retarder to maximum; steering input 14 degrees right |
-  | 18:47:09.2 | 32 km/h | RL 314, 21.4 m above the spur mouth | CAS proximity event logged (see below); no alert raised in cab |
-  | 18:47:12.0 | 24 km/h | RL 312, spur intersection | Deceleration spike; collision |
-  | 18:47:19 | 0 km/h | 19 m below the intersection | Vehicle stationary, park brake applied |
-  
-  Braking analysis: 1.4 seconds elapsed between the last steady-state data
-  point and the first brake pressure rise, which is the operator's response
-  time on this download. Mean deceleration from the brake application to the
-  collision was 0.78 m/s2 net of the grade (37 km/h to 24 km/h in 4.6
-  seconds, over 39 m of road), against 0.80 m/s2 recorded for this unit in
-  the monthly brake performance test on 03/08/2026. On a 9.1 per cent descent
-  gravity takes about 0.88 m/s2 off what the brakes produce, which is why an
-  empty truck's net figure on this ramp sits near 0.8. The retarder and the
-  service brakes performed as specified throughout. Had no braking been
-  applied the collision speed would have been 37 km/h rather than 24 km/h.
-  The impact and the push took the truck to about 20 km/h, and it came to rest
-  about seven seconds after the collision.
-  
-  Road network: the FMS in-cab map for the Stage 4 pit was last published on
-  24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
-  31/07/2026. The in-cab display therefore showed the main ramp with no
-  intersection at RL 312 on the night of the occurrence. Publishing a revised
-  road network is a survey task raised by a management of change record; no
-  such record exists for the spur.
-  
-  **Light vehicle LV-118.** LV-118 is not dispatched and carries no FMS. Its
-  CAS transponder is a passive tag. Its movements are known only from the CAS
-  proximity log, the driver's account and the scene evidence.
-  ```
-- Why Tarrowen asset register and Orrabinda light vehicle register, obtained 13/08/2026 matters: Disposes of the equipment. The truck's brakes were tested eight days before the occurrence and three days after it, at 0.80 and 0.82 m/s2 net, and the download in between gives 0.78. The light vehicle was serviceable and its beacon worked.
-- Attached extract (Equipment maintenance, inspection and brake test records) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  Tarrowen Mining Services asset
-  register and maintenance history, obtained 13/08/2026. 220 t class rigid
-  haul truck, commissioned 03/2021, 31,480 engine hours. Last 500 hour service
-  28/07/2026, no defects carried. The monthly brake performance test required
-  by the contractor's standard was carried out on 03/08/2026 and passed, with
-  a measured mean deceleration of 0.80 m/s2 net, in the empty condition on a
-  9 per cent descending grade. The pre-start check sheet for 11/08/2026 is complete and records
-  no defects. A brake performance test carried out on 14/08/2026 after the
-  collision, before the unit returned to service, gave 0.82 m/s2 net on the
-  same grade. The
-  retarder, the service brakes and the park brake all met specification before
-  and after the occurrence. No defect was raised against the lighting, the
-  mirrors, the cameras or the cab glass in the twelve months before the
-  occurrence.
-  
-  **Light vehicle LV-118 record.** Orrabinda Resources light vehicle register.
-  4WD utility, in service 02/2024, 61,200 km. Last periodic service
-  17/07/2026, 4,100 km before the occurrence. Fitted with a certified
-  roll-over protection structure, a 4.5 m amber beacon whip, reflective
-  marking to the site standard, and a UHF radio. The light vehicle inspection
-  sheet for the week of 09/08/2026 records all items serviceable. The beacon
-  lamp was tested after recovery and worked; the whip was sheared at its base
-  in the roll-over.
-  ```
-
-## Unresolved matters (examined, testing inconclusive - no conclusion may be drawn, but each MUST be discussed in the report: what the evidence showed, the argument either way, and why it could not be settled)
-
 ### Airborne dust on the ramp above the intersection during the truck's approach
 - Lane: Local Conditions
-- Tests: Existence Pass - likely / Influence Inconclusive - about as likely as not / Importance Not tested
+- Tests: Existence Pass - likely / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute) / Importance Pass
 - Note on Existence: Accepted at 70%. The deviation is real, in the right place, above the grade break the truck came over, and at the right time, at half as much again as the shift mean with the cart pass overdue. The driver's clear air is an honest account, but of the spur below the windrow, slow or stopped, not of the ramp above the crest where the truck was, which is why the dust is likely rather than certain.
-- Note on Influence: Inconclusive at 40%, and recorded as inconclusive rather than failed. The case against is strong. What stops it failing outright is that the sighting is inferred from the last steady data point and the survey, not recorded, so the record cannot exclude dust costing a fraction of a second at the edge of the lights. The report owes the reader this reasoning rather than silence.
+- Note on Influence: Failed: a contribution is not shown. The case against is strong. What keeps it on the map rather than dropped is that the sighting is inferred from the last steady data point and the survey, not recorded, so the record cannot exclude dust costing a fraction of a second at the edge of the lights. The report owes the reader this reasoning rather than silence.
+- Note on Importance: A dust control run to an interval and a particulate trigger, with nothing measuring visibility, on the ramp where trucks descend into an unlit pit. Whether it delayed this sighting does not decide whether it is worth addressing.
 - Finalised: no
 - Evidence for: The water cart's last pass on that section was 1 hour 37 minutes before the occurrence against a standing 90 minute interval, so a pass was 7 minutes overdue. The fixed dust monitor on the RL 328 bench beside the ramp, 180 m up-ramp of the intersection and above the grade break the truck came over, logged PM10 at 142 micrograms per cubic metre in the ten minutes covering the occurrence, against a shift mean of 88. The truck operator described dust hanging on the ramp, said the cart had been through earlier and it dries out, and the descent was behind his own lights into an unlit pit, which is the condition in which airborne dust is worst for a driver.
 - Evidence against: The reading of 142 is well below the site trigger of 250 and is a measure of particulate at a monitor head, not of what could be seen from either cab; nothing at Bindarra measures visibility. The light vehicle driver was firm that the air was clear, that he could see the ramp surface and the windrow, and that the dust at Bindarra is nothing like the other sites he works at.
 - Evidence for influence: Dust hanging in the truck's lights over the crest is the condition in which a driver picks out a beacon late, and the operator described dust hanging around on the descent.
 - Evidence against influence: The beacon was in view from 53 m, the first point at which the survey says it could be seen at all, in perfectly clear air, and the download puts the truck there at its last steady data point. A sighting at the geometric limit leaves dust nothing to explain. The operator himself declined to say it made a difference, and a 1.4 second response from that point, inside the plan's own allowance, leaves no room for a delay to hide in.
+- Importance: It was not shown to have contributed to this occurrence and it is still worth reporting. The water cart's pass on that section was 7 minutes overdue against the standing 90 minute interval, and the monitor above the grade break logged PM10 at half as much again as the shift mean. The site measures particulate at a monitor head against a trigger of 250, and nothing at Bindarra measures what can be seen from a cab. A descent behind the truck's own lights into an unlit pit is the condition in which airborne dust is worst for a driver, and the operator described dust hanging on the ramp that night.
 - Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
 - Attached extract (Fleet management system download, HT-407) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1945,13 +1714,244 @@ One line per object that passed Influence and leads, through other such objects,
   measures visibility, and no measurement exists of what could be seen from
   either cab on the night.
   ```
-- Led to: Neither driver aware of the other until the truck came over the crest
+
+## Positive events
+
+### Truck operator braked and steered right within 1.4 seconds of the beacon appearing
+- Lane: Individual Actions
+- Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Not a contribution test - this reduced risk (say what it limited; never say it contributed)
+- Note on Existence: Recorded data throughout, corroborated by the scene marks.
+- Finalised: yes
+- Evidence: The download records the last steady data point at 02:47:06.0 (18:47:06.0 UTC) at 37 km/h, 53 m above the spur mouth, which is where the survey puts the first sight of a light vehicle's beacon over the crest, and service brake pressure rising from 0 to 620 kPa in 0.4 seconds from 02:47:07.4, 38.5 m above the mouth, with the retarder taken to maximum and 14 degrees of right steering input in the same movement. That is a 1.4 second response, inside the 1.5 seconds the plan's own stopping distance calculation allows. Mean deceleration from the brake application to the collision was 0.78 m/s2 net, against the unit's tested 0.80. Impact speed was 24 km/h, six seconds after the beacon came into view; with no braking it would have been 37 km/h. The scene shows the braked scuff deviating 1.4 m right over its first 20 m, away from the open side of the road and towards the wall; to his left was the pit edge and a drop of more than 100 m. He stopped 19 m below the intersection, called the collision, followed the dispatcher's instruction to stay in the cab until the ramp was stopped, then went down and stayed with the driver until the response team arrived.
+- What it limited: The difference between a 37 km/h and a 24 km/h impact on the side of a light vehicle is the difference between the injuries actually sustained and a very different outcome. Steering towards the wall kept the push running down the ramp, so the vehicle came to rest against the pit side windrow rather than being driven through it and over the edge. Braking from 37 to 24 km/h in 4.6 seconds took about 58% of the impact energy out, since (24/37) squared is 0.42, and the steering input turned the truck away from the open edge.
+- Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
+- Attached extract (Fleet management system download, HT-407) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  **Haul truck HT-407, descending the main ramp, empty.**
+  
+  | Time (UTC) | Speed | Position | Note |
+  | --- | --- | --- | --- |
+  | 18:45:58 | 39 km/h | RL 384, main ramp | Second cycle after the crib break; tray down, empty |
+  | 18:46:31 | 38 km/h | RL 351 | Retarder on the second position, steady descent |
+  | 18:47:06.0 | 37 km/h | RL 317, 53 m above the spur mouth | Last steady data point before the brake application |
+  | 18:47:07.4 | 37 km/h | RL 316, 38.5 m above the spur mouth | Service brake pressure rises from 0 to 620 kPa in 0.4 s; retarder to maximum; steering input 14 degrees right |
+  | 18:47:09.2 | 32 km/h | RL 314, 21.4 m above the spur mouth | CAS proximity event logged (see below); no alert raised in cab |
+  | 18:47:12.0 | 24 km/h | RL 312, spur intersection | Deceleration spike; collision |
+  | 18:47:19 | 0 km/h | 19 m below the intersection | Vehicle stationary, park brake applied |
+  
+  Braking analysis: 1.4 seconds elapsed between the last steady-state data
+  point and the first brake pressure rise, which is the operator's response
+  time on this download. Mean deceleration from the brake application to the
+  collision was 0.78 m/s2 net of the grade (37 km/h to 24 km/h in 4.6
+  seconds, over 39 m of road), against 0.80 m/s2 recorded for this unit in
+  the monthly brake performance test on 03/08/2026. On a 9.1 per cent descent
+  gravity takes about 0.88 m/s2 off what the brakes produce, which is why an
+  empty truck's net figure on this ramp sits near 0.8. The retarder and the
+  service brakes performed as specified throughout. Had no braking been
+  applied the collision speed would have been 37 km/h rather than 24 km/h.
+  The impact and the push took the truck to about 20 km/h, and it came to rest
+  about seven seconds after the collision.
+  
+  Road network: the FMS in-cab map for the Stage 4 pit was last published on
+  24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
+  31/07/2026. The in-cab display therefore showed the main ramp with no
+  intersection at RL 312 on the night of the occurrence. Publishing a revised
+  road network is a survey task raised by a management of change record; no
+  such record exists for the spur.
+  
+  **Light vehicle LV-118.** LV-118 is not dispatched and carries no FMS. Its
+  CAS transponder is a passive tag. Its movements are known only from the CAS
+  proximity log, the driver's account and the scene evidence.
+  ```
+- Why INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery matters: The physical record of the collision: where the braking began, where the impact was, how far the light vehicle was pushed, where it went over, and that the restraint and the roll-over protection did their work.
+- Attached extract (Scene examination, RL 312 intersection) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  The main ramp at RL 312 runs approximately north-west on a 9.1 per cent
+  descending grade, 24 m wide between windrows, surface dry and well
+  maintained, no corrugation or loose material beyond the normal running
+  surface. Traffic on the ramp keeps left, so a descending truck runs on the
+  open, pit side of the road and an ascending vehicle on the wall side. The RL
+  312 dewatering spur joins the ramp on a descending truck's left, the open
+  side, on the inside of a left-hand bend, at an included angle of 71
+  degrees. LV-118 was turning right out of the spur to go up the ramp, which
+  took it across the descending lane with its right side towards a truck
+  coming down.
+  
+  Marks recovered, measured from the up-ramp edge of the spur mouth:
+  
+  | Mark | Detail |
+  | --- | --- |
+  | HT-407 left front tyre, braked | Continuous scuff commencing 38.5 m up-ramp of the spur mouth and running 58 m to the truck's resting position |
+  | HT-407 steering | The scuff deviates 1.4 m to the right over its first 20 m, consistent with the 14 degree steering input on the download |
+  | Impact position | 6.2 m into the ramp from the spur mouth, 3.1 m out from the toe of the inner (pit side) windrow |
+  | LV-118 gouge | Continuous gouge from the impact position running 18.4 m down-ramp, changing at 11.2 m from tyre scuff to body panel gouge, which is where the vehicle went over |
+  | LV-118 rest position | On its left side, against the inner windrow, 18.4 m down-ramp of the impact position, facing down-ramp |
+  | Debris | Right-side glass and mirror fragments from 4.8 m to 14 m down-ramp of the impact position |
+  
+  LV-118 damage is concentrated on the right side from the B pillar forward.
+  The roll-over protection structure is deformed inward at the right rear
+  mounting but was not breached. The driver's seatbelt was found fastened and
+  the webbing showed loading marks. The 4.5 m amber beacon whip was sheared at
+  its base and recovered 9 m from the vehicle; its lamp was tested after
+  recovery and worked.
+  
+  HT-407 damage is confined to the front left bumper, the left mudguard and
+  the lower two steps of the access ladder. There is no damage above the
+  bumper line.
+  ```
+- Led to: Light vehicle driver seriously injured in a collision with a haul truck on the main ramp
+
+## Excluded hypotheses (not supported by the evidence - retain in report as considered and not supported, never as ruled out and never as the opposite being true)
+
+### Ramp surface wet or slippery at and above the intersection
+- Lane: Local Conditions
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: Three independent sources agree: the weather record, the surface as examined, and the deceleration actually achieved, which is the figure the truck achieves dry.
+- Finalised: yes
+- Evidence: Hypothesis tested because an 18 m push down a 9 per cent grade invites a question about the surface. It fails. The met station records no precipitation on the night and the last rainfall at the site was 26 days before the occurrence. The water cart log puts the last pass on that section at 01:10 (17:10 UTC), 1 hour 37 minutes before, and the standing night shift instruction is a pass every 90 minutes, so the surface had been drying for longer than the interval rather than freshly watered. The investigator examined the ramp at 06:20 local and found it dry throughout, with no damp patches, ponding or greasy film at or above the intersection. The braked tyre scuff runs continuously for 58 m with no sign of a locked or sliding wheel, and the download gives a mean deceleration of 0.78 m/s2 net, against the unit's own tested 0.80 and 0.82 on the same dry grade. There is no evidence of a wet or slippery surface from any source.
+- Why INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery matters: The physical record of the collision: where the braking began, where the impact was, how far the light vehicle was pushed, where it went over, and that the restraint and the roll-over protection did their work.
+- Attached extract (Scene examination, RL 312 intersection) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  The main ramp at RL 312 runs approximately north-west on a 9.1 per cent
+  descending grade, 24 m wide between windrows, surface dry and well
+  maintained, no corrugation or loose material beyond the normal running
+  surface. Traffic on the ramp keeps left, so a descending truck runs on the
+  open, pit side of the road and an ascending vehicle on the wall side. The RL
+  312 dewatering spur joins the ramp on a descending truck's left, the open
+  side, on the inside of a left-hand bend, at an included angle of 71
+  degrees. LV-118 was turning right out of the spur to go up the ramp, which
+  took it across the descending lane with its right side towards a truck
+  coming down.
+  
+  Marks recovered, measured from the up-ramp edge of the spur mouth:
+  
+  | Mark | Detail |
+  | --- | --- |
+  | HT-407 left front tyre, braked | Continuous scuff commencing 38.5 m up-ramp of the spur mouth and running 58 m to the truck's resting position |
+  | HT-407 steering | The scuff deviates 1.4 m to the right over its first 20 m, consistent with the 14 degree steering input on the download |
+  | Impact position | 6.2 m into the ramp from the spur mouth, 3.1 m out from the toe of the inner (pit side) windrow |
+  | LV-118 gouge | Continuous gouge from the impact position running 18.4 m down-ramp, changing at 11.2 m from tyre scuff to body panel gouge, which is where the vehicle went over |
+  | LV-118 rest position | On its left side, against the inner windrow, 18.4 m down-ramp of the impact position, facing down-ramp |
+  | Debris | Right-side glass and mirror fragments from 4.8 m to 14 m down-ramp of the impact position |
+  
+  LV-118 damage is concentrated on the right side from the B pillar forward.
+  The roll-over protection structure is deformed inward at the right rear
+  mounting but was not breached. The driver's seatbelt was found fastened and
+  the webbing showed loading marks. The 4.5 m amber beacon whip was sheared at
+  its base and recovered 9 m from the vehicle; its lamp was tested after
+  recovery and worked.
+  
+  HT-407 damage is confined to the front left bumper, the left mudguard and
+  the lower two steps of the access ladder. There is no damage above the
+  bumper line.
+  ```
+- Why Met station, water cart log and fixed dust monitor records, night of 11 to 12/08/2026 matters: Disposes of the road surface as a factor and gives the dust hypothesis everything there is to give it: a water cart pass seven minutes overdue and a particulate reading well above the shift mean and well below the site trigger. It is not a measurement of what could be seen.
+- Attached extract (Light, surface, weather and dust records) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  **Light.** The occurrence was at 02:47 local, in darkness. There is no fixed
+  lighting anywhere in the Stage 4 pit; the only lighting is vehicle lighting
+  and the light plants at the loading face, 1.1 km away and out of sight
+  behind the crest. Moonset was at 23:18 local the previous evening.
+  
+  **Surface and weather.** Bindarra met station, ROM pad: wind south-east 8
+  km/h, temperature 9 degrees, no precipitation. The last recorded rainfall at
+  the site was 26 days before the occurrence. The investigator examined the
+  ramp surface at 06:20 local and found it dry throughout, with no damp
+  patches, ponding or greasy film at or above the intersection.
+  
+  **Water cart and dust.** The water cart log records the main ramp between RL
+  280 and RL 400 last watered at 01:10 local (17:10 UTC), 1 hour 37 minutes
+  before the occurrence. The standing instruction on night shift is a ramp pass
+  every 90 minutes, so a pass was 7 minutes overdue. The fixed dust monitor on
+  the RL 328 bench beside the ramp, 180 m up-ramp of the intersection and above
+  the grade break, logged PM10 at 142
+  micrograms per cubic metre in the 02:40 to 02:50 local interval (18:40 to
+  18:50 UTC), against a shift mean of 88 and a site trigger of 250. That is a
+  measure of airborne particulate at the monitor head. Nothing at Bindarra
+  measures visibility, and no measurement exists of what could be seen from
+  either cab on the night.
+  ```
+
+### Service brakes delivered less than their tested deceleration during the stop
+- Lane: Occurrence Events
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: Two performance tests either side of the occurrence and the occurrence download itself agree to within 5 per cent, and no defect history exists.
+- Finalised: yes
+- Evidence: Hypothesis tested because a 220 tonne truck that does not stop in the distance available raises the brakes first. It fails. The monthly brake performance test on 03/08/2026, eight days before, gave a mean deceleration of 0.80 m/s2 net in the empty condition on a 9 per cent descending grade. The test repeated on 14/08/2026 before the unit returned to service gave 0.82. The download of the occurrence itself gives 0.78 over the 4.6 seconds of braking, 37 km/h to 24 km/h, which is inside the normal scatter of the two tests. Service brake pressure rose from 0 to 620 kPa in 0.4 seconds, the retarder was at maximum throughout, and no brake, retarder or park brake defect was raised against the unit in the twelve months before the occurrence. The pre-start check sheet for 11/08/2026 is complete and records no defects. The braking system performed to specification before, during and after the occurrence.
+- Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
+- Attached extract (Fleet management system download, HT-407) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  **Haul truck HT-407, descending the main ramp, empty.**
+  
+  | Time (UTC) | Speed | Position | Note |
+  | --- | --- | --- | --- |
+  | 18:45:58 | 39 km/h | RL 384, main ramp | Second cycle after the crib break; tray down, empty |
+  | 18:46:31 | 38 km/h | RL 351 | Retarder on the second position, steady descent |
+  | 18:47:06.0 | 37 km/h | RL 317, 53 m above the spur mouth | Last steady data point before the brake application |
+  | 18:47:07.4 | 37 km/h | RL 316, 38.5 m above the spur mouth | Service brake pressure rises from 0 to 620 kPa in 0.4 s; retarder to maximum; steering input 14 degrees right |
+  | 18:47:09.2 | 32 km/h | RL 314, 21.4 m above the spur mouth | CAS proximity event logged (see below); no alert raised in cab |
+  | 18:47:12.0 | 24 km/h | RL 312, spur intersection | Deceleration spike; collision |
+  | 18:47:19 | 0 km/h | 19 m below the intersection | Vehicle stationary, park brake applied |
+  
+  Braking analysis: 1.4 seconds elapsed between the last steady-state data
+  point and the first brake pressure rise, which is the operator's response
+  time on this download. Mean deceleration from the brake application to the
+  collision was 0.78 m/s2 net of the grade (37 km/h to 24 km/h in 4.6
+  seconds, over 39 m of road), against 0.80 m/s2 recorded for this unit in
+  the monthly brake performance test on 03/08/2026. On a 9.1 per cent descent
+  gravity takes about 0.88 m/s2 off what the brakes produce, which is why an
+  empty truck's net figure on this ramp sits near 0.8. The retarder and the
+  service brakes performed as specified throughout. Had no braking been
+  applied the collision speed would have been 37 km/h rather than 24 km/h.
+  The impact and the push took the truck to about 20 km/h, and it came to rest
+  about seven seconds after the collision.
+  
+  Road network: the FMS in-cab map for the Stage 4 pit was last published on
+  24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
+  31/07/2026. The in-cab display therefore showed the main ramp with no
+  intersection at RL 312 on the night of the occurrence. Publishing a revised
+  road network is a survey task raised by a management of change record; no
+  such record exists for the spur.
+  
+  **Light vehicle LV-118.** LV-118 is not dispatched and carries no FMS. Its
+  CAS transponder is a passive tag. Its movements are known only from the CAS
+  proximity log, the driver's account and the scene evidence.
+  ```
+- Why Tarrowen asset register and Orrabinda light vehicle register, obtained 13/08/2026 matters: Disposes of the equipment. The truck's brakes were tested eight days before the occurrence and three days after it, at 0.80 and 0.82 m/s2 net, and the download in between gives 0.78. The light vehicle was serviceable and its beacon worked.
+- Attached extract (Equipment maintenance, inspection and brake test records) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  Tarrowen Mining Services asset
+  register and maintenance history, obtained 13/08/2026. 220 t class rigid
+  haul truck, commissioned 03/2021, 31,480 engine hours. Last 500 hour service
+  28/07/2026, no defects carried. The monthly brake performance test required
+  by the contractor's standard was carried out on 03/08/2026 and passed, with
+  a measured mean deceleration of 0.80 m/s2 net, in the empty condition on a
+  9 per cent descending grade. The pre-start check sheet for 11/08/2026 is complete and records
+  no defects. A brake performance test carried out on 14/08/2026 after the
+  collision, before the unit returned to service, gave 0.82 m/s2 net on the
+  same grade. The
+  retarder, the service brakes and the park brake all met specification before
+  and after the occurrence. No defect was raised against the lighting, the
+  mirrors, the cameras or the cab glass in the twelve months before the
+  occurrence.
+  
+  **Light vehicle LV-118 record.** Orrabinda Resources light vehicle register.
+  4WD utility, in service 02/2024, 61,200 km. Last periodic service
+  17/07/2026, 4,100 km before the occurrence. Fitted with a certified
+  roll-over protection structure, a 4.5 m amber beacon whip, reflective
+  marking to the site standard, and a UHF radio. The light vehicle inspection
+  sheet for the week of 09/08/2026 records all items serviceable. The beacon
+  lamp was tested after recovery and worked; the whip was sheared at its base
+  in the roll-over.
+  ```
+
+## Unresolved matters (examined, could not be determined - no conclusion may be drawn, but each MUST be discussed in the report: what the evidence showed, the argument either way, and why it could not be determined)
 
 ### Haul truck operator fatigued during the approach to the intersection
 - Lane: Local Conditions
-- Tests: Existence Inconclusive - about as likely as not / Influence Not tested / Importance Not tested
-- Note on Existence: Inconclusive at 50%, and left there rather than dropped or promoted. 'Tired' on a tenth night is what he said, and it is not the same as fatigued to a degree that degrades performance; the recorded response argues against that and no other evidence reaches it. Settling it would need a detailed fatigue assessment, which was not pursued: even had Existence passed, Influence would fail, because braking at 0.78 m/s2 from 53 m a response time of zero still ends in a collision, at about 17 km/h instead of 24.
-- Finalised: yes
+- Tests: Existence Fail - could not be determined (say it could not be determined; never give it a probability word) / Influence Not tested / Importance Not tested
+- Note on Existence: Could not be determined, and closed as undetermined rather than dropped or promoted. 'Tired' on a tenth night is what he said, and it is not the same as fatigued to a degree that degrades performance; the recorded response argues against that and no other evidence reaches it. Settling it would need a detailed fatigue assessment, which was not pursued: even had Existence passed, Influence would fail, because braking at 0.78 m/s2 from 53 m a response time of zero still ends in a collision, at about 17 km/h instead of 24.
+- Finalised: yes, closed as undetermined
 - Evidence for: The operator was on night 10 of a 14 night swing, 8 hours 47 minutes into a 12 hour 30 minute shift, at 02:47 and inside the window of lowest circadian alertness. His own voluntary sleep record gives between 5 and 7 hours on each of the ten days before, 6 hours 30 minutes on the last of them, which is a short recovery repeated across the swing. He described himself as tired 'the way you are on night ten'. The task on the approach was detection in an unlit pit, which is the task fatigue degrades first.
 - Evidence against: He described the tiredness as ordinary: 'Not falling asleep tired ... I was awake and I was driving properly.' Every limit in the contractor's fatigue standard was met. The recorded performance shows none of the usual signs: 1.4 seconds from the beacon coming into view to a brake pressure rise, inside the 1.5 seconds the plan's stopping distance assumes, and braking and steering that were correct and immediate.
 - Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
@@ -2013,9 +2013,9 @@ One line per object that passed Influence and leads, through other such objects,
 
 Each of these was examined and is NOT a contributing factor, whatever its arrows on the map; its full record is under its own heading above. The report must still mention each one, say that it was considered, and explain from the reason recorded why it was not found to be contributing. Never describe one as having caused or contributed to the occurrence.
 
-- Ramp surface wet or slippery at and above the intersection (excluded hypothesis; Existence Fail - very unlikely / Influence Not tested): reason recorded at Existence: Three independent sources agree: the weather record, the surface as examined, and the deceleration actually achieved, which is the figure the truck achieves dry.
-- Airborne dust on the ramp above the intersection during the truck's approach (safety factor, influence not settled; Existence Pass - likely / Influence Inconclusive - about as likely as not): reason recorded at Influence: Inconclusive at 40%, and recorded as inconclusive rather than failed. The case against is strong. What stops it failing outright is that the sighting is inferred from the last steady data point and the survey, not recorded, so the record cannot exclude dust costing a fraction of a second at the edge of the lights. The report owes the reader this reasoning rather than silence.
-- Service brakes delivered less than their tested deceleration during the stop (excluded hypothesis; Existence Fail - very unlikely / Influence Not tested): reason recorded at Existence: Two performance tests either side of the occurrence and the occurrence download itself agree to within 5 per cent, and no defect history exists.
+- Ramp surface wet or slippery at and above the intersection (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: Three independent sources agree: the weather record, the surface as examined, and the deceleration actually achieved, which is the figure the truck achieves dry.
+- Airborne dust on the ramp above the intersection during the truck's approach (other factor that increased risk; Existence Pass - likely / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute)): reason recorded at Influence: Failed: a contribution is not shown. The case against is strong. What keeps it on the map rather than dropped is that the sighting is inferred from the last steady data point and the survey, not recorded, so the record cannot exclude dust costing a fraction of a second at the edge of the lights. The report owes the reader this reasoning rather than silence.
+- Service brakes delivered less than their tested deceleration during the stop (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: Two performance tests either side of the occurrence and the occurrence download itself agree to within 5 per cent, and no defect history exists.
 
 ## Timeline (sequence of events, all times local time; corrections are the investigator's zone or clock adjustments)
 
@@ -2231,7 +2231,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
 **The night shift**
 
 - 12/08/2026 02:22:41 [Dispatch and supervision] Stage 4 returns from crib (recorded 18:22:41 UTC, correction +8:00) (established) - Dispatch calls the pit back to work. HT-407 begins the first of the post-crib cycles; the collision occurs on the second, coming back down empty. The pit channel is logged continuously from here to well past the collision, and the investigator listened to the whole of it. [Location: Stage 4 pit] [Source: Voice recording: Pit channel recording RAD-2026-0332, repeater clock, checked to the fleet management system within 0.4 s] [Factors: Neither driver made a positive call before entering the intersection]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     18:22:41  Dispatch      All Stage 4 units, crib's done, back to work please.
     18:22:49  HT-411        411 rolling.
@@ -2530,7 +2530,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
 **The response**
 
 - 12/08/2026 02:48:01 [Dispatch and supervision] Dispatch stops all Stage 4 traffic (recorded 18:48:01 UTC, correction +8:00) (established) - 49 seconds after the collision and 20 seconds after the operator's first call. The operator is told to stay in the cab until the ramp is stopped above and below him, and is released at 02:48:44. The emergency response team is paged at 02:48. [Location: Stage 4 pit, from the dispatch office] [Source: Voice recording: Pit channel recording RAD-2026-0332, with the emergency response log for the paging] [Factors: Truck operator braked and steered right within 1.4 seconds of the beacon appearing]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
     ```
     18:22:41  Dispatch      All Stage 4 units, crib's done, back to work please.
     18:22:49  HT-411        411 rolling.
@@ -2675,6 +2675,8 @@ Background: Role at the time of the occurrence: Haul truck operator, HT-407, Sta
 
 The investigator has finalised this record: it is settled, and stands as the account of what this person said.
 
+Whose words: the transcript below is this person's own words; any note windows after it are the investigator's account of what was said, not their words. Source: interview (statements made at interview).
+
 Transcript of the interview, as corrected by the investigator. This is a machine-generated transcript (automatic speech recognition), so it can mishear words, names and figures. Speakers are named by the role the investigator assigned them. It is still the authoritative record of what was said: where the notes below differ from it, the transcript is what happened.
 
 00:00:03.120 Lead investigator: We're recording now. Thanks for coming in on your day off. Just for the record, you're happy for this to be recorded?
@@ -2771,6 +2773,8 @@ Background: Role at the time of the occurrence: Night Shift Supervisor, Stage 4 
 
 The investigator has finalised this record: it is settled, and stands as the account of what this person said.
 
+Whose words: this file holds the investigator's account of this interview and no word-for-word transcript of it, so nothing below is quoted as this person's words, including anything in quotation marks. Source: interview (statements made at interview).
+
 The interview record, from the investigator's own write-up of what was said:
 
 Free recall:
@@ -2858,6 +2862,7 @@ First-person accounts written by the people involved, usually close to the event
 
 ### Hazard report, RL 312 spur intersection
 Submitted by: Dewatering technician, Orrabinda Resources | Submitted: 04/08/2026 23:48 local | Reference: HAZ-2026-0917
+Whose words: this report is the submitter's own written account, in their words. Source: the report named in the heading above.
 
 Coming out of the new dewatering road onto the main ramp tonight about ten
 past ten I have come out and there was a truck coming down the ramp maybe
