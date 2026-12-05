@@ -2,6 +2,7 @@
   {
     "version": "Since 0.11",
     "date": "Internal builds, not yet released",
+    "note": "Since changed: each test is answered Pass or Fail by the investigator, the standard of proof is one Pass line, Influence is tested on each arrow, and Close as undetermined is offered on Existence only.",
     "features": [
       "Evidence: drop a PDF or any file onto an object or the Evidence tab; captured material as tiles in a grid; an item form in four headed sections; replace an item's image or file without losing the work around it; link evidence to an object or a timeline event by picking, from either side; your own categories; text extracts keep their structure from paste to report.",
       "Figures: tick an image or a text extract to carry it into the report with a caption and cross-reference links.",
