@@ -185,19 +185,19 @@
       </div>
       <div class="col">
         <h3>The map reflects the assessments</h3>
-        <p class="kp">Each object's look follows the results recorded in its form, so the map shows what has been tested, what passed and what was excluded. An object is an oval unless Increased risk is ticked, when its corners are square. A critical event, an excluded hypothesis and an object with Decreased risk ticked are always ovals.</p>
+        <p class="kp">Each object's look follows the results recorded in its form, so the map shows what has been tested, what passed and what the evidence did not support. An object is an oval unless it is a safety factor (increased risk), when its corners are square. A critical event, an unsupported hypothesis and a reduced-risk object are always ovals.</p>
         <ul class="key" aria-label="Key to the AcciMap">
-          <li><span class="sw sw--open">Hypothesis</span><span><b>Dashed border:</b> Existence not yet passed. Untested, inconclusive or short of evidence.</span></li>
+          <li><span class="sw sw--open">Hypothesis</span><span><b>Dashed border:</b> Existence to be assessed, or not passed.</span></li>
           <li><span class="sw sw--sf">Safety factor</span><span><b>Solid border:</b> Existence passed, Influence still to settle.</span></li>
-          <li><span class="sw sw--csf">Contributing</span><span><b>Blue:</b> passed Existence and Influence.</span></li>
-          <li><span class="sw sw--orf">Other factor</span><span><b>Orange:</b> increased risk without influencing this occurrence.</span></li>
-          <li><span class="sw sw--pos">Positive event</span><span><b>Pale green:</b> marked by the investigator as reducing risk.</span></li>
-          <li><span class="sw sw--ex">Excluded</span><span><b>Struck through:</b> excluded, and kept on the map.</span></li>
+          <li><span class="sw sw--csf">Contributing</span><span><b>Blue:</b> passed Existence, and Influence on at least one arrow.</span></li>
+          <li><span class="sw sw--orf">Other factor</span><span><b>Orange:</b> a contribution was not shown, and Importance passed.</span></li>
+          <li><span class="sw sw--pos">Reduced risk</span><span><b>Pale green:</b> chosen by the investigator as reducing risk, and passed Existence.</span></li>
+          <li><span class="sw sw--ex">Unsupported</span><span><b>Struck through:</b> not supported by the evidence, and kept on the map.</span></li>
           <li><span class="sw sw--und">Undetermined</span><span><b>Grey hatching, dashed border:</b> closed as undetermined with Close as undetermined. It was tested and could not be settled either way. Never a finding. Show, Fade or Hide sets how considered objects are drawn.</span></li>
           <li><span class="sw sw--ce">Critical event</span><span><b>Red:</b> the critical event.</span></li>
-          <li><span class="arr" aria-hidden="true"></span><span><b>Solid green arrow:</b> the object it leaves has passed Existence and Influence. Grey and dashed until then.</span></li>
+          <li><span class="arr" aria-hidden="true"></span><span><b>Solid green arrow:</b> the object it leaves is finalised. Grey and dashed until then, and pale and dotted where a contribution was not shown along it.</span></li>
         </ul>
-        <p class="fine">A colour or a solid arrow records the investigator's assessment against the chosen standard of proof. It is not proof of a cause, and a green arrow says nothing on its own about the object it points to.</p>
+        <p class="fine">A colour records the investigator's assessment against the chosen standard of proof, and a green arrow records that the object it leaves is finalised. Neither is proof of a cause, and a green arrow says nothing on its own about the object it points to.</p>
       </div>
     </div>
 
@@ -226,11 +226,11 @@
         <span class="eyebrow" style="display: flex; align-items: center; gap: 8px"><span class="stage-no">3</span>Assessment</span>
         <h2>Test each object against the evidence</h2>
         <ul class="facts">
-          <li><strong>Existence, for every object.</strong> Did this event or condition actually exist or occur? A fail excludes the hypothesis, which stays on the map, struck through.</li>
-          <li><strong>Influence, once it exists.</strong> Did it influence this occurrence? A pass makes an increased-risk object a contributing factor.</li>
-          <li><strong>Importance, where Influence fails or cannot be settled.</strong> Is it still important enough to address? A pass makes it a finding in its own right. A fail leaves it on the map as an event or condition: it happened, but it is not a safety factor.</li>
-          <li><strong>A probability and its term.</strong> For each result you record how likely it is, and IWS states it as a term from a ten-term scale: 70 per cent reads as &ldquo;likely&rdquo;. Where the evidence cuts both ways, record the argument for, the argument against and your reasoning.</li>
-          <li><strong>The standard of proof sets the verdict.</strong> At or above its Pass line a test reads Pass, at or below its Fail line it reads Fail, and in between Inconclusive. The built-in standard passes from 65 per cent and fails at 35 or below; each investigation records its own.</li>
+          <li><strong>Existence, for every object.</strong> Did this event or condition actually exist or occur? A Fail means the hypothesis was not supported by the evidence; it stays on the map, struck through.</li>
+          <li><strong>Influence, once it exists, on each arrow.</strong> Did it contribute along that arrow? A Pass on any arrow makes a safety factor a contributing factor.</li>
+          <li><strong>Importance, where Influence did not pass.</strong> Is it still important enough to report? A Pass makes it a finding in its own right. A Fail leaves it as part of what happened: it existed, but it is not a finding.</li>
+          <li><strong>Pass or Fail is your answer.</strong> Each test holds points for and against, each tied to its evidence and rated, and your evaluation of them. The ratings never decide the answer. After a Pass, a slider says how firmly it is stated, as a term from a ten-term scale: 70 per cent reads as &ldquo;likely&rdquo;.</li>
+          <li><strong>The standard of proof is one line.</strong> A Pass is stated from it upwards; the built-in standard passes from 65 per cent, and each investigation records its own. A Fail carries no probability word and never means the opposite is true. An Existence that cannot be settled can be closed as undetermined, which is never a finding.</li>
         </ul>
         <p><a href="methodology.html#tests">The tests and the standard of proof in full</a></p>
       </div>

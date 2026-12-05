@@ -339,9 +339,9 @@ footer .legal { line-height: 1.6; }
       <div class="flow__arrow" aria-hidden="true"></div>
       <div class="flow__step"><b>Hypotheses</b><span>every event or condition that might have played a part</span></div>
       <div class="flow__arrow" aria-hidden="true"></div>
-      <div class="flow__step flow__step--key"><b>Evidence and testing</b><span>Existence, Influence, Importance, each with a probability</span></div>
+      <div class="flow__step flow__step--key"><b>Evidence and testing</b><span>Existence, Influence, Importance, each answered Pass or Fail</span></div>
       <div class="flow__arrow" aria-hidden="true"></div>
-      <div class="flow__step"><b>Classification</b><span>from the test results and the object's risk direction</span></div>
+      <div class="flow__step"><b>Classification</b><span>from the test results and the object's kind</span></div>
       <div class="flow__arrow" aria-hidden="true"></div>
       <div class="flow__step flow__step--end"><b>Findings</b><span>drawn from the classifications that carry one</span></div>
       <div class="flow__loop" aria-hidden="true"><span>new evidence: revise a hypothesis, or add one</span></div>
@@ -360,8 +360,8 @@ footer .legal { line-height: 1.6; }
     <div class="map-text">
       <div class="prose">
         <p>The critical event goes on the AcciMap first, in Occurrence Events, conventionally at the bottom right. The investigation then works backwards from it: what happened just before, what conditions were present, which risk controls should have caught it, and what in the organisation and beyond shaped those controls. Objects run left to right in time.</p>
-        <p>Every hypothesis goes on at this stage, including the ones expected to fail. An excluded hypothesis stays on the map, struck through, as part of the record.</p>
-        <p>An arrow is a claim that one thing led to another. It stays grey and dashed until the object it comes from has passed both Existence and Influence, then turns solid.</p>
+        <p>Every hypothesis goes on at this stage, including the ones expected to fail. A hypothesis the evidence did not support stays on the map, struck through, as part of the record.</p>
+        <p>An arrow is a claim that one thing led to another, and Influence is tested on each arrow. It stays grey and dashed until the object it comes from is finalised, then turns solid green. An arrow along which a contribution was not shown stays on the map, pale and dotted.</p>
       </div>
       <div>
         <p class="sub-label">The six lanes, top to bottom</p>
@@ -384,18 +384,18 @@ footer .legal { line-height: 1.6; }
       <h2>Each object is asked up to three questions, in order</h2>
     </div>
     <div class="tests3">
-      <div class="t3"><p class="t3__name">Existence</p><p class="t3__q">&ldquo;Did this event or condition actually exist or occur?&rdquo;</p><p>Asked first, of every object, the critical event included. A fail excludes a hypothesis.</p></div>
-      <div class="t3"><p class="t3__name">Influence</p><p class="t3__q">&ldquo;Did it influence this occurrence?&rdquo;</p><p>Asked only once Existence passes. Had it not existed, would the occurrence probably not have happened, or been less severe?</p></div>
-      <div class="t3"><p class="t3__name">Importance</p><p class="t3__q">&ldquo;Is it important enough to address anyway?&rdquo;</p><p>Asked where Influence fails or cannot be settled. A pass makes it a finding in its own right. A fail leaves it on the map as an event or condition: it happened, but it is not a safety factor. Would addressing it reduce the likelihood or severity of a future occurrence?</p></div>
+      <div class="t3"><p class="t3__name">Existence</p><p class="t3__q">&ldquo;Did this event or condition actually exist or occur?&rdquo;</p><p>Asked first, of every object, the critical event included. A Fail means the hypothesis was not supported by the evidence.</p></div>
+      <div class="t3"><p class="t3__name">Influence</p><p class="t3__q">&ldquo;Did it influence this occurrence?&rdquo;</p><p>Asked only once Existence passes, on each arrow that leaves the object. Had it not existed, would the occurrence probably not have happened, or been less severe?</p></div>
+      <div class="t3"><p class="t3__name">Importance</p><p class="t3__q">&ldquo;Is it important enough to address anyway?&rdquo;</p><p>Asked where Influence did not pass on any arrow. A Pass makes it a finding in its own right. A Fail leaves it as part of what happened: it existed, but it is not a finding. Would addressing it reduce the likelihood or severity of a future occurrence?</p></div>
     </div>
     <p class="ce-note">The critical event&rsquo;s Existence is established through evidence, like any other object&rsquo;s: the investigation has to show that it happened. In place of Influence it records the proof of its significance, unless it leads on to a later occurrence, when the form asks &ldquo;Did it lead to the subsequent occurrence?&rdquo; It has no Importance test.</p>
     <div class="row tests-row">
       <div class="text">
         <ul class="facts">
-          <li><strong>Conclusive or argued, on any test.</strong> Where the evidence is not in dispute, one summary is enough. Where it cuts both ways, the test is argued: the evidence for and against are recorded side by side, and the probability reflects the weighing.</li>
-          <li><strong>The probability sets the result.</strong> The investigator records how probable the proposition is, and IWS reads it against the standard of proof: Pass, Fail or Inconclusive. <a href="#proof">How the boundaries work</a></li>
-          <li><strong>Not tested is not the same as not settled.</strong> A test can be left Untested, or marked Insufficient evidence where it was examined and the evidence supports no probability, which reads as Inconclusive.</li>
-          <li><strong>A note on each result</strong> says why it went the way it did, and the investigator's notepad holds the wider reasoning.</li>
+          <li><strong>Points for and against, on every test.</strong> Each point is tied to the evidence it came from and rated, from strongly supports to strongly opposes. An evaluation says why the points lead to the answer, and the reports print it as the test's paragraph.</li>
+          <li><strong>The investigator answers Pass or Fail.</strong> The question is whether the standard of proof is met. The ratings never decide it, and neither does a probability. After a Pass on Existence or Influence, a slider says how firmly it is stated. <a href="#proof">How the standard of proof works</a></li>
+          <li><strong>A Fail never means the opposite is true.</strong> It means the hypothesis was not supported, or a contribution was not shown. A test not yet answered reads To be assessed, which is not a Fail.</li>
+          <li><strong>A Fail on Existence needs a next step:</strong> revise the hypothesis and test again, close it as unsupported, or close it as undetermined where it cannot be settled.</li>
         </ul>
       </div>
       <figure><div class="crop" style="--W: 3840; --x: 220; --y: 840; --cw: 2180; --ch: 1090"><img class="zoomable" src="shots/tarlton-springs-rto/10-object-form-argued.png" alt="An argued Influence test: evidence for and against side by side, the probability at 70 per cent, likely, and the result Pass" data-caption="An argued Influence test: evidence for and against side by side, the probability at 70 per cent, likely, and the result Pass" loading="lazy" width="3840" height="2160"></div><figcaption>An argued Influence test from Tarlton Springs: 70 per cent, &ldquo;likely&rdquo;, passes this investigation&rsquo;s standard, which starts at 65.</figcaption></figure>
@@ -405,65 +405,64 @@ footer .legal { line-height: 1.6; }
   <section class="block" id="classification">
     <div class="section-head">
       <span class="eyebrow"><span class="stage-no">4</span>Classification</span>
-      <h2>The results and the risk direction decide what an object is</h2>
-      <p>When an object is placed, the investigator says which way the hypothesis bears on risk: increased risk, decreased risk or neutral. Only an increased-risk object can become a contributing safety factor or an other risk factor; a pass on its own does not make one. The classification is what the object is on the AcciMap; whether the report lists it as a finding is a separate step that follows from it.</p>
+      <h2>The results and the kind decide what an object is</h2>
+      <p>When an object is placed, the investigator chooses its kind: a safety factor (increased risk), a factor that explains what happened, or reduced risk. Only a safety factor is asked Influence and Importance, and only a safety factor can become a contributing factor or an other factor that increased risk; a Pass on its own does not make one. The classification is what the object is on the AcciMap; whether the report lists it as a finding is a separate step that follows from it.</p>
     </div>
     <div class="table-wrap">
       <table class="cls">
         <thead>
           <tr class="cls__groups"><th></th><th colspan="4">The test results</th><th>On the AcciMap</th><th>In the report</th></tr>
-          <tr><th>Outcome</th><th>Existence</th><th>Risk direction</th><th>Influence</th><th>Importance</th><th>Classification</th><th>In the Findings section?</th></tr>
+          <tr><th>Outcome</th><th>Existence</th><th>Kind</th><th>Influence</th><th>Importance</th><th>Classification</th><th>In the Findings section?</th></tr>
         </thead>
         <tbody class="g g--cf">
-          <tr><th scope="rowgroup" rowspan="1" class="g__label">Contributing safety factors</th><td>Pass</td><td>Increased risk</td><td>Pass</td><td>&ndash;</td><td class="cls__class">Contributing Safety Factor</td><td class="cls__rep">Yes: Contributing safety factors</td></tr>
+          <tr><th scope="rowgroup" rowspan="1" class="g__label">Contributing factors</th><td>Pass</td><td>Safety factor</td><td>Pass on at least one arrow</td><td>&ndash;</td><td class="cls__class">Contributing factor</td><td class="cls__rep">Yes: Contributing safety factors</td></tr>
         </tbody>
         <tbody class="g g--orf">
-          <tr><th scope="rowgroup" rowspan="1" class="g__label">Other risk factors</th><td>Pass</td><td>Increased risk</td><td>Fail or inconclusive</td><td>Pass</td><td class="cls__class">Other Risk Factor</td><td class="cls__rep">Yes: Other factors that increased risk</td></tr>
+          <tr><th scope="rowgroup" rowspan="1" class="g__label">Other factors that increased risk</th><td>Pass</td><td>Safety factor</td><td>Fail on every arrow</td><td>Pass</td><td class="cls__class">Other factor that increased risk</td><td class="cls__rep">Yes: Other factors that increased risk</td></tr>
         </tbody>
         <tbody class="g g--pos">
-          <tr><th scope="rowgroup" rowspan="1" class="g__label">Positive events</th><td>Pass</td><td>Decreased risk</td><td>Any</td><td>Any</td><td class="cls__class">Positive Event</td><td class="cls__rep">Yes: Other findings, reduced risk</td></tr>
+          <tr><th scope="rowgroup" rowspan="1" class="g__label">Reduced risk</th><td>Pass</td><td>Reduced risk</td><td>Not asked</td><td>Not asked</td><td class="cls__class">Reduced risk</td><td class="cls__rep">Yes: Other findings</td></tr>
         </tbody>
         <tbody class="g g--neu">
-          <tr><th scope="rowgroup" rowspan="2" class="g__label">Established events and conditions</th><td>Pass</td><td>Neutral</td><td>Any</td><td>Any</td><td class="cls__class">Event/Condition</td><td class="cls__rep">No</td></tr>
-          <tr><td>Pass</td><td>Increased risk</td><td>Fail or inconclusive</td><td>Fail</td><td class="cls__class">Event/Condition</td><td class="cls__rep">No</td></tr>
+          <tr><th scope="rowgroup" rowspan="2" class="g__label">Existed, not a finding</th><td>Pass</td><td>Factor (explains what happened)</td><td>Not asked</td><td>Not asked</td><td class="cls__class">Factor: explains what happened</td><td class="cls__rep">No</td></tr>
+          <tr><td>Pass</td><td>Safety factor</td><td>Fail on every arrow</td><td>Fail</td><td class="cls__class">Existed, not a finding</td><td class="cls__rep">No</td></tr>
         </tbody>
         <tbody class="g g--ex">
-          <tr><th scope="rowgroup" rowspan="1" class="g__label">Excluded hypotheses</th><td>Fail</td><td>Any</td><td>&ndash;</td><td>&ndash;</td><td class="cls__class">Excluded Hypothesis</td><td class="cls__rep">Yes: Other findings, ruled out</td></tr>
+          <tr><th scope="rowgroup" rowspan="1" class="g__label">Unsupported hypotheses</th><td>Fail</td><td>Any</td><td>&ndash;</td><td>&ndash;</td><td class="cls__class">Unsupported hypothesis</td><td class="cls__rep">Yes: Other findings, not supported by the evidence</td></tr>
         </tbody>
         <tbody class="g g--open">
-          <tr><th scope="rowgroup" rowspan="5" class="g__label">Unresolved or inconclusive</th><td>Untested</td><td>Any</td><td>&ndash;</td><td>&ndash;</td><td class="cls__class">Hypothesis (untested)</td><td class="cls__rep">No</td></tr>
-          <tr><td>Inconclusive</td><td>Any</td><td>&ndash;</td><td>&ndash;</td><td class="cls__class">Open hypothesis</td><td class="cls__rep">No</td></tr>
-          <tr><td>Pass</td><td>Increased risk</td><td>Not yet settled</td><td>&ndash;</td><td class="cls__class">Safety Factor (testing in progress)</td><td class="cls__rep">No*</td></tr>
-          <tr><td>Pass</td><td>Increased risk</td><td>Fail or inconclusive</td><td>Not yet settled</td><td class="cls__class">Safety Factor (testing in progress)</td><td class="cls__rep">No</td></tr>
-          <tr><td colspan="4">A test left inconclusive on purpose, then Close as undetermined</td><td class="cls__class">Undetermined (closed)</td><td class="cls__rep">Yes: Unresolved matters, never a finding</td></tr>
+          <tr><th scope="rowgroup" rowspan="4" class="g__label">Still open, or closed as undetermined</th><td>To be assessed</td><td>Any</td><td>&ndash;</td><td>&ndash;</td><td class="cls__class">Hypothesis (to be assessed)</td><td class="cls__rep">No</td></tr>
+          <tr><td>Pass</td><td>Safety factor</td><td>None passed, one still to be assessed</td><td>&ndash;</td><td class="cls__class">Safety factor (under test)</td><td class="cls__rep">No</td></tr>
+          <tr><td>Pass</td><td>Safety factor</td><td>Fail on every arrow</td><td>To be assessed</td><td class="cls__class">Safety factor (under test)</td><td class="cls__rep">No</td></tr>
+          <tr><td colspan="4">Existence did not pass, then Close as undetermined</td><td class="cls__class">Undetermined (closed)</td><td class="cls__rep">Yes: Unresolved matters, never a finding</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="cls-note">The critical event is always classified as the critical event. Findings headings are the built-in wording and can be renamed per report style or in Settings. *An increased-risk object in Risk Controls or a lane above it whose Influence test was examined and left inconclusive is listed under Unresolved matters until it passes Importance. Objects closed as undetermined are listed there too.</p>
+    <p class="cls-note">The critical event is always classified as the critical event. Findings headings are the built-in wording and can be renamed per report style or in Settings. Objects closed as undetermined are listed under Unresolved matters.</p>
   </section>
 
   <section class="block" id="proof">
     <span class="anchor" id="scale"></span>
     <div class="section-head">
       <span class="eyebrow"><span class="stage-no">5</span>Probability and the standard of proof</span>
-      <h2>How probability shapes the analysis</h2>
-      <p>The investigator assigns a probability to each test's proposition. IWS interprets that probability against the selected standard of proof to give the test's result, and the test results contribute to how each object is classified.</p>
+      <h2>How the standard of proof and probability are used</h2>
+      <p>The investigator answers each test Pass or Fail against the investigation's standard of proof, and the results decide how each object is classified. A Pass on Existence or Influence then carries a probability word that says how firmly it is stated. No probability decides a result.</p>
     </div>
     <div class="proof-grid">
       <div class="prose">
-        <h3>How IWS interprets the selected probability</h3>
-        <p>Each investigation records its own standard of proof as two lines: where Pass starts and where Fail ends. The built-in standard is Likely or probable: Pass from 65 per cent, Fail at 35 per cent or below, and Inconclusive in between. Other presets, such as the balance of probabilities (Pass from 51, Fail to 49), or your own figures can be chosen for an investigation, and Settings holds the default for new ones. The standard is stated in every drafted report.</p>
+        <h3>The standard of proof</h3>
+        <p>Each investigation records its own standard of proof as one line: the point from which a Pass is stated, from 50 to 100 per cent. The built-in standard is Likely or probable, Pass from 65 per cent. Other presets, such as the balance of probabilities, can be chosen, and Settings holds the default for new investigations. Only Pass has a line; the standard does not score a Fail. The standard is stated once, at the head of every drafted report's Findings section.</p>
         <ul class="facts">
-          <li><strong>Pass</strong> at or above the Pass line: 65 per cent or more at the built-in standard.</li>
-          <li><strong>Fail</strong> at or below the Fail line: 35 per cent or less at the built-in standard.</li>
-          <li><strong>Inconclusive</strong> in between.</li>
+          <li><strong>Pass</strong> the evidence meets the standard. It is stated at the Pass line at once, &ldquo;likely&rdquo; at the built-in standard, and the slider moves it up to say it more firmly. At 100 it is stated plainly, as fact.</li>
+          <li><strong>Fail</strong> the evidence did not meet the standard. No probability word or percentage is kept, shown or printed.</li>
+          <li><strong>To be assessed</strong> not yet answered. Nothing from the test goes to the report.</li>
         </ul>
-        <p>The slider moves in steps of 5 from 5 to 100; the number box takes any whole percentage.</p>
+        <p>The slider starts at the Pass line and moves in steps of 5 up to 100; the arrow keys move it 1 per cent at a time. With the standard at 100 there is no slider.</p>
         <div class="steps-fig">
-          <p class="sub-label">The slider's twenty positions, read at the built-in standard: Pass from 65, Fail at 35 or below</p>
-          <div class="chips"><span class="chip chip--f">5</span><span class="chip chip--f">10</span><span class="chip chip--f">15</span><span class="chip chip--f">20</span><span class="chip chip--f">25</span><span class="chip chip--f">30</span><span class="chip chip--f">35</span><span class="chip chip--i">40</span><span class="chip chip--i">45</span><span class="chip chip--i">50</span><span class="chip chip--i">55</span><span class="chip chip--i">60</span><span class="chip chip--p">65</span><span class="chip chip--p">70</span><span class="chip chip--p">75</span><span class="chip chip--p">80</span><span class="chip chip--p">85</span><span class="chip chip--p">90</span><span class="chip chip--p">95</span><span class="chip chip--p">100</span></div>
-          <p class="chips-key"><span class="chip chip--f"></span>Fail <span class="chip chip--i"></span>Inconclusive <span class="chip chip--p"></span>Pass</p>
-          <p class="proof-note">The standard of proof determines how an assessment is classified; it does not determine whether the investigator's assessment is sound.</p>
+          <p class="sub-label">The slider's positions after a Pass, at the built-in standard: from the Pass line at 65</p>
+          <div class="chips"><span class="chip chip--p">65</span><span class="chip chip--p">70</span><span class="chip chip--p">75</span><span class="chip chip--p">80</span><span class="chip chip--p">85</span><span class="chip chip--p">90</span><span class="chip chip--p">95</span><span class="chip chip--p">100</span></div>
+          <p class="chips-key">65 to 85 likely, 90 very likely, 95 extremely likely, 100 stated plainly</p>
+          <p class="proof-note">The standard of proof is the line the investigator judges the evidence against. It does not decide the answer, and it does not make an assessment sound.</p>
         </div>
       </div>
       <div class="prose">
@@ -474,18 +473,18 @@ footer .legal { line-height: 1.6; }
           <thead><tr><th>Term</th><th>Probability</th></tr></thead>
           <tbody>
             <tr class="b-hi"><td>Virtually certain</td><td>100%</td></tr>
-            <tr class="b-hi"><td>Extremely likely<span class="fold-mark" title="Not used in a Findings section">*</span></td><td>95 to 99%</td></tr>
+            <tr class="b-hi"><td>Extremely likely</td><td>95 to 99%</td></tr>
             <tr class="b-hi"><td>Very likely</td><td>90 to 94%</td></tr>
             <tr class="b-hi"><td>Likely</td><td>65 to 89%</td></tr>
-            <tr class="b-hi"><td>More likely than not<span class="fold-mark" title="Not used in a Findings section">*</span></td><td>51 to 64%</td></tr>
+            <tr class="b-hi"><td>More likely than not</td><td>51 to 64%</td></tr>
             <tr class="b-mid"><td>About as likely as not</td><td>33 to 50%</td></tr>
             <tr class="b-lo"><td>Unlikely</td><td>10 to 32%</td></tr>
             <tr class="b-lo"><td>Very unlikely</td><td>5 to 9%</td></tr>
             <tr class="b-lo"><td>Extremely unlikely</td><td>1 to 4%</td></tr>
-            <tr class="b-lo"><td>Exceptionally unlikely<span class="fold-mark" title="Not used in a Findings section">*</span></td><td>under 1%</td></tr>
+            <tr class="b-lo"><td>Exceptionally unlikely</td><td>under 1%</td></tr>
           </tbody>
         </table>
-        <p class="pscale-note">A report's Findings section uses seven of the ten terms, to reduce ambiguity. The three marked <span class="fold-mark" aria-hidden="true">*</span> are stated as their neighbour there: extremely likely as very likely, more likely than not as likely, and exceptionally unlikely as extremely unlikely.</p>
+        <p class="pscale-note">A Pass is stated with one of these terms: at the built-in standard, likely, very likely or extremely likely, or plainly at 100. A Fail carries none. A finding states the same term as the analysis and the record.</p>
       </div>
     </div>
   </section>
@@ -496,7 +495,7 @@ footer .legal { line-height: 1.6; }
       <div class="text">
         <span class="eyebrow" style="display: flex; align-items: center; gap: 8px"><span class="stage-no">6</span>Reporting</span>
         <h2>The working behind each finding, written out</h2>
-        <p>The Evidence and Argument Tables are generated directly from the assessments recorded against AcciMap objects. After the AcciMap itself, each object has its own table, grouped under its lane in the order the map puts them: each test's result and probability, the argument for and against, and the reasoning that says which side carried.</p>
+        <p>The Evidence and Argument Tables are generated directly from the assessments recorded against AcciMap objects. After the AcciMap itself, each object has its own table, grouped under its lane in the order the map puts them: each test's result, the numbered points for and against, and the evaluation that leads to the result. Where an object's arrows were tested with different results, Influence is set out arrow by arrow.</p>
         <p>Nothing is typed twice, and the tables come with every licence level, Free included. The reports draw on the same record, with their Findings sections built from the classifications above.</p>
         <p class="hero-actions"><a href="exports/tarlton-springs-rto/evidence_argument_tables.html">Read the Tarlton Springs tables</a> <a href="case-studies/tarlton-springs-rto.html">The full Tarlton Springs case study</a></p>
       </div>
