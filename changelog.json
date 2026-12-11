@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.23",
+    "planned": true,
+    "features": [
+      "Testing: each test is answered Pass or Fail by the investigator, with one standard-of-proof line, and Influence is tested on each arrow.",
+      "Draft report: a whole report can be drafted in one chat with an AI assistant and pasted back.",
+      "Interviews: a transcript made by Word's Transcribe can be imported."
+    ],
+    "fixes": []
+  },
+  {
     "version": "Since 0.11",
     "date": "Internal builds, not yet released",
     "note": "Since changed: each test is answered Pass or Fail by the investigator, the standard of proof is one Pass line, Influence is tested on each arrow, and Close as undetermined is offered on Existence only.",
