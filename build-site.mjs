@@ -306,7 +306,7 @@ const reportCopy = {
  *  (%%OUTPUTS%%). Shared by every study; an entry in a study's meta.json
  *  may carry its own "purpose" instead. */
 const outputPurpose = {
-  evidence_argument_tables: "The working behind every finding, one table per object in the order the map reads: each test’s result and confidence, the argument for and against, and the investigator’s reasoning.",
+  evidence_argument_tables: "The working behind every finding, one table per object in the order the map reads: each test’s result, the points for and against it and the investigator’s evaluation.",
   report_preliminary: "The interim report, issued while the work is still running: what is known, what is still being looked at and what has already been done. It carries no findings.",
   report_standard: "The full internal report: an executive summary, the occurrence, the analysis lane by lane, the findings and the appendices a reviewer will ask for.",
   report_executive: "A few pages in plain language for the people who decide: what happened, why it happened, what was found and what is being done about it.",

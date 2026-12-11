@@ -12,7 +12,7 @@
   "reports": ["standard", "preliminary", "executive", "atsb", "ntsb", "aaib"],
   "documents": ["source_pack", "evidence_argument_tables"],
   "outputs": [
-    { "doc": "evidence_argument_tables", "page": 5, "caption": "the standard's threshold, its Influence argued for and against and accepted at 70 per cent" },
+    { "doc": "evidence_argument_tables", "page": 5, "caption": "the standard's threshold, its Influence argued for and against and passed at 70 per cent" },
     { "doc": "report_preliminary", "page": 4, "caption": "what was known while the work was still running" },
     { "doc": "report_standard", "page": 9, "caption": "the start of the analysis, from the aerodrome and operator conditions through the departure" },
     { "doc": "report_executive", "page": 9, "caption": "the findings, in the briefing's own words" }

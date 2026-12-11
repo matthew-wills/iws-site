@@ -1,9 +1,13 @@
 [
   {
-    "version": "0.23",
-    "planned": true,
+    "version": "0.23.1",
+    "date": "11 December 2026",
+    "note": "Not yet available as a public download.",
     "features": [
       "Testing: each test is answered Pass or Fail by the investigator, with one standard-of-proof line, and Influence is tested on each arrow.",
+      "Map: arrows are drawn in three looks, dashed grey until the object they leave is finalised, solid green once it is, and pale dotted where a contribution was not shown.",
+      "Object form: Evidence & Arguments, Analysis and Safety Actions tabs, with supporting material read beside the form.",
+      "Without a licence IWS opens, reads and exports, and does not edit.",
       "Draft report: a whole report can be drafted in one chat with an AI assistant and pasted back.",
       "Interviews: a transcript made by Word's Transcribe can be imported."
     ],
@@ -11,14 +15,14 @@
   },
   {
     "version": "Since 0.11",
-    "date": "Internal builds, not yet released",
+    "date": "Versions 0.12 to 0.20, not publicly released",
     "note": "Since changed: each test is answered Pass or Fail by the investigator, the standard of proof is one Pass line, Influence is tested on each arrow, and Close as undetermined is offered on Existence only.",
     "features": [
       "Evidence: drop a PDF or any file onto an object or the Evidence tab; captured material as tiles in a grid; an item form in four headed sections; replace an item's image or file without losing the work around it; link evidence to an object or a timeline event by picking, from either side; your own categories; text extracts keep their structure from paste to report.",
       "Figures: tick an image or a text extract to carry it into the report with a caption and cross-reference links.",
       "Timeline: time precision and zone, named clocks, source, status, phases and your own columns; durations as bars; import events from a spreadsheet; focus a span, compress gaps, arrange cards so none overlap; portrait view with the event table alongside; a portrait page export; links to the map and the evidence.",
       "Map: objects closed as undetermined are drawn hatched, with Show, Fade or Hide controls; Arrange lays the map out lane by lane with arrows pointing left to right; zoom out to 5 per cent.",
-      "Analysis: one rule for finalising an object, with Close as undetermined where the findings policy allows it and one Unresolved matters section in the report; Importance is tested after an inconclusive Influence; a record check warns when Influence passes without Existence established.",
+      "Analysis: one rule for finalising an object, with Close as undetermined where the findings policy allows it and one Unresolved matters section in the report; Importance is tested where Influence did not pass; a record check warns when Influence passes without Existence established.",
       "Dashboard: completeness tiles above the checklist and the to-do list, each with a jump to the work. Jump to the map from a to-do, an evidence item's use or a record check.",
       "Draft report: its own tab, with Draft my report, step plans and time left for each AI run, audit, repair and polish as separate steps, redraw a section, per-claim audit actions, a Stop control, and the report edited in place. A review copy carries the audit and check marks as plain-language Word comments.",
       "AI: reasoning effort for each endpoint and role, usage, cost and timing for each run in the Log, and a User Guide list of exactly what is sent to a model and what never is.",
@@ -29,7 +33,7 @@
       "Files: new investigations save as .iwsx and interview files as .iwsi; existing .sfm files keep opening and saving under their own name.",
       "Settings reorganised and the AI access and Models pages redesigned; a fictional-case label on every document; a Windows-style menu bar and slimmer tab bar; an Example report (PDF) and the User Guide illustrated throughout, with every control explained.",
       "Interviews: each interview has an Interview page for before and during it (the invitation, attendees, preparation, a notepad, and the interview guide beside the notepad), alongside its Record page; the record's interview summary can be drafted with AI.",
-      "Standard of proof: Pass, Inconclusive and Fail bands, set in Settings as the default for new investigations, recorded in each investigation and stated in every drafted report.",
+      "Standard of proof: set in Settings as the default for new investigations, recorded in each investigation and stated in every drafted report.",
       "Settings: pages regrouped into two bands and renamed, a Shared practice page for the organisation's policies, a padlock on a page that is locked as a whole, and one save rule.",
       "The maker named: Investigation Workflow Suite is made by Synoptic Safety Investigation Software."
     ],

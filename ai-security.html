@@ -234,7 +234,7 @@ footer .legal { line-height: 1.6; }
     .risks td, .risks td:nth-child(1), .risks td:nth-child(3) { width: auto; border-bottom: none; padding: 8px 12px; }
     .risks td::before { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 2px; }
     .risks td:nth-child(1)::before { content: "What can go wrong"; color: var(--risk-ink); }
-    .risks td:nth-child(2)::before { content: "How Synoptic addresses it"; color: var(--guard-ink); }
+    .risks td:nth-child(2)::before { content: "How IWS addresses it"; color: var(--guard-ink); }
     .risks td:nth-child(3)::before { content: "What still needs checking"; color: var(--limit-ink); }
   }
 </style>
@@ -319,13 +319,13 @@ footer .legal { line-height: 1.6; }
     <div class="section-head">
       <span class="eyebrow"><span class="stage-no">2</span>Limitations</span>
       <h2>AI-assisted drafting, with safeguards built in</h2>
-      <p>AI can significantly reduce the time spent drafting an investigation report. Synoptic is designed to help investigators benefit from that capability while maintaining control over the evidence, reasoning and final conclusions. The table below shows the risks we recognise, the safeguards we've built in, and the limitations that still require investigator judgement.</p>
+      <p>AI can significantly reduce the time spent drafting an investigation report. IWS is designed to help investigators benefit from that capability while maintaining control over the evidence, reasoning and final conclusions. The table below shows the risks we recognise, the safeguards we've built in, and the limitations that still require investigator judgement.</p>
     </div>
     <table class="risks">
-      <thead><tr><th>What can go wrong</th><th>How Synoptic addresses it</th><th>What still needs checking</th></tr></thead>
+      <thead><tr><th>What can go wrong</th><th>How IWS addresses it</th><th>What still needs checking</th></tr></thead>
       <tbody>
         <tr><td>A gap filled from general knowledge</td><td>Grounding rules on every prompt; at Connected AI, the audit flags unsupported claims</td><td>The audit is a model and can miss things. Copy and paste has only the self-audit instruction.</td></tr>
-        <tr><td>&ldquo;Likely&rdquo; rounded up to &ldquo;virtually certain&rdquo;</td><td>Check the record compares each confidence word with the test that produced it</td><td>Run by hand for chat pastes and drafted sections</td></tr>
+        <tr><td>&ldquo;Likely&rdquo; rounded up to &ldquo;virtually certain&rdquo;</td><td>Check the record compares each probability word with the test that produced it</td><td>Run by hand for chat pastes and drafted sections</td></tr>
         <tr><td>An unsupported hypothesis written back in as contributing</td><td>Check the record compares categories and findings with the tests</td><td>As above</td></tr>
         <tr><td>A recommendation the investigation never made</td><td>A grounding rule, and a check for recommending language on a safety issue the record has none for</td><td>The check matches wording, so unusual phrasing can pass</td></tr>
         <tr><td>A protected report quoted</td><td>An instruction in the prompt not to quote it</td><td>Not checked, and the text is still sent</td></tr>
@@ -389,7 +389,7 @@ footer .legal { line-height: 1.6; }
     <ul class="facts cols">
       <li>Draft a finished or fictional investigation, such as one of the case studies, and compare the result against its record.</li>
       <li>Run Check the record and, at Connected AI, the audit, and read what they flag.</li>
-      <li>Check the confidence words, unsupported hypotheses and recommendations by hand.</li>
+      <li>Check the probability words, unsupported hypotheses and recommendations by hand.</li>
       <li>Make sure the model's context holds the whole record without truncating it.</li>
       <li>Test again when the model, its settings or your report style change.</li>
     </ul>
