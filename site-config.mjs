@@ -50,7 +50,7 @@ export const LAUNCH = {
  *  here: every price reads "Pricing to be announced" (decision D2). */
 export const LICENCE_OPEN = {
   educationScope: null, // what Education includes beyond the 11/11 decisions (full workspace, tables and Word reports, no AI)
-  trialLength: null, // how long the Professional trial runs, e.g. "30 days"
+  trialLength: "90 days", // how long the Professional trial runs, e.g. "30 days"
   organisationSales: null, // how Organisation is sold and supported
 };
 
