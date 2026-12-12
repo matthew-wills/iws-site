@@ -63,6 +63,7 @@
   /* 2 Analysis: the demonstration and the key */
   .lede2 { max-width: 80ch; color: var(--ink-soft); font-size: 1.05rem; }
   .demo { margin-top: 8px; }
+  .block > .demo { margin-top: 30px; }
   .demo__frame { position: relative; border-radius: 12px; overflow: hidden; outline: 1px solid var(--line); outline-offset: -1px; box-shadow: var(--shadow); background: #fff; aspect-ratio: 16 / 9; }
   .demo__frame video { display: block; width: 100%; height: 100%; background: #fff; }
   .demo__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 12px; padding: 14px 22px; border: 0; border-radius: 999px; background: rgba(15, 23, 42, 0.82); color: #fff; font: inherit; font-weight: 650; font-size: 1.02rem; cursor: pointer; white-space: nowrap; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25); }
@@ -142,6 +143,18 @@
         <p>Each item also carries a caption, why it matters, a category, a reference and a short summary for the report.</p>
       </div>
     </div>
+    <figure class="demo block--wide">
+      <div class="demo__frame">
+        <video controls muted playsinline preload="none" poster="media/demo-evidence-poster.jpg" width="1280" height="720" aria-label="A recording of IWS adding evidence to the %%FEATURED_TITLE%% investigation and linking it to an object">
+          <source src="media/demo-evidence.mp4" type="video/mp4">
+          <source src="media/demo-evidence.webm" type="video/webm">
+          <track kind="captions" src="media/demo-evidence.vtt" srclang="en" label="English" default>
+        </video>
+        <button class="demo__play" type="button" aria-label="Play the clip: Watch the evidence register"><span class="demo__tri" aria-hidden="true"></span>Watch the evidence register <small>40 s, no sound</small></button>
+      </div>
+      <figcaption>Adding an item to the evidence register, linking it to an object and following the link back. The new item is added for the demonstration.</figcaption>
+    </figure>
+
     <div class="row ev-iv">
       <div class="text">
         <h3>Interviews</h3>
@@ -150,6 +163,18 @@
       <figure><div class="crop" style="--W: 1280; --x: 54; --y: 160; --cw: 1176; --ch: 870"><img class="zoomable" src="%%SHOT_22%%" alt="An imported interview transcript, each speaker given a role" data-caption="An imported interview transcript, each speaker given a role" loading="lazy"></div></figure>
     </div>
     <figure class="block--wide ev-tl"><div class="crop" style="--W: 4096; --x: 102; --y: 113; --cw: 3888; --ch: 533"><img class="zoomable" src="%%SHOT_23%%" alt="The whole %%FEATURED_TITLE%% timeline: thirteen events, each with its time and the evidence it rests on" data-caption="The whole %%FEATURED_TITLE%% timeline: thirteen events, each with its time and the evidence it rests on" loading="lazy"></div><figcaption><strong>The timeline</strong>Thirteen events, from the day&rsquo;s only runway inspection to the passengers on the ground, each with its time, its source and the number of evidence items it rests on.</figcaption></figure>
+
+    <figure class="demo block--wide">
+      <div class="demo__frame">
+        <video controls muted playsinline preload="none" poster="media/demo-timeline-poster.jpg" width="1280" height="720" aria-label="A recording of IWS adding an event to the %%FEATURED_TITLE%% timeline">
+          <source src="media/demo-timeline.mp4" type="video/mp4">
+          <source src="media/demo-timeline.webm" type="video/webm">
+          <track kind="captions" src="media/demo-timeline.vtt" srclang="en" label="English" default>
+        </video>
+        <button class="demo__play" type="button" aria-label="Play the clip: Watch the timeline"><span class="demo__tri" aria-hidden="true"></span>Watch the timeline <small>35 s, no sound</small></button>
+      </div>
+      <figcaption>Adding an event to the timeline, linking its evidence and linking the object that acted at that moment. The new event is added for the demonstration.</figcaption>
+    </figure>
   </section>
 
   <section class="block" id="analysis">
@@ -162,13 +187,14 @@
 
     <figure class="demo block--wide">
       <div class="demo__frame">
-        <video id="demo-video" controls muted playsinline preload="none" poster="media/accimap-demo-poster.jpg" width="1280" height="720" aria-label="A recording of IWS in use on the %%FEATURED_TITLE%% AcciMap">
-          <source src="media/accimap-demo.webm" type="video/webm">
-          <track kind="captions" src="media/accimap-demo.vtt" srclang="en" label="English" default>
+        <video controls muted playsinline preload="none" poster="media/demo-accimap-poster.jpg" width="1280" height="720" aria-label="A recording of IWS in use on the %%FEATURED_TITLE%% AcciMap">
+          <source src="media/demo-accimap.mp4" type="video/mp4">
+          <source src="media/demo-accimap.webm" type="video/webm">
+          <track kind="captions" src="media/demo-accimap.vtt" srclang="en" label="English" default>
         </video>
-        <button class="demo__play" type="button" id="demo-play" aria-label="Play the demonstration"><span class="demo__tri" aria-hidden="true"></span>Watch IWS in use <small>40 s, no sound</small></button>
+        <button class="demo__play" type="button" aria-label="Play the clip: Watch the AcciMap being built"><span class="demo__tri" aria-hidden="true"></span>Watch the AcciMap being built <small>35 s, no sound</small></button>
       </div>
-      <figcaption>The %%FEATURED_TITLE%% case study in IWS, recorded from the application: navigating the map, moving and resizing an object, resizing a lane, adding a hypothesis with its arrow, and recording its assessment. The new object is added for the demonstration; the case study's own results are unchanged.</figcaption>
+      <figcaption>Moving around the AcciMap, moving and resizing an object, resizing a lane, adding a hypothesis and drawing its arrow. The new object is added for the demonstration.</figcaption>
     </figure>
 
     <div class="two">
@@ -236,6 +262,18 @@
       </div>
       <figure><div class="crop" style="--W: 3840; --x: 200; --y: 170; --cw: 2240; --ch: 2400"><img class="zoomable" src="%%SHOT_19%%" alt="An object's form with Existence, Influence and Importance, each with its evidence, answer and evaluation" data-caption="An object's form: Existence, Influence and Importance, each with its evidence, answer and evaluation." loading="lazy"></div></figure>
     </div>
+
+    <figure class="demo block--wide">
+      <div class="demo__frame">
+        <video controls muted playsinline preload="none" poster="media/demo-testing-poster.jpg" width="1280" height="720" aria-label="A recording of IWS testing an object on the %%FEATURED_TITLE%% AcciMap">
+          <source src="media/demo-testing.mp4" type="video/mp4">
+          <source src="media/demo-testing.webm" type="video/webm">
+          <track kind="captions" src="media/demo-testing.vtt" srclang="en" label="English" default>
+        </video>
+        <button class="demo__play" type="button" aria-label="Play the clip: Watch an object being tested"><span class="demo__tri" aria-hidden="true"></span>Watch an object being tested <small>45 s, no sound</small></button>
+      </div>
+      <figcaption>Testing an object: points for and against, Pass or Fail answered by the investigator, then finalising it so the map shows where the analysis stands.</figcaption>
+    </figure>
   </section>
 
   <section class="block" id="reporting">
@@ -255,6 +293,18 @@
       </div>
       <figure><div class="crop crop--page" style="--W: 1550; --x: 160; --y: 175; --cw: 1240; --ch: 1435"><img class="zoomable" src="exports/%%FEATURED%%/pages/%%FEATURED_TABLES%%/p11.png" alt="The same object, Floor escape path lighting, in the Evidence and Argument Tables" data-caption="The same object, Floor escape path lighting, in the Evidence and Argument Tables" loading="lazy"></div><figcaption>The object assessed above, as the Evidence and Argument Tables print it.</figcaption></figure>
     </div>
+
+    <figure class="demo block--wide">
+      <div class="demo__frame">
+        <video controls muted playsinline preload="none" poster="media/demo-drafting-poster.jpg" width="1280" height="720" aria-label="A recording of the IWS Draft report tab on the %%FEATURED_TITLE%% investigation">
+          <source src="media/demo-drafting.mp4" type="video/mp4">
+          <source src="media/demo-drafting.webm" type="video/webm">
+          <track kind="captions" src="media/demo-drafting.vtt" srclang="en" label="English" default>
+        </video>
+        <button class="demo__play" type="button" aria-label="Play the clip: Watch the drafting tab"><span class="demo__tri" aria-hidden="true"></span>Watch the drafting tab <small>45 s, no sound</small></button>
+      </div>
+      <figcaption>The Draft report tab, checking a draft against the record. The draft shown was written before filming, because a drafting run takes several minutes and is not shown.</figcaption>
+    </figure>
   </section>
 
   <section class="block" id="around">
@@ -266,6 +316,18 @@
       <li><h3>One portable file</h3><p>No account and no database. The investigation is one .iwsx file in plain JSON, with pasted images and captured files held inside it as text, so it can be read without IWS. Files saved as .sfm by earlier versions still open.</p></li>
       <li><h3>Shared-folder protection</h3><p>Before each save, IWS checks whether the file has changed on disk since it was last opened or saved here. If it has, the save is held and you choose: reload theirs, save yours as a copy, or overwrite. Nothing is merged. While the file is open, a lock file beside it tells anyone else who opens it that it is in use.</p></li>
     </ul>
+
+    <figure class="demo block--wide">
+      <div class="demo__frame">
+        <video controls muted playsinline preload="none" poster="media/demo-dashboard-poster.jpg" width="1280" height="720" aria-label="A recording of the IWS Dashboard on the %%FEATURED_TITLE%% investigation">
+          <source src="media/demo-dashboard.mp4" type="video/mp4">
+          <source src="media/demo-dashboard.webm" type="video/webm">
+          <track kind="captions" src="media/demo-dashboard.vtt" srclang="en" label="English" default>
+        </video>
+        <button class="demo__play" type="button" aria-label="Play the clip: Watch the Dashboard"><span class="demo__tri" aria-hidden="true"></span>Watch the Dashboard <small>30 s, no sound</small></button>
+      </div>
+      <figcaption>The Dashboard: the checklist and the to-do list, with an item added for the demonstration.</figcaption>
+    </figure>
   </section>
 
   <section class="block levels-line" id="levels">
@@ -291,19 +353,21 @@
 </div>
 <script>
   (function () {
-    var fig = document.querySelector(".demo"), video = document.getElementById("demo-video"), play = document.getElementById("demo-play");
-    if (!fig || !video || !play) return;
-    video.controls = false;
-    play.addEventListener("click", function () {
-      fig.classList.add("is-playing");
-      var p = video.play();
-      if (p && p.catch) p.catch(function () { fig.classList.remove("is-playing"); });
-      if (window.matchMedia("(max-width: 700px)").matches) {
-        if (video.requestFullscreen) video.requestFullscreen().catch(function () {});
-        else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
-      }
+    Array.prototype.forEach.call(document.querySelectorAll(".demo"), function (fig) {
+      var video = fig.querySelector("video"), play = fig.querySelector(".demo__play");
+      if (!video || !play) return;
+      video.controls = false;
+      play.addEventListener("click", function () {
+        fig.classList.add("is-playing");
+        var p = video.play();
+        if (p && p.catch) p.catch(function () { fig.classList.remove("is-playing"); });
+        if (window.matchMedia("(max-width: 700px)").matches) {
+          if (video.requestFullscreen) video.requestFullscreen().catch(function () {});
+          else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+        }
+      });
+      video.addEventListener("play", function () { fig.classList.add("is-playing"); video.controls = true; });
     });
-    video.addEventListener("play", function () { fig.classList.add("is-playing"); video.controls = true; });
   })();
 </script>
 <script>
