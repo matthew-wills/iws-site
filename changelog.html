@@ -212,6 +212,136 @@ footer .legal { line-height: 1.6; }
   </div>
   <div class="changelog">
     <div class="release">
+      <div><span class="v">0.28.0</span><span class="d">28 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>Draft report: the report is shown as an A4 sheet on a desk, drawn at the printed width in the report's own font, so a line breaks close to where it will in Word.</li>
+          <li>Draft report: one bar across the top holds the report's name and state, the zoom (100, 110, 125 and 150%) and the buttons for the Contents and options panes, which start shut. Each section carries a small marker in the margin showing its state.</li>
+          <li>Drafting: each argument point goes to the model with the evidence it cites beside it, in brief, so a short point with linked evidence drafts as well as a long written one.</li>
+          <li>Evidence: a picture or file has a one-line summary of what it shows, edited on the evidence form and sent to drafting.</li>
+          <li>The shipped example and the three case studies use short argument points with linked evidence, and every report in them was drafted again from those records.</li>
+          <li>User guide: the Testing pages teach short points with linked evidence, and the pictures of the Draft report tab were taken again.</li>
+        </ul></div>
+        <div><span class="eyebrow">Fixed</span><ul>
+          <li>Two guide mentions that belong to an edition with extra features now show only where that feature exists.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.27.0</span><span class="d">27 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>Draft report: the tab is the report as one document, read and edited in place from top to bottom, with an outline to jump to a section and each section's options in a drawer at the right. Record checks are collapsed until opened.</li>
+          <li>Draft report: drafting the whole report in one chat is the default, on both the copy-and-paste and the connected AI routes. Section by section is still offered.</li>
+          <li>Analysis layout: a fourth layout, by causal chain grouped by the AI, argues each chain in turn. The setting is called Analysis layout everywhere.</li>
+          <li>Times: which clock the report's times are on is now a footnote the application writes, and the timeline appendix is drawn on the same clock.</li>
+          <li>Record checks: new warnings for a causal link stated more firmly than the record supports and for a role placeholder left in the text. The findings tables are read too.</li>
+          <li>Drafting: a pasted reply is settled and checked as a connected reply is, and names are swapped for roles more strictly before anything goes to a model.</li>
+          <li>Word export: a map split across several pages reads as one strip, the portrait timeline fills the page's width, bullets print at body size, and map, AcciMap and timeline pages use tighter margins so pictures are larger.</li>
+        </ul></div>
+        <div><span class="eyebrow">Fixed</span><ul>
+          <li>Undo inside a section's text steps through typing as an editor does.</li>
+          <li>A near-blank page after the front matter is gone from a report built on an organisation's own Word template.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.26.0</span><span class="d">25 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>Object form: an argument point can cite a timeline event or an interview as well as an evidence item. Citations show as chips under the point and open in the form's right-hand column.</li>
+          <li>Object form: the right-hand column gains a Timeline choice, a read-only view of the whole timeline with the object's linked events marked.</li>
+          <li>Timeline: an event's card lists the objects it is linked to and the points that cite it.</li>
+          <li>Documents: the Evidence and Argument Tables and the working record show each point's cited events and interviews by name.</li>
+          <li>Drafting: the model is given the events and interview synopses a point cites, never a transcript. Where a cited interview does not say what the point says, the paragraph follows the interview and raises a not-established marker for review.</li>
+          <li>Drafting: quoted words are checked against the record when an object's paragraph lands.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.25.0</span><span class="d">24 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>Evidence and report: a long picture, such as a manual extract joined into one screenshot, is split over report pages as parts that share one figure number, cut in clear gaps so no line of text is sliced.</li>
+          <li>Evidence: cut lines can be moved by hand, added, removed, or the picture set to stay whole.</li>
+          <li>Report: a picture placed whole never runs off the page; it is made smaller to fit with its caption.</li>
+          <li>Timeline: a page of the portrait capture fills the report page, so a timeline of 47 events takes 3 pages where it took 4.</li>
+        </ul></div>
+        <div><span class="eyebrow">Fixed</span><ul>
+          <li>Switching the report style no longer logs an error behind the scenes.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.24.6</span><span class="d">22 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>AcciMap: Review with an AI chat asks for the proposed map as a picture, a document of proposed evidence and argument tables, and a short message. Objects and evidence are named by title and caption, and a point that is the chat's own inference opens with Inference.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.24.5</span><span class="d">22 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>AcciMap: Review with an AI chat on the toolbar copies a prompt built from the map, the timeline and the evidence list, and advises only; nothing is pasted back or changed in the investigation.</li>
+          <li>Timeline: filter by phase and entity, a view for the session that is never saved. A capture taken while filtered says so, and reports always use the whole timeline.</li>
+          <li>Timeline: the portrait Chart only capture is cut into pictures that fit the report page, with more rows on each page of Chart and table.</li>
+          <li>Timeline and Evidence: Save image and Save as file write a picture, or a paged set, to the investigation's exports folder.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.24.4</span><span class="d">21 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>Timeline: correcting an event's start time keeps the end you gave, and an event known only to the day shows the date it was given everywhere.</li>
+          <li>Timeline: duration bars are ordered longest to shortest with each name and length on its own line, the line carries dots, bars and rings only, and every time is on its card.</li>
+          <li>Timeline: captured tables tag a row entered on another clock, and a star marks a corrected time only.</li>
+          <li>New investigation: a folder that is no longer on disk is refused with a plain message and forgotten.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.24.3</span><span class="d">20 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>Timeline: an event can run over a period, with an Until box for an end time or a length. Its span is drawn in every view and capture.</li>
+          <li>Timeline: no clock is called Local. A place is a typed name with a UTC offset, and the flagged one is the Main place.</li>
+          <li>Timeline: the portrait capture no longer breaks a word across two lines, and a long timeline is cut into pictures that fit the report page.</li>
+          <li>Build with an AI chat on the Timeline toolbar, and Draft with an AI chat on the findings map, give prompts that are easy to find, to copy or save as a file.</li>
+        </ul></div>
+        <div><span class="eyebrow">Fixed</span><ul>
+          <li>A section drafted when the record said local time opens out of date, and is redrafted through the usual notice.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.24.2</span><span class="d">15 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Fixed</span><ul>
+          <li>A picture in the evidence item form is shown up to the full width of its column at its own height, so a page of text can be read while Caption and Why it matters are typed.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
+      <div><span class="v">0.24.1</span><span class="d">15 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
+      <div class="parts">
+        <div><span class="eyebrow">Added</span><ul>
+          <li>The findings map can be drafted at the Copy and paste tier: copy the prompt, paste it into an AI chat, and paste the reply back.</li>
+          <li>The timeline import takes a pasted reply from an AI chat, and lists several blocks to take one at a time.</li>
+          <li>The picture editor opens with the whole picture fitted, zooms with the mouse wheel, pans, and rotates in quarter turns.</li>
+          <li>Why it matters takes bold and italic, and a paste into key passages keeps its headings, lists and line breaks.</li>
+        </ul></div>
+        <div><span class="eyebrow">Fixed</span><ul>
+          <li>A glossary abbreviation is applied in an exported report only when the record or the report writes its short form.</li>
+          <li>A reply pasted into a section it was not written for is held, with both sections named.</li>
+          <li>Check the record no longer raises a false error on a sentence that places an object outside the chain, and warns where a stated count disagrees with its list.</li>
+          <li>Nothing filed with a protected safety report is quotable by a draft.</li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="release">
       <div><span class="v">0.23.1</span><span class="d">11 December 2026</span><p class="hint">Not yet available as a public download.</p></div>
       <div class="parts">
         <div><span class="eyebrow">Added</span><ul>
