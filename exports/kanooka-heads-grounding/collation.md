@@ -2,9 +2,11 @@
 
 Purpose: this is a structured collation of a safety investigation built with the E/I/I method (Existence / Influence / Importance), for drafting the investigation report. Categories were assigned by testing, not assumption: contributing safety factors passed Existence and Influence; other risk factors failed Influence but passed Importance; excluded hypotheses failed testing and are retained as part of the investigative record. A matter that could not be determined is NOT a finding and must still be reported. The investigation examined the matter and could not settle it, and the report says so plainly: what the evidence did and did not support, the argument on each side where one was recorded, why it could not be resolved, and what would be needed to resolve it. Any test note below carries the investigator's own explanation and is the basis for that discussion. Passing over an unresolved matter in silence is a worse error than reporting it as unresolved. Ground every statement in the material below; do not invent facts.
 
+A point's rating is the investigator's weighing of that point, not a probability. Use the ratings to decide what the paragraph leans on and what it concedes; never print a rating or a point's tag (F1, A2) in the report. A neutral point is context only.
+
 Standard of proof: "Likely or probable", under which a proposition is taken as established where the evidence makes it likely or higher.
 
-Generated: 2026-12-05T12:07:05.848Z
+Generated: 2026-12-27T21:31:02.177Z
 
 ## Sources requested for this section that are empty
 
@@ -21,10 +23,26 @@ naming what is missing, and draft the rest from what IS here.
 - Lane: Occurrence Events
 - Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Not tested / Importance Not tested
 - Finalised: yes
-- Evidence: MV Tarrakin Star, a 24.4 m aluminium catamaran passenger ferry certificated for 96 passengers, made contact with Boolarong Bank at 6.8 kt over the ground at 18:12:04 local on 07/07/2026 while inbound on service TF18, and came to rest within 11 m, heeled 4 degrees to starboard, 74 m west of the charted centreline of the Merrandi Channel and 54 m outside the dredged channel, on a falling tide in darkness. 38 passengers, a master, a deckhand and a kiosk attendant were on board. Furrows consistent with the starboard hull and skeg run 11 m from the point of first contact on a heading of 197 degrees.
-- Significance: Substantial damage: starboard hull bottom plating set up over 4.1 m with a 180 mm split in way of the No. 2 void and progressive flooding of that void to approximately 260 mm by the time the vessel refloated; starboard propeller blades bent and the shaft bent 1.4 mm; starboard rudder stock distorted 3 degrees; starboard skeg torn away. Nil serious injuries; one passenger reported a grazed shin and two were treated at the wharf for distress. All 38 passengers were transferred ashore by the port workboat by 19:26. The vessel refloated on the tide at 00:20 and was withdrawn from service. The Merrandi Channel was closed to commercial traffic for 19 hours. The vessel came to rest where the bed is 0.50 m below chart datum; 30 m further west the bed is 0.35 m higher again, and there it would have taken the ground harder and taken a larger list.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports] MV Tarrakin Star is a 24.4 m aluminium catamaran passenger ferry certificated for 96 passengers.
+  - F2 [supports; from: Notification TFP-OCC-2026-0093, raised 07/07/2026 19:05 local (09:05 UTC); Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Inbound on service TF18, it made contact with Boolarong Bank at 6.8 kt over the ground at 18:12:04 local on 07/07/2026.
+  - F3 [supports; from: Notification TFP-OCC-2026-0093, raised 07/07/2026 19:05 local (09:05 UTC)] It came to rest within 11 m, heeled 4 degrees to starboard, on a falling tide in darkness.
+  - F4 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] It lay 74 m west of the charted centreline of the Merrandi Channel and 54 m outside the dredged channel.
+  - F5 [supports; from: Notification TFP-OCC-2026-0093, raised 07/07/2026 19:05 local (09:05 UTC)] 38 passengers, a master, a deckhand and a kiosk attendant were on board.
+  - F6 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] Furrows consistent with the starboard hull and skeg run 11 m from the point of first contact, on a heading of 197 degrees.
+- Significance (rating, and the evidence each came from):
+  - F1 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] Substantial damage: starboard hull bottom plating set up over 4.1 m, with a 180 mm split in way of the No. 2 void.
+  - F2 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] That void flooded progressively, to approximately 260 mm by the time the vessel refloated.
+  - F3 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] The starboard propeller blades were bent and the shaft bent 1.4 mm.
+  - F4 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] The starboard rudder stock was distorted 3 degrees, and the starboard skeg torn away.
+  - F5 [supports] Nil serious injuries: one passenger reported a grazed shin and two were treated at the wharf for distress.
+  - F6 [supports; from: Notification TFP-OCC-2026-0093, raised 07/07/2026 19:05 local (09:05 UTC)] All 38 passengers were transferred ashore by the port workboat by 19:26.
+  - F7 [supports; from: Notification TFP-OCC-2026-0093, raised 07/07/2026 19:05 local (09:05 UTC)] The vessel refloated on the tide at 00:20 and was withdrawn from service.
+  - F8 [supports] The Merrandi Channel was closed to commercial traffic for 19 hours.
+  - F9 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] The vessel came to rest where the bed is 0.50 m below chart datum.
+  - F10 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] 30 m further west the bed is 0.35 m higher again, and there it would have taken the ground harder and taken a larger list.
 - Why Notification TFP-OCC-2026-0093, raised 07/07/2026 19:05 local (09:05 UTC) matters: The first agreed statement of the occurrence and the source of the facts everything else is dated against: the vessel, the voyage, the position, the persons on board, the injuries and the damage.
-- Attached extract (Occurrence notification TFP-OCC-2026-0093) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (Occurrence notification TFP-OCC-2026-0093) (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
   ```
   TF18 was the last service of the day, one of the winter timetable's evening
   returns, which since 01/06/2026 have been made in darkness. It departed
@@ -160,8 +178,19 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: Documented in the Authority's own register and measured on site.
 - Note on Influence: The step from the deferral to the screening is arithmetic on the Authority's own figures: funded in 2023, the canopy stands about 0.7 m below the lantern on 07/07/2026 rather than 1.6 m above it. The 10% allows that the growth may not have been even over the seven years, since the register gives two measurements and the work order's description and nothing in between.
 - Finalised: yes
-- Evidence: Work order WO-118, raised 09/2023, records mangrove regrowth on Merrandi Islet screening the No. 4 beacon from the northern approach between about half a mile and a quarter mile, recommends trimming to 2 m on a three-yearly cycle, and estimates $18,500. It was deferred at the 2023, 2024 and 2025 works rounds, each entry reading 'defer, unfunded, refer next round'. WO-176, raised 03/2026, records the same sightline as 'now fully closed on the northern approach'. The Authority's file note against WO-176 records that the islet is 240 m from the beacon and so falls outside the 50 m scope of schedule 2.4, and that the work therefore competes for the general waterways vote rather than the aids to navigation vote. The 2019 aerial survey gives the canopy at 2.1 m; it measured 5.8 m on 18/07/2026 against a lantern height of 4.2 m.
-- Significance: WO-118 recommended trimming to 2 m and a three-yearly cycle. The canopy grew from 2.1 m in 2019 to 5.8 m in 07/2026, about half a metre a year, so a trim funded at the 2023 round would have left it near 3.5 m on the night, under the 4.2 m lantern, and the beacon open to the channel over the stretch where it was screened.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Work order WO-118, raised 09/2023, records mangrove regrowth on Merrandi Islet screening the No. 4 beacon from the northern approach between about half a mile and a quarter mile.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] WO-118 recommends trimming to 2 m on a three-yearly cycle, and estimates $18,500.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] It was deferred at the 2023, 2024 and 2025 works rounds, each entry reading 'defer, unfunded, refer next round'.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] WO-176, raised 03/2026, records the same sightline as 'now fully closed on the northern approach'.
+  - F5 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The file note against WO-176: the islet is 240 m from the beacon, outside the 50 m scope of schedule 2.4.
+  - F6 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] So the work competes for the general waterways vote rather than the aids to navigation vote.
+  - F7 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The canopy was 2.1 m in the 2019 aerial survey and measured 5.8 m on 18/07/2026, against a lantern height of 4.2 m.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] WO-118 recommended trimming to 2 m and a three-yearly cycle.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The canopy grew from 2.1 m in 2019 to 5.8 m in 07/2026, about half a metre a year.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A trim funded at the 2023 round would have left it near 3.5 m on the night, under the 4.2 m lantern.
+  - F4 [supports] The beacon would then have been open to the channel over the stretch where it was screened.
 - Why Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026 matters: The whole beacon story in one file: the solar conversion that halved the nominal range and was never told to anybody who uses the channel, the sightline work order deferred three rounds because an islet 240 m away is outside a 50 m scope, and a monthly check made from the one direction in which the screening cannot be seen.
 - Attached extract (Port Authority aids to navigation records for the No. 4 beacon) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -225,9 +254,27 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: Both documents are current controlled copies and neither is in dispute: RRA-07 issue 2 carries the daylight restriction and names the approver, and CHG-2026-014 carries the approval, the 'timetable change only' assessment and the 'No' against route risk assessment review. There is no issue 3 and no night passage plan. What the Operations Manager understood the restriction to mean goes to why the change was approved that way, not to whether it was, and that uncertainty is carried under Influence.
 - Note on Influence: Argued. Accepted at 85%: the restriction names the plan, so a review that read it could not have ended without one, and a night plan written for this channel is the document most likely to say what to do when the primary fix is lost. The Against goes to how good that plan would have been, not to whether there would have been one.
 - Finalised: yes
-- Evidence: RRA-07 issue 2 (03/2023) is the current route risk assessment for the Merrandi Channel. It carries the operating restriction 'daylight transits only', and states that a night transit requires the General Manager Operations' approval and a specific passage plan. CHG-2026-014, approved by the Operations Manager on 22/04/2026, moved service TF18 from 16:15 to 17:35 for the winter timetable from 01/06/2026, assessed the change as 'timetable change only', recorded 'no new hazard identified' and answered 'No' to route risk assessment review required. RRA-07 was not reopened and no issue 3 exists. No night passage plan was written and the General Manager Operations' approval was neither sought nor given. TF18 does not run on Sundays or public holidays, and ran 31 times in darkness between 01/06/2026 and the occurrence, which was the thirty-first.
-- Evidence for influence: RRA-07 named both the approver and the plan a night transit needed. A review of it against a night operation would have reached the unlit reach between the No. 2 and No. 4 beacons, which the assessment already names as a hazard, and could not have closed without a night passage plan. Instead the change put a 96-passenger vessel through a 40 m channel in darkness 31 times, through a process that asked whether the change was new rather than whether the assessment still held.
-- Evidence against influence: A reopened assessment might have produced a night plan that said no more than the daylight one does, with no hold point in it, and the vessel would have met the frozen plotter in the same way. The Operations Manager's account of what he understood the restriction to require of him has been given verbally and has not been taken as a formal interview, so why the change was assessed as a timetable change only is not yet established.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] RRA-07 issue 2 (03/2023) is the current route risk assessment for the Merrandi Channel.
+  - F2 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] It carries the operating restriction 'daylight transits only'.
+  - F3 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] It states that a night transit requires the General Manager Operations' approval and a specific passage plan.
+  - F4 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] CHG-2026-014, approved by the Operations Manager on 22/04/2026, moved service TF18 from 16:15 to 17:35 for the winter timetable from 01/06/2026.
+  - F5 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] It assessed the change as 'timetable change only' and recorded 'no new hazard identified'.
+  - F6 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] It answered 'No' to route risk assessment review required.
+  - F7 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] RRA-07 was not reopened and no issue 3 exists.
+  - F8 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] No night passage plan was written, and the General Manager Operations' approval was neither sought nor given.
+  - F9 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] TF18 does not run on Sundays or public holidays.
+  - F10 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] It ran 31 times in darkness between 01/06/2026 and the occurrence, which was the thirty-first.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] RRA-07 named both the approver and the plan a night transit needed.
+  - F2 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] A review against a night operation would have reached the unlit reach between the No. 2 and No. 4 beacons, which the assessment already names as a hazard.
+  - F3 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] That review could not have closed without a night passage plan.
+  - F4 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] Instead the change put a 96-passenger vessel through a 40 m channel in darkness 31 times.
+  - F5 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] The process asked whether the change was new, not whether the assessment still held.
+  - A1 [opposes] A reopened assessment might have produced a night plan that said no more than the daylight one does, with no hold point in it.
+  - A2 [opposes] Then the vessel would have met the frozen plotter in the same way.
+  - A3 [opposes] The Operations Manager's account of what he understood the restriction to require of him was given verbally, not taken as a formal interview.
+  - A4 [opposes] So why the change was assessed as a timetable change only is not yet established.
 - Why RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026) matters: Read together these are the organisational finding. RRA-07 restricts the channel to daylight transits and names the General Manager Operations as the approver of any night transit; CHG-2026-014 moved the last service into darkness, assessed it as a timetable change only, and was approved one level below that.
 - Attached extract (Route Risk Assessment RRA-07 and change record CHG-2026-014) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -317,8 +364,23 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: The manual text and the appendix are documentary, and the absence of a night plan was confirmed by the operator.
 - Note on Influence: The master had 114 seconds between the freeze and crossing the channel edge, and a crash stop begun before about 18:11:40 would still have stopped the vessel short of the contact point, on flat water with no other traffic. A named hold point would have applied throughout. The 10% allows that a master who did not think of stopping unprompted might not have applied a written rule under the same pressure.
 - Finalised: yes
-- Evidence: OPS-3 3.4 requires the channel transit to be made on the charted centreline, monitored on the chart plotter, with the No. 2 and No. 4 beacons identified before passing No. 1. Appendix A, issue 2 and current, names the plotter as the primary means of position fixing and, as the secondary, the visual transit of the No. 4 beacon with the town wharf leading lights, and closes with the note that the plan is written for the daylight transit and that night transits are not scheduled. There is no night passage plan for the Merrandi Channel, no guidance anywhere on what to do if the plotter is lost during the transit, and no abort or hold point named in the plan at all. The leading lights half of that secondary means bear 195 degrees but lie about 1.9 nm beyond the No. 6 beacon and do not resolve as two lights until the vessel is inside the channel's southern third, so at the point in the transit where the plotter was lost the beacon was the whole of it. OPS-3 3.6 requires a reduction of speed and consideration of anchoring, but only in reduced visibility, which this was not.
-- Significance: This is the operator's own defence against exactly this sequence, and it was never written. A hold point costs nothing on a flat night with no traffic, and every master asked said they would have used one.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] OPS-3 3.4 requires the channel transit to be made on the charted centreline, monitored on the chart plotter.
+  - F2 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The No. 2 and No. 4 beacons are to be identified before passing No. 1.
+  - F3 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] Appendix A, issue 2 and current, names the plotter as the primary means of position fixing.
+  - F4 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The secondary means is the visual transit of the No. 4 beacon with the town wharf leading lights.
+  - F5 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The appendix closes by noting that it is written for the daylight transit and that night transits are not scheduled.
+  - F6 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2; RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026)] There is no night passage plan for the Merrandi Channel.
+  - F7 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] There is no guidance anywhere on what to do if the plotter is lost during the transit.
+  - F8 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] No abort or hold point is named in the plan at all.
+  - F9 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The leading lights bear 195 degrees but lie about 1.9 nm beyond the No. 6 beacon.
+  - F10 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] They do not resolve as two lights until the vessel is inside the channel's southern third.
+  - F11 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] So at the point in the transit where the plotter was lost, the beacon was the whole of the secondary means.
+  - F12 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] OPS-3 3.6 requires a reduction of speed and consideration of anchoring, but only in reduced visibility, which this was not.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] This is the operator's own defence against exactly this sequence, and it was never written.
+  - F2 [supports] A hold point costs nothing on a flat night with no traffic.
+  - F3 [supports] Every master asked said they would have used one.
 - Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
 - Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -404,9 +466,26 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: The manual text is documentary: no provision in OPS-9 requires a fault that has cleared itself to be recorded, and both masters read it that way without being asked.
 - Note on Influence: Argued. Accepted at 75%: a year of recorded freezes on the vessel's primary means of position fixing is unlikely to have gone to nobody, and a single bench test was enough to name the fix. The Against goes to how quickly, which the record cannot answer, and the report should carry both.
 - Finalised: yes
-- Evidence: OPS-9 9.1 requires immediate reporting only of a defect rendering the vessel unseaworthy or affecting a statutory item. The chart plotter is not a statutory item on this vessel on this route, although it is the primary means of position fixing named in the passage plan. 9.2 puts all other defects in the vessel defect book at the end of the shift in which they are found, which for a fault that has come and gone by then is no trigger at all, and the manual nowhere says whether such a fault is a defect. 9.3 requires the outgoing master to brief the relieving master on any defect, and requires nothing about that brief to be written down and nothing of the relieving master afterwards. Both masters described the same reading independently: 'The book is for things that are broken when you hand over. If it's broken you write it, if it came good you say it.' The book's eleven entries in the 90 days before the occurrence are all faults present when they were written.
-- Evidence for influence: On the outgoing master's account the plotter froze three or four times on this vessel in the year before the occurrence, it froze on the relieving master a month earlier, and it froze twice on the morning of 07/07/2026, and none of those freezes was ever written down because each had cleared itself. Recorded, they would have reached the Operations Manager's weekly review and the maintenance system, and from there the contractor, who identified cause code 0x51 against the 11/2024 firmware in one bench test. The fix for the fault that froze the display at 18:07 was never applied because no freeze was ever on paper.
-- Evidence against influence: The chain from a written entry to an applied fix runs through somebody ashore finding the manufacturer's bulletin, and the operator held no subscription to the bulletins, so a recorded freeze might have been reviewed at the end of the week, noted and left. Nothing establishes how many recorded freezes it would have taken for the unit to be sent to the contractor, or how quickly.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] OPS-9 9.1 requires immediate reporting only of a defect rendering the vessel unseaworthy or affecting a statutory item.
+  - F2 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] The chart plotter is not a statutory item on this vessel on this route, although it is the primary means of position fixing named in the passage plan.
+  - F3 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] 9.2 puts all other defects in the vessel defect book at the end of the shift in which they are found.
+  - F4 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] For a fault that has come and gone by then, that is no trigger at all.
+  - F5 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] The manual nowhere says whether such a fault is a defect.
+  - F6 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] 9.3 requires the outgoing master to brief the relieving master on any defect.
+  - F7 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] Nothing requires that brief to be written down, and nothing is required of the relieving master afterwards.
+  - F8 [supports] Both masters described the same reading independently: 'The book is for things that are broken when you hand over. If it's broken you write it, if it came good you say it.'
+  - F9 [supports; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] The book's eleven entries in the 90 days before the occurrence are all faults present when they were written.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] On the outgoing master's account the plotter froze three or four times on this vessel in the year before the occurrence.
+  - F2 [supports] It froze on the relieving master a month earlier, and twice on the morning of 07/07/2026.
+  - F3 [supports; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] None of those freezes was ever written down, because each had cleared itself.
+  - F4 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] Recorded, they would have reached the Operations Manager's weekly review and the maintenance system.
+  - F5 [supports; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] From there they would have reached the contractor, who identified cause code 0x51 against the 11/2024 firmware in one bench test.
+  - F6 [supports; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] The fix for the fault that froze the display at 18:07 was never applied because no freeze was ever on paper.
+  - A1 [opposes] The chain from a written entry to an applied fix runs through somebody ashore finding the manufacturer's bulletin.
+  - A2 [opposes; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] The operator held no subscription to the bulletins, so a recorded freeze might have been reviewed at the end of the week, noted and left.
+  - A3 [opposes] Nothing establishes how many recorded freezes it would have taken for the unit to be sent to the contractor, or how quickly.
 - Why Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024 matters: The rule that decided whether the plotter fault travelled anywhere. The change-of-master brief need not be written, nothing requires the relieving master to check that a defect mentioned in it was booked, and a non-statutory item is due at the end of the shift in which it is found, which for an intermittent fault is no trigger at all.
 - Attached extract (Operations Manual OPS-9, defect reporting and rectification) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -465,10 +544,30 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Argued and failed. The evidence does not leave the question open: each mechanism the code withholds runs into a fact the record settles against it. What remains is that nobody using the channel was ever told anything about its aids, which is an Importance question.
 - Note on Importance: A standing gap in what the users of an undeclared channel are told, which the Authority can close by its own practice whatever the code requires.
 - Finalised: yes
-- Evidence: WAN-2 section 4.2 applies an availability target of 99.0 per cent, an obligation to record availability, and an obligation to notify a change of character, position or range by notice to mariners, only where an aid stands on a declared shipping channel. The Merrandi Channel is not one, so section 4.3 applies instead and requires only that the responsible authority can demonstrate an inspection interval it has set itself. Neither 4.3 nor the services agreement that sets that interval asks for availability to be recorded or for any user of the channel to be told of a defect, a deferral or a change. Section 4.1, which requires every aid to be maintained so that it performs the function for which it was established, has no channel threshold and is not part of this proposition.
-- Evidence for influence: Had 4.2 applied, the range change of 11/2025 would have gone out as a notice to mariners before it took effect, and the Authority would have been recording the beacon's availability. Those are the only two mechanisms in the code that would have carried anything about the No. 4 beacon to the people using the channel, and neither existed for it.
-- Evidence against influence: Neither mechanism reaches this occurrence. A notice of the range change would have told the operator about a light that was screened over the stretch where the vessel left the channel, and a better known light is no more visible through a mangrove canopy; the solar conversion object fails on the same ground. An availability figure measures whether a light is lit, and this one was lit the whole time. The screening itself was not left because of the code: 4.1 applies to every aid whatever the channel's status, the Authority's own register has recorded the screening since 09/2023, and what kept WO-118 unfunded was the services agreement's 50 m vegetation scope, which put the work in the general waterways vote.
-- Importance: It did not influence this occurrence and it is still worth addressing. On a channel carrying a 96-passenger ferry in darkness, the code gives the operator no right to be told when a beacon's range, character or position changes and no figure for how often the aids work. The solar conversion reached nobody for eight months for exactly that reason, and the next change, to a light that is not screened, would reach nobody either.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] WAN-2 section 4.2 applies only where an aid stands on a declared shipping channel.
+  - F2 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Section 4.2 brings an availability target of 99.0 per cent, a duty to record availability, and notice to mariners of a change of character, position or range.
+  - F3 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] The Merrandi Channel is not a declared shipping channel, so section 4.3 applies instead.
+  - F4 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Section 4.3 requires only that the responsible authority can demonstrate an inspection interval it has set itself.
+  - F5 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4; Kanooka Shire Council and Kanooka Heads Port Authority services agreement, schedule 2] Neither 4.3 nor the services agreement that sets that interval asks for availability to be recorded.
+  - F6 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4; Kanooka Shire Council and Kanooka Heads Port Authority services agreement, schedule 2] Neither asks for any user of the channel to be told of a defect, a deferral or a change.
+  - F7 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Section 4.1, which requires every aid to be maintained so that it performs the function for which it was established, has no channel threshold and is not part of this proposition.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4; Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Had 4.2 applied, the range change of 11/2025 would have gone out as a notice to mariners before it took effect.
+  - F2 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Had 4.2 applied, the Authority would have been recording the beacon's availability.
+  - F3 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Those are the code's only two mechanisms that would have carried anything about the No. 4 beacon to the channel's users, and neither existed for it.
+  - A1 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A notice of the range change would have told the operator about a light screened over the stretch where the vessel left the channel.
+  - A2 [opposes] A better known light is no more visible through a mangrove canopy; the solar conversion object fails on the same ground.
+  - A3 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] An availability figure measures whether a light is lit, and this one was lit the whole time.
+  - A4 [opposes; from: Waterways Aids to Navigation Code WAN-2, section 4] The screening was not left because of the code: 4.1 applies to every aid whatever the channel's status.
+  - A5 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The Authority's own register has recorded the screening since 09/2023.
+  - A6 [opposes; from: Kanooka Shire Council and Kanooka Heads Port Authority services agreement, schedule 2; Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] What kept WO-118 unfunded was the services agreement's 50 m vegetation scope, which put the work in the general waterways vote.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still worth addressing.
+  - F2 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] On a channel carrying a 96-passenger ferry in darkness, the code gives the operator no right to be told when a beacon's range, character or position changes.
+  - F3 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] It gives no figure for how often the aids work.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The solar conversion reached nobody for eight months for exactly that reason.
+  - F5 [supports] The next change, to a light that is not screened, would reach nobody either.
 - Why Waterways Aids to Navigation Code WAN-2, section 4 matters: The external requirement and its threshold. The Merrandi Channel is not a declared shipping channel, so none of the availability, recording or notification duties at 4.2 apply to any of its beacons. The general duty at 4.1 applies to every aid, and the Port Authority reads it as lit and on station.
 - Attached extract (Waterways Aids to Navigation Code WAN-2, section 4) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -582,10 +681,31 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Argued and failed. The one mechanism left is the light's conspicuity against the floodlights in the seconds after it cleared the islet, which is the floodlight object's question and stays unresolved there; this object adds nothing to it that the record can carry.
 - Note on Importance: A change to an aid that reached no user of the channel; answered in part by LNM-2026-14 and the release of the register (sa-3).
 - Finalised: yes
-- Evidence: The No. 4 beacon was converted from a mains supply to a solar lantern in 11/2025 under the Council's waterways energy programme. The replacement lantern is rated at a nominal 3 nautical miles against the 6 of the lantern it replaced; the character, Fl G 2.5s, did not change. A notification was lodged with the hydrographic service on 04/02/2026 and the chart correction was still pending on 07/07/2026. No local notice to mariners was issued and no operator using the channel was informed. The investigator's measurement from the port workboat on 18/07/2026 gives a luminous range of 2.6 nm. Tarrakin Ferries' passage plan appendix, issue 2 and current, records the No. 4 beacon at 6 M.
-- Evidence for influence: The master called the beacon 'a nothing' in front of the town and the new floodlights, and said 'It used to be a proper light. It was a mains light.' For at least the last 37 seconds of his search the light was clear of the islet and not yet seen, and a weaker light against a bright background is harder to pick up in that time. The passage plan he was working to still gave the No. 4 beacon at 6 M.
-- Evidence against influence: Over the half mile in which the vessel left the channel the beacon was screened by the canopy, and a screened light is not made visible by being brighter. The master already knew the light was weaker, in his own words, so a notice would have told him nothing he did not know. Range is not the limit at these distances either: the search ran from 0.47 nm to 0.25 nm, well inside even the measured 2.6 nm. Nothing in the record shows the plan's 6 M figure was used for anything on the night.
-- Importance: It did not influence this occurrence and it is still a finding. A light on a 96-passenger route had its nominal range halved, the chart correction was still pending eight months later, and no user of the channel was told. The operator's passage plan described a light that was no longer there. On a night when the light is not screened, or with another aid changed the same way, a master working to the plan is looking for something twice as strong as what is there.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The No. 4 beacon was converted from a mains supply to a solar lantern in 11/2025, under the Council's waterways energy programme.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The replacement lantern is rated at a nominal 3 nautical miles, against the 6 of the lantern it replaced.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The character, Fl G 2.5s, did not change.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A notification was lodged with the hydrographic service on 04/02/2026; the chart correction was still pending on 07/07/2026.
+  - F5 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] No local notice to mariners was issued and no operator using the channel was informed.
+  - F6 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Measured by the investigator from the port workboat on 18/07/2026, the luminous range is 2.6 nm.
+  - F7 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2; Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Tarrakin Ferries' passage plan appendix, issue 2 and current, records the No. 4 beacon at 6 M.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] The master called the beacon 'a nothing' in front of the town and the new floodlights.
+  - F2 [supports] He said 'It used to be a proper light. It was a mains light.'
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] For at least the last 37 seconds of his search the light was clear of the islet and not yet seen.
+  - F4 [supports] A weaker light against a bright background is harder to pick up in that time.
+  - F5 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The passage plan he was working to still gave the No. 4 beacon at 6 M.
+  - A1 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Over the half mile in which the vessel left the channel the beacon was screened by the canopy.
+  - A2 [opposes] A screened light is not made visible by being brighter.
+  - A3 [opposes] The master already knew the light was weaker, in his own words, so a notice would have told him nothing he did not know.
+  - A4 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Range is not the limit at these distances: the search ran from 0.47 nm to 0.25 nm, well inside even the measured 2.6 nm.
+  - A5 [opposes] Nothing in the record shows the plan's 6 M figure was used for anything on the night.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still a finding.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A light on a 96-passenger route had its nominal range halved.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The chart correction was still pending eight months later, and no user of the channel was told.
+  - F4 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The operator's passage plan described a light that was no longer there.
+  - F5 [supports] On a night when the light is not screened, or with another aid changed the same way, a master working to the plan is looking for something twice as strong as what is there.
 - Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
 - Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -681,10 +801,163 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Argued and failed on the evidence, not dismissed: the roster's only path to this occurrence runs through a fatigue the record does not establish.
 - Note on Importance: A standing exposure built into the winter roster rather than a one-day event; it recurs on every darkness transit of the timetable.
 - Finalised: yes
-- Evidence: In the winter timetable TF18 closes the afternoon half of a split duty, 05:40 to 08:40 and 13:00 to 19:20, worked by the master on that line on every day of a 12 days on, 2 days off tour. That is 9 hours 20 minutes of duty across a 13 hour 40 minute spread, against the operator's limits of 10 hours of duty and 14 hours of spread, so the darkness transit falls in the last hour and a quarter of a spread that ends 20 minutes inside the limit, on days nine to twelve of the tour as on the rest. No relief master is rostered; a master who reports unfit is covered by extending another master's tour. On 07/07/2026 the master was on day nine, and had made 26 of the 30 darkness transits before it.
-- Evidence for influence: The roster put the master through a darkness channel transit at the end of a split duty on day nine of twelve, after 6 hours 15 minutes of sleep, and he described himself as tired. The decisions the occurrence turned on, not stopping when the plotter froze and easing back rather than stopping once he saw the beacon dead ahead, are the kind fatigue is expected to degrade.
-- Evidence against influence: A roster can reach this occurrence only through the master's fatigue, and the recorded evidence gives no sign of it on the night (see the fatigue object). Helm work held the centreline to within 3 m for the first two minutes in the channel; the response to the shallow alarm was 4 seconds; the radio work after the grounding was complete and correct at the first attempt; and the decision not to refloat was made in about thirty seconds and was right. Not stopping when the plotter froze is what both masters said nothing in any document asks of them, and the outgoing master, off a morning shift, gave the same account of the handover and the beacon.
-- Importance: It failed Influence for this occurrence and remains a finding worth acting on. The winter timetable puts the last darkness transit of the day at the end of a split duty whose spread runs to within twenty minutes of the operator's own limit, on every day of a twelve-day tour, with a fatigue diary the operator asks for and never reads, and no relief master to break a tour when somebody reports unfit. Nothing about that changes because it did not bite here.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] In the winter timetable TF18 closes the afternoon half of a split duty, 05:40 to 08:40 and 13:00 to 19:20.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The master on that line works it on every day of a 12 days on, 2 days off tour.
+  - F3 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] That is 9 hours 20 minutes of duty across a 13 hour 40 minute spread, against the operator's limits of 10 hours of duty and 14 hours of spread.
+  - F4 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] So the darkness transit falls in the last hour and a quarter of a spread that ends 20 minutes inside the limit.
+  - F5 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] It falls there on days nine to twelve of the tour as on the rest.
+  - F6 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] No relief master is rostered; a master who reports unfit is covered by extending another master's tour.
+  - F7 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] On 07/07/2026 the master was on day nine, and had made 26 of the 30 darkness transits before it.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The roster put the master through a darkness channel transit at the end of a split duty on day nine of twelve.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] He had 6 hours 15 minutes of sleep, and described himself as tired.
+  - F3 [supports] The decisions the occurrence turned on (not stopping when the plotter froze, and easing back rather than stopping once he saw the beacon dead ahead) are the kind fatigue is expected to degrade.
+  - A1 [opposes] A roster can reach this occurrence only through the master's fatigue, and the recorded evidence gives no sign of it on the night (see the fatigue object).
+  - A2 [opposes; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Helm work held the centreline to within 3 m for the first two minutes in the channel.
+  - A3 [opposes; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The response to the shallow alarm was 4 seconds.
+  - A4 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The radio work after the grounding was complete and correct at the first attempt.
+  - A5 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The decision not to refloat was made in about thirty seconds and was right.
+  - A6 [opposes] Not stopping when the plotter froze is what both masters said nothing in any document asks of them.
+  - A7 [opposes; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The outgoing master, off a morning shift, gave the same account of the handover and the beacon.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It failed Influence for this occurrence and remains a finding worth acting on.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The winter timetable puts the last darkness transit of the day at the end of a split duty whose spread runs to within twenty minutes of the operator's own limit.
+  - F3 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] It does so on every day of a twelve-day tour.
+  - F4 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The operator asks for a fatigue diary and never reads it.
+  - F5 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] There is no relief master to break a tour when somebody reports unfit.
+  - F6 [supports] Nothing about that changes because it did not bite here.
+- Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
+- Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  | UTC | Local | Offset from centreline | North of No. 4 | Speed over ground | Course over ground | Note |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | 08:03:58 | 18:03:58 | 2 m east | 1.13 nm | 8.4 kt | 195 | Abeam No. 1 beacon, entering the channel |
+  | 08:05:30 | 18:05:30 | 1 m west | 0.90 nm | 8.4 kt | 195 | Abeam No. 2 beacon, on the centreline |
+  | 08:07:06 | 18:07:06 | 3 m west | 0.68 nm | 8.4 kt | 196 | Chart plotter event log records a display freeze at this time |
+  | 08:08:00 | 18:08:00 | 7 m west | 0.54 nm | 8.1 kt | 198 | |
+  | 08:08:31 | 18:08:31 | 12 m west | 0.47 nm | 8.0 kt | 199 | Bridge audio: "Right. Where's four" |
+  | 08:09:00 | 18:09:00 | 20 m west | 0.40 nm | 8.0 kt | 199 | Vessel now at the channel's western edge |
+  | 08:10:02 | 18:10:02 | 39 m west | 0.25 nm | 7.9 kt | 200 | Bridge audio: "There's four"; outside the dredged channel |
+  | 08:11:00 | 18:11:00 | 58 m west | 0.13 nm | 7.6 kt | 199 | Over Boolarong Bank |
+  | 08:11:48 | 18:11:48 | 70 m west | 0.03 nm | 7.1 kt | 198 | Echo sounder shallow alarm, 0.9 m under keel |
+  | 08:11:52 | 18:11:52 | 71 m west | -- | 7.0 kt | 198 | Both engine throttles to astern |
+  | 08:12:04 | 18:12:04 | 74 m west | abeam | 6.8 kt | 197 | Contact. Longitudinal deceleration spike; speed to zero in 11 m |
+  | 08:12:31 | 18:12:31 | -- | -- | 0 kt | -- | Both engines stopped |
+  
+  The grounding position was surveyed on 08/07/2026 at 74 m west of the charted
+  channel centreline, which is 54 m west of the channel's western edge and
+  34 m west of the No. 4 beacon.
+  
+  ## What the track shows
+  
+  The vessel was on the charted centreline abeam the No. 2 beacon and held it
+  until 08:07:06. From that time the heading increased steadily from 195 to
+  200 degrees and the vessel set west, at about 20 m per minute once the new
+  heading was held, crossing the channel's western edge at about 08:09:00 and
+  reaching the bank at about 08:11:00.
+  
+  The set is not a current effect. It is a continuous heading change of five
+  degrees applied over about a minute and then held, consistent with a vessel
+  steered onto a new heading and kept there. The recorded rate of turn peaks at
+  6 degrees per minute at 08:07:40 and returns to zero by 08:08:50.
+  
+  After 08:10:02 the course over ground eases back from 200 to 197 degrees, a
+  turn of about three degrees to port. It slows the westing but does not stop
+  it: the course stays west of the channel's 195 degrees to the contact.
+  
+  Speed over the ground fell from 8.4 kt to 7.6 kt between 08:07 and 08:11 with
+  no throttle movement recorded, consistent with the increasing drag of
+  shoaling water beneath the hulls.
+  
+  The distance north of the No. 4 beacon is given at each point because the
+  beacon's own visibility varies with it. The vessel was 1.13 nm north of the
+  beacon entering the channel, 0.90 nm abeam the No. 2, 0.68 nm when the
+  plotter froze, 0.47 nm when the master began looking for it, and 0.25 nm when
+  he called it.
+  
+  ## Engine monitoring recorder
+  
+  Both engines ran at 1,780 and 1,784 rpm from 08:03 to 08:11:52, within
+  12 rpm of each other throughout, with no alarm, no temperature or pressure
+  excursion and no throttle movement in that period. Steering gear hydraulic
+  pressure is recorded continuously at 96 to 99 bar against a normal band of
+  90 to 105 bar, with no loss at any point. Rudder angle follows helm demand
+  within 1.5 degrees throughout the transit.
+  
+  At 08:11:52 both throttles move to the astern detent together. Astern thrust
+  is developing at the moment of contact but had not reached full.
+  ```
+- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
+                  about twenty five minutes across to the town wharf tonight.
+                  It's dark and it's a bit fresh out on the aft deck, so if
+                  you'd rather be inside there's plenty of room.
+  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
+                  eight for Kanooka Heads, thirty eight passengers.
+  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
+                  channel's clear.
+  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
+  08:04:10  DEC   Want me to stay up?
+  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
+                  the wharf.
+  08:05:33  MAS   [Bridge, to himself] Two ... good.
+  08:07:11  MAS   Oh, come on.
+  08:07:26  MAS   [Sound consistent with repeated screen taps.]
+  08:07:44  MAS   (unintelligible) frozen again.
+  08:08:31  MAS   Right. Where's four.
+  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
+  08:10:02  MAS   [To himself] There's four. Bring her back.
+  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
+  08:11:50  MAS   No no no.
+  08:11:52  [Sound consistent with both throttles being moved together.]
+  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
+             9 seconds.]
+  08:12:16  KIO   (unintelligible) is everyone alright back there?
+  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
+  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
+                  have touched the bottom. The vessel is stopped and she is
+                  safe. Please stay in your seats, my crew are coming round to
+                  you now, and I'll be back to you in one minute.
+  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
+                  Control, Tarrakin Star. We are aground on Boolarong Bank,
+                  west side of the Merrandi Channel, abeam number four. Thirty
+                  eight passengers, three crew, no injuries reported, no
+                  pollution. Vessel is stable, we are upright, I am not
+                  attempting to refloat. Request the workboat for a passenger
+                  transfer.
+  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
+                  abeam number four, thirty eight passengers, three crew, no
+                  injuries, not refloating. Workboat is being called now.
+                  Confirm you are not taking water?
+  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
+                  now, I'll come back to you. Be aware the tide is falling, she
+                  will sit down further.
+  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
+                  have run aground in the channel. Nobody is hurt and the
+                  vessel is not in danger. My crew are handing out lifejackets
+                  now and I would like everyone to put one on and keep it on.
+                  We are not going into the water. A boat is coming out from
+                  the town to take you off and it will be about half an hour.
+  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
+                  inches on the sounding rod.
+  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
+                  moves.
+  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
+                  number two starboard void, approximately seventy five
+                  millimetres on the sounding rod, being monitored ten minutely.
+                  No ingress anywhere else. No change to my intentions.
+  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
+                  saloon I had to go round the servery for, the locker's behind
+                  the counter and there's people standing at it.
+  08:22:51  MAS   Yeah. Write that one down.
+  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
+                  port quarter now.
+  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
+                  passengers ashore, crew of three remaining on board.
+  ```
 - Why Crew records and roster, Tarrakin Ferries, copied 13/07/2026 matters: Establishes competence, currency and the shape of the duty: a master with eleven years and about 4,100 transits of this channel, on day nine of twelve, on a split duty inside every limit that applies to it, with 26 of the 30 darkness transits before the occurrence made by him. It also holds the winter roster that puts the TF18 transit at the end of that split on every day of the tour.
 - Attached extract (Crew records, certificates and the roster for 07/07/2026) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -732,11 +1005,98 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: The vessel grounded with the locker where it was and would have grounded with it anywhere. All 38 passengers were in lifejackets within about eight minutes and ashore within 74. There is no path by which this affected the grounding or its outcome.
 - Note on Importance: A degraded escape defence still in place, created by a refit that triggered no re-survey; whether it is fleet-wide waits on the operator's and the regulator's answers.
 - Finalised: no
-- Evidence: Raised by the deckhand, who had to ask three passengers to move away from the kiosk counter and pass behind it through a 0.6 m gap to reach the forward saloon locker while issuing lifejackets. The survey on 16/07/2026 found the locker face cannot be reached from 22 of the 34 forward saloon seats without passing behind the counter, and that with people standing at the counter the inboard gap is the only route. The muster placard directs passengers to a locker they cannot see from their seats. The arrangement approved at build in 2011 had an open bench in that position with the locker face clear; the counter was fitted in a 2019 interior refit carried out under a minor modification notice that did not trigger a re-survey of the safety equipment arrangement. The operator says the same counter is fitted to its two other 24 m vessels.
-- Significance: Forty lifejackets behind a counter, in a saloon of 34 seats, with a placard pointing at something nobody can see, is a defence that is not there when it is needed.
-- Importance: It did not influence this occurrence and it is still a finding. The vessel was aground, upright, stable and not sinking; the muster was unhurried and took a couple of minutes longer than it should have. Change one thing (a fire, a capsize risk, a night evacuation into the water, or a deckhand injured in the impact) and a locker the passengers cannot reach without crew help becomes the difference between a saloon that equips itself and one that waits. The locker is still behind the counter on this vessel, and on the operator's answer of 16/07 it is behind the same counter on the other two.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports] Raised by the deckhand while issuing lifejackets in the forward saloon.
+  - F2 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] To reach the locker she had to ask three passengers to move away from the kiosk counter and pass behind it through a 0.6 m gap.
+  - F3 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The survey on 16/07/2026 found the locker face cannot be reached from 22 of the 34 forward saloon seats without passing behind the counter.
+  - F4 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] With people standing at the counter, the inboard gap is the only route.
+  - F5 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The muster placard directs passengers to a locker they cannot see from their seats.
+  - F6 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The arrangement approved at build in 2011 had an open bench in that position, with the locker face clear.
+  - F7 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The counter was fitted in a 2019 interior refit under a minor modification notice that did not trigger a re-survey of the safety equipment arrangement.
+  - F8 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The operator says the same counter is fitted to its two other 24 m vessels.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] Forty lifejackets sit behind a counter, in a saloon of 34 seats, with a placard pointing at something nobody can see.
+  - F2 [supports] That is a defence that is not there when it is needed.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still a finding.
+  - F2 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The vessel was aground, upright, stable and not sinking.
+  - F3 [supports] The muster was unhurried and took a couple of minutes longer than it should have.
+  - F4 [supports] Change one thing: a fire, a capsize risk, a night evacuation into the water, or a deckhand injured in the impact.
+  - F5 [supports] Then a locker the passengers cannot reach without crew help becomes the difference between a saloon that equips itself and one that waits.
+  - F6 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The locker is still behind the counter on this vessel.
+  - F7 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] On the operator's answer of 16/07 it is behind the same counter on the other two.
+- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
+                  about twenty five minutes across to the town wharf tonight.
+                  It's dark and it's a bit fresh out on the aft deck, so if
+                  you'd rather be inside there's plenty of room.
+  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
+                  eight for Kanooka Heads, thirty eight passengers.
+  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
+                  channel's clear.
+  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
+  08:04:10  DEC   Want me to stay up?
+  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
+                  the wharf.
+  08:05:33  MAS   [Bridge, to himself] Two ... good.
+  08:07:11  MAS   Oh, come on.
+  08:07:26  MAS   [Sound consistent with repeated screen taps.]
+  08:07:44  MAS   (unintelligible) frozen again.
+  08:08:31  MAS   Right. Where's four.
+  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
+  08:10:02  MAS   [To himself] There's four. Bring her back.
+  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
+  08:11:50  MAS   No no no.
+  08:11:52  [Sound consistent with both throttles being moved together.]
+  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
+             9 seconds.]
+  08:12:16  KIO   (unintelligible) is everyone alright back there?
+  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
+  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
+                  have touched the bottom. The vessel is stopped and she is
+                  safe. Please stay in your seats, my crew are coming round to
+                  you now, and I'll be back to you in one minute.
+  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
+                  Control, Tarrakin Star. We are aground on Boolarong Bank,
+                  west side of the Merrandi Channel, abeam number four. Thirty
+                  eight passengers, three crew, no injuries reported, no
+                  pollution. Vessel is stable, we are upright, I am not
+                  attempting to refloat. Request the workboat for a passenger
+                  transfer.
+  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
+                  abeam number four, thirty eight passengers, three crew, no
+                  injuries, not refloating. Workboat is being called now.
+                  Confirm you are not taking water?
+  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
+                  now, I'll come back to you. Be aware the tide is falling, she
+                  will sit down further.
+  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
+                  have run aground in the channel. Nobody is hurt and the
+                  vessel is not in danger. My crew are handing out lifejackets
+                  now and I would like everyone to put one on and keep it on.
+                  We are not going into the water. A boat is coming out from
+                  the town to take you off and it will be about half an hour.
+  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
+                  inches on the sounding rod.
+  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
+                  moves.
+  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
+                  number two starboard void, approximately seventy five
+                  millimetres on the sounding rod, being monitored ten minutely.
+                  No ingress anywhere else. No change to my intentions.
+  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
+                  saloon I had to go round the servery for, the locker's behind
+                  the counter and there's people standing at it.
+  08:22:51  MAS   Yeah. Write that one down.
+  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
+                  port quarter now.
+  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
+                  passengers ashore, crew of three remaining on board.
+  ```
 - Why Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026 matters: A defect the investigation found rather than looked for, raised by the deckhand's own account. The locker cannot be reached from most of the saloon it serves, the arrangement was created by a refit that triggered no re-survey, and the same counter is fitted to two other vessels.
-- Attached extract (Forward saloon lifejacket stowage survey) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+- Attached extract (Forward saloon lifejacket stowage survey) (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
   ```
   Carried out following the deckhand's account and safety report.
   
@@ -766,9 +1126,26 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: Measured on site from the inbound track at the same time of night, and recorded in the Authority's own register for nearly three years. Eleven days is no reason to doubt a mangrove canopy. The doubt the measurement does carry is geometric, because the vessel was west of the inbound track, and that goes to Influence.
 - Note on Influence: Argued. Accepted at 85%: the turn was made at the plotter, but it was held and went unnoticed because the one reference that would have shown it was screened over the minute and a half that mattered. The 37 seconds are the floodlight object's question and do not undo the screening before them.
 - Finalised: yes
-- Evidence: The range and visibility check on 18/07/2026, made from the port workboat on the inbound track and at the same time of night, found the No. 4 beacon is not visible at all from the channel between 0.84 nm and 0.34 nm north of it. The sightline over that stretch passes through the mangrove canopy on Merrandi Islet, which stands about 240 m up-channel of the beacon in the shoal strip between the dredged western edge and the bank; the canopy measured 5.8 m against a lantern height of 4.2 m. Beyond 0.84 nm the sightline passes west of the islet and inside 0.34 nm it passes east of it. The register has recorded the same screening since 09/2023 and recorded the sightline as 'now fully closed on the northern approach' in 03/2026. Both masters interviewed raised the beacon unprompted, and neither has ever reported it.
-- Evidence for influence: With the plotter frozen the beacon was the only means of fixing left, and it was screened while the new heading was held. The bridge audio has 'Right. Where's four' at 18:08:31 and 'There's four' at 18:10:02, 91 seconds apart; the vessel was 0.47 nm north of the beacon when he began looking, crossed the channel's western edge at about 0.40 nm, inside the screened arc, and was 0.25 nm north when he called it. Seen on the starboard bow where it belongs, the light would have shown the vessel drawing west within a minute of the turn, while it was still in the channel.
-- Evidence against influence: The heading change began at 18:07:06, while the master was at the frozen plotter and before he started looking for the beacon, so the beacon's absence cannot have caused the turn, only its going unnoticed. The light was also clear of the islet for at least the last 37 seconds of the search before he called it (0.34 nm at about 18:09:25, called at 0.25 nm), and for longer from the vessel's own track west of the inbound one, so for part of the search there was something to see and it was not seen.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The range and visibility check on 18/07/2026 was made from the port workboat on the inbound track, at the same time of night.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] It found the No. 4 beacon is not visible at all from the channel between 0.84 nm and 0.34 nm north of it.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Over that stretch the sightline passes through the mangrove canopy on Merrandi Islet.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The islet stands about 240 m up-channel of the beacon, in the shoal strip between the dredged western edge and the bank.
+  - F5 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The canopy measured 5.8 m against a lantern height of 4.2 m.
+  - F6 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Beyond 0.84 nm the sightline passes west of the islet, and inside 0.34 nm it passes east of it.
+  - F7 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The register has recorded the same screening since 09/2023, and in 03/2026 recorded the sightline as 'now fully closed on the northern approach'.
+  - F8 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Both masters interviewed raised the beacon unprompted, and neither has ever reported it.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] With the plotter frozen, the beacon was the only means of fixing left, and it was screened while the new heading was held.
+  - F2 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The bridge audio has 'Right. Where's four' at 18:08:31 and 'There's four' at 18:10:02, 91 seconds apart.
+  - F3 [supports] The vessel was 0.47 nm north of the beacon when he began looking, and 0.25 nm north when he called it.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] It crossed the channel's western edge at about 0.40 nm, inside the screened arc.
+  - F5 [supports] Seen on the starboard bow where it belongs, the light would have shown the vessel drawing west within a minute of the turn, while it was still in the channel.
+  - A1 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The heading change began at 18:07:06, while the master was at the frozen plotter and before he started looking for the beacon.
+  - A2 [opposes] So the beacon's absence cannot have caused the turn, only its going unnoticed.
+  - A3 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The light was clear of the islet for at least the last 37 seconds of the search before he called it (0.34 nm at about 18:09:25, called at 0.25 nm).
+  - A4 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] From the vessel's own track, west of the inbound one, it was clear for longer.
+  - A5 [opposes] So for part of the search there was something to see, and it was not seen.
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
 - Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -899,8 +1276,16 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: Three independent records place the freeze at 18:07:06 and none of them is contradicted: the unit's own event log, the bridge audio to the second, and the master's account. That the 46 hour bench test could not reproduce the fault and found no physical defect goes to what caused the freeze, which is a question for the firmware and the maintenance chain, not to whether the display froze during the transit. The doubt was carried here until 04/10/2026 and has been moved to where it belongs.
 - Note on Influence: The vessel held the centreline while the plotter worked. The heading change began at the second of the freeze, while the master was at the screen, and his search for the beacon began 85 seconds after it, with no position fix of any kind in between.
 - Finalised: yes
-- Evidence: The plotter's internal event log records the display process not responding at 18:07:06 local with no accompanying reset, and the same cause code 0x51 at 10:42 and 11:17 that morning, where the unit recovered itself. The bridge audio matches to the second: 'Oh, come on' at 18:07:11, repeated screen taps at 18:07:26, and '(unintelligible) frozen again' at 18:07:44. The master's account is that the chart picture remained on the screen with the vessel symbol stationary and the display not accepting touch input. The unit was bench tested for 46 hours on 21/07/2026 with the same antenna and cabling; the fault did not recur and no defect was found. The contractor identified cause code 0x51 as known to the manufacturer and addressed by firmware issued in 11/2024, which this unit had never had applied.
-- Significance: This is the moment the transit stopped being the one in the passage plan. Everything the master did afterwards he did without the primary means of position fixing the plan told him to use.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026] The plotter's internal event log records the display process not responding at 18:07:06 local, with no accompanying reset.
+  - F2 [supports; from: Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026] The same cause code 0x51 was logged at 10:42 and 11:17 that morning, when the unit recovered itself.
+  - F3 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The bridge audio matches to the second: 'Oh, come on' at 18:07:11, repeated screen taps at 18:07:26, and '(unintelligible) frozen again' at 18:07:44.
+  - F4 [supports] On the master's account the chart picture stayed on the screen, the vessel symbol stationary and the display not accepting touch input.
+  - F5 [supports; from: Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026] In a 46 hour bench test on 21/07/2026 with the same antenna and cabling, the fault did not recur and no defect was found.
+  - F6 [supports; from: Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026] The contractor identified cause code 0x51 as known to the manufacturer and addressed by firmware issued in 11/2024, never applied to this unit.
+- Significance: This is the moment the transit stopped being the one in the passage plan.
+
+Everything the master did afterwards he did without the primary means of position fixing the plan told him to use.
 - Why Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026 matters: The unit's own account of itself, and the one piece of evidence that ties the morning's two freezes to the evening's. It also sets the limit of what can be proved: the fault did not recur on a 46 hour bench test and no defect was found.
 - Attached extract (Chart plotter internal event log and bench test) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1003,8 +1388,18 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: The recorded heading, rate of turn and rudder angle, and the master's own account, agree.
 - Note on Influence: With no current and no wind effect at that state of tide, the westing that took the vessel out of the dredged channel is this heading change and nothing else.
 - Finalised: yes
-- Evidence: From 18:07:06, the second the plotter froze, the heading increased steadily from 195 to 200 degrees over about a minute and was then held. The recorded rate of turn peaks at 6 degrees per minute at 18:07:40, while the master was at the frozen screen (screen taps at 18:07:26, 'frozen again' at 18:07:44), and is back to zero by 18:08:50; rudder angle follows helm demand within 1.5 degrees throughout, so the turn was steered. In interview the master said: 'I eased her to starboard while I was fiddling with the plotter and then looking for four. Five degrees. I never made that decision.' His safety report says the same. Nothing on the bridge showed him the new heading: the plotter's vessel symbol was frozen and the beacon was screened.
-- Significance: This is the action that took the vessel out of the channel. Held at 200 degrees against the channel's 195, it moved the vessel west at about 20 m a minute and across the 20 m to the western edge by about 18:09:00.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] From 18:07:06, the second the plotter froze, the heading increased steadily from 195 to 200 degrees over about a minute and was then held.
+  - F2 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The recorded rate of turn peaks at 6 degrees per minute at 18:07:40 and is back to zero by 18:08:50.
+  - F3 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] At the peak the master was at the frozen screen: screen taps at 18:07:26, 'frozen again' at 18:07:44.
+  - F4 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Rudder angle follows helm demand within 1.5 degrees throughout, so the turn was steered.
+  - F5 [supports] In interview the master said: 'I eased her to starboard while I was fiddling with the plotter and then looking for four. Five degrees. I never made that decision.'
+  - F6 [supports] His safety report says the same.
+  - F7 [supports] Nothing on the bridge showed him the new heading: the plotter's vessel symbol was frozen and the beacon was screened.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] This is the action that took the vessel out of the channel.
+  - F2 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Held at 200 degrees against the channel's 195, it moved the vessel west at about 20 m a minute.
+  - F3 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] It took the vessel across the 20 m to the western edge by about 18:09:00.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1144,8 +1539,27 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: Recorded track, the engine recorder, the recorded audio and the master's own account agree.
 - Note on Influence: The vessel crossed the channel's western edge 114 seconds after the freeze, and a crash stop begun at any point before about 18:11:40 stops it short of the contact point. A stop in the first 114 seconds leaves it in the channel; a stop after the sighting leaves it on the bank's margin, upright and not holed.
 - Finalised: yes
-- Evidence: The AIS track records no reduction of speed after the freeze at 18:07:06: 8.4 kt at the freeze and 8.1 kt at 18:08:00, and the fall to 7.1 kt by 18:11:48 is accounted for by shoaling drag with no throttle movement on the engine recorder until 18:11:52. The bridge audio records the master's attention moving to the search for the beacon at 18:08:31, 85 seconds after the freeze, and no consideration of stopping at any point. At 18:10:02 he saw the beacon dead ahead and knew he was off the line to the west. He brought the vessel back to port to regain the channel rather than stopping, because he took himself to be just outside the edge when he was 39 m west of the centreline; the course over ground came back from 200 to 197 degrees, still west of the channel's 195. There was no other traffic in the channel, the water was flat, the wind was offshore at 8 kt and the vessel could have been stopped in 92 m. The master's account, in interview and in his safety report, is that he did not consider stopping when the plotter froze, that he went straight to the visual transit because in his mind the visual transit is the backup, and that after the sighting stopping on the edge of a bank he could not see felt worse than easing back in. No lookout was on the bridge: the deckhand had been sent to collect fares at 18:04:14 and this is the normal practice on the route, which nothing in OPS-3 addresses either way.
-- Significance: Continuing at eight knots with no means of fixing the vessel's position is what turned the loss of the plotter into a grounding. Stopping was available from the freeze until about 18:11:40, including the 98 seconds after the master knew he was off the line, and cost nothing.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The AIS track records no reduction of speed after the freeze at 18:07:06: 8.4 kt at the freeze and 8.1 kt at 18:08:00.
+  - F2 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The fall to 7.1 kt by 18:11:48 is shoaling drag; the engine recorder shows no throttle movement until 18:11:52.
+  - F3 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The bridge audio has the master's attention moving to the search for the beacon at 18:08:31, 85 seconds after the freeze.
+  - F4 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] It records no consideration of stopping at any point.
+  - F5 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] At 18:10:02 he saw the beacon dead ahead and knew he was off the line to the west.
+  - F6 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] He brought the vessel back to port to regain the channel rather than stopping.
+  - F7 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] He took himself to be just outside the edge when he was 39 m west of the centreline.
+  - F8 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The course over ground came back from 200 to 197 degrees, still west of the channel's 195.
+  - F9 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer; MET-TIDE-0093-070726, retrieved 09/07/2026] There was no other traffic in the channel, the water was flat, and the wind was offshore at 8 kt.
+  - F10 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] The vessel could have been stopped in 92 m.
+  - F11 [supports] On the master's account, in interview and in his safety report, he did not consider stopping when the plotter froze.
+  - F12 [supports] He went straight to the visual transit because in his mind the visual transit is the backup.
+  - F13 [supports] After the sighting, stopping on the edge of a bank he could not see felt worse than easing back in.
+  - F14 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] No lookout was on the bridge: the deckhand had been sent to collect fares at 18:04:14.
+  - F15 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] That is the normal practice on the route, which nothing in OPS-3 addresses either way.
+- Significance: Continuing at eight knots with no means of fixing the vessel's position is what turned the loss of the plotter into a grounding.
+
+Stopping was available from the freeze until about 18:11:40, and cost nothing.
+
+That includes the 98 seconds after the master knew he was off the line.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1206,6 +1620,18 @@ One line per object that leads, through other such objects, to the critical even
   
   At 08:11:52 both throttles move to the astern detent together. Astern thrust
   is developing at the moment of contact but had not reached full.
+  ```
+- Why Echo sounder setup and alarm log, recovered 09/07/2026 matters: The last defence the vessel had, and the measure of it. The alarm worked, at the setting it was commissioned with in 2019, and gave 16 seconds' warning against a crash stop distance of 92 m.
+- Attached extract (Echo sounder alarm log and setting) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  Shallow alarm set to 0.9 m under the keel. This is the value written into the
+  setup when the unit was commissioned in 2019 and it has not been changed. The
+  alarm sounded once on the voyage, at 08:11:48 UTC, 16 seconds before contact.
+  
+  At 7.1 kt over the ground the vessel covered 58 m in those 16 seconds. At
+  the surveyed bank gradient of about 1 in 70 across that section the alarm
+  could not have sounded appreciably earlier at that setting. The vessel's own
+  trials figure for a crash stop from 8 kt is 92 m.
   ```
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
 - Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
@@ -1277,6 +1703,41 @@ One line per object that leads, through other such objects, to the critical even
   09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
                   passengers ashore, crew of three remaining on board.
   ```
+- Why MET-TIDE-0093-070726, retrieved 09/07/2026 matters: Disposes of the weather and the tide as factors and establishes the one environmental condition that matters: a transit made 35 minutes after the end of civil twilight with no moon, in which every reference available to the master was an artificial light.
+- Attached extract (Tide predictions and gauge record, weather observations, light and moon) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  Kanooka River entrance, 07/07/2026 (local, UTC+10)
+  Predicted high water   15:20   1.66 m above chart datum
+  Predicted low water    21:34   0.30 m above chart datum
+  Predicted height at 18:12      0.94 m
+  
+  Port Authority gauge, Kanooka Heads (same datum)
+  Recorded height at 18:00       0.99 m
+  Recorded height at 18:12       0.91 m
+  Recorded height at 18:30       0.79 m
+  Largest departure from prediction in the 12 hours to 20:00: 0.07 m at 11:40
+  
+  
+  ## Weather
+  
+  
+  Kanooka Heads weather station, 07/07/2026 (local)
+  17:30  Wind 310 degrees 9 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 14  Pressure 1021 hPa
+  18:00  Wind 305 degrees 8 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 13  Pressure 1021 hPa
+  18:30  Wind 310 degrees 7 kt   Vis >10 km  Cloud SCT 3,500 ft  Temp 13  Pressure 1022 hPa
+  Rainfall since 09:00: 0.0 mm
+  Sea state in the channel, reported by the port workboat at 18:45: slight,
+  wind ripple only, no swell penetrating the entrance.
+  
+  
+  ## Light and moon
+  
+  
+  Kanooka Heads, 07/07/2026 (local, UTC+10)
+  Sunset                 17:02
+  End of civil twilight  17:29
+  Moonrise               06:12 (waning crescent, 2% illuminated)
+  ```
 - Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
 - Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -1318,8 +1779,19 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: Recorded track, corroborated by the surveyed grounding position and the physical marks on the bed.
 - Note on Influence: The grounding follows directly and only from the vessel being outside the dredged channel.
 - Finalised: yes
-- Evidence: The vessel was 1 m west of the charted centreline abeam the No. 2 beacon at 18:05:30 and held it until 18:07:06. From that time the heading increased steadily from 195 to 200 degrees over about a minute and was then held, and the vessel set west at about 20 m per minute. It reached the channel's western edge at about 18:09:00, 0.40 nm north of the No. 4 beacon, was 39 m west of the centreline by 18:10:02 and over Boolarong Bank from about 18:11:00. The recorded rate of turn peaks at 6 degrees per minute at 18:07:40 and is back to zero by 18:08:50, which is a heading change applied and held rather than a current or wind effect; the wind was offshore at 8 kt and there is no cross-set in the channel at that state of tide.
-- Significance: Nothing else on this map matters without this. The channel is 40 m wide and dredged to 3.2 m, and the bank on its western side dries in places; once outside the western edge the vessel was over water that shoals at about 1 in 70.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The vessel was 1 m west of the charted centreline abeam the No. 2 beacon at 18:05:30, and held it until 18:07:06.
+  - F2 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] From then the heading increased steadily from 195 to 200 degrees over about a minute and was held.
+  - F3 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The vessel set west at about 20 m per minute.
+  - F4 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] It reached the channel's western edge at about 18:09:00, 0.40 nm north of the No. 4 beacon.
+  - F5 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] It was 39 m west of the centreline by 18:10:02, and over Boolarong Bank from about 18:11:00.
+  - F6 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The recorded rate of turn peaks at 6 degrees per minute at 18:07:40 and is back to zero by 18:08:50.
+  - F7 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] That is a heading change applied and held, not a current or wind effect.
+  - F8 [supports; from: MET-TIDE-0093-070726, retrieved 09/07/2026] The wind was offshore at 8 kt, and there is no cross-set in the channel at that state of tide.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] Nothing else on this map matters without this.
+  - F2 [supports; from: RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026); Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The channel is 40 m wide and dredged to 3.2 m, and the bank on its western side dries in places.
+  - F3 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] Once outside the western edge the vessel was over water that shoals at about 1 in 70.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1381,6 +1853,140 @@ One line per object that leads, through other such objects, to the critical even
   At 08:11:52 both throttles move to the astern detent together. Astern thrust
   is developing at the moment of contact but had not reached full.
   ```
+- Why MET-TIDE-0093-070726, retrieved 09/07/2026 matters: Disposes of the weather and the tide as factors and establishes the one environmental condition that matters: a transit made 35 minutes after the end of civil twilight with no moon, in which every reference available to the master was an artificial light.
+- Attached extract (Tide predictions and gauge record, weather observations, light and moon) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  Kanooka River entrance, 07/07/2026 (local, UTC+10)
+  Predicted high water   15:20   1.66 m above chart datum
+  Predicted low water    21:34   0.30 m above chart datum
+  Predicted height at 18:12      0.94 m
+  
+  Port Authority gauge, Kanooka Heads (same datum)
+  Recorded height at 18:00       0.99 m
+  Recorded height at 18:12       0.91 m
+  Recorded height at 18:30       0.79 m
+  Largest departure from prediction in the 12 hours to 20:00: 0.07 m at 11:40
+  
+  
+  ## Weather
+  
+  
+  Kanooka Heads weather station, 07/07/2026 (local)
+  17:30  Wind 310 degrees 9 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 14  Pressure 1021 hPa
+  18:00  Wind 305 degrees 8 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 13  Pressure 1021 hPa
+  18:30  Wind 310 degrees 7 kt   Vis >10 km  Cloud SCT 3,500 ft  Temp 13  Pressure 1022 hPa
+  Rainfall since 09:00: 0.0 mm
+  Sea state in the channel, reported by the port workboat at 18:45: slight,
+  wind ripple only, no swell penetrating the entrance.
+  
+  
+  ## Light and moon
+  
+  
+  Kanooka Heads, 07/07/2026 (local, UTC+10)
+  Sunset                 17:02
+  End of civil twilight  17:29
+  Moonrise               06:12 (waning crescent, 2% illuminated)
+  ```
+- Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
+- Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  > 3.2 A written passage plan is held for each scheduled route. The master
+  > will conduct the passage in accordance with the plan and will record any
+  > departure from it in the deck log.
+  >
+  > 3.4 The Merrandi Channel transit will be made on the charted centreline,
+  > monitored on the chart plotter, with the No. 2 and No. 4 beacons
+  > identified visually before the vessel passes the No. 1 beacon.
+  >
+  > 3.6 In reduced visibility the master will reduce to a speed at which the
+  > vessel can be stopped within the distance in which the channel can be
+  > seen, and will consider anchoring or returning to open water.
+  
+  > **OPS-3 Appendix A, Merrandi Channel passage plan, issue 2, 02/2023.**
+  > Transit speed 8 knots. Course 195 degrees true inbound. Primary means of
+  > position fixing: chart plotter. Secondary means: visual transit of the
+  > No. 4 beacon and the town wharf leading lights. Aids: No. 1 (Fl G 4s,
+  > range 4 M), No. 2 (Fl R 4s, range 4 M), No. 4 (Fl G 2.5s, range 6 M),
+  > No. 6 (Fl R 2.5s, range 4 M). Hazards: Boolarong Bank to the west of the
+  > channel, drying. Minimum depth 3.2 m below datum. Note: this plan is
+  > written for the daylight transit. **Night transits are not scheduled on
+  > this route.**
+  
+  The appendix is issue 2, dated 02/2023, and is the current issue. The last
+  line is the plan's only reference to darkness. There is no night passage
+  plan for the Merrandi Channel, no guidance on what to do if the plotter is
+  lost during the transit, and no abort or hold point named anywhere in the
+  plan. The town wharf leading lights named as the secondary means bear 195
+  degrees but are about 1.9 nm beyond the No. 6 beacon and do not resolve as two
+  lights until the vessel is inside the channel's southern third.
+  ```
+- Why RRA-07 issue 2 (03/2023) and CHG-2026-014 (approved 22/04/2026) matters: Read together these are the organisational finding. RRA-07 restricts the channel to daylight transits and names the General Manager Operations as the approver of any night transit; CHG-2026-014 moved the last service into darkness, assessed it as a timetable change only, and was approved one level below that.
+- Attached extract (Route Risk Assessment RRA-07 and change record CHG-2026-014) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  > Hazards assessed: Boolarong Bank to the west of the channel; channel width
+  > 40 m against a vessel beam of 8.2 m; single unlit reach between the No. 2
+  > and No. 4 beacons; tidal range 1.4 m; recreational traffic at weekends.
+  >
+  > Controls: transit at 8 knots on the charted centreline; chart plotter
+  > monitored throughout; No. 4 beacon identified before passing No. 1.
+  >
+  > Operating restriction: daylight transits only. A night transit of the
+  > Merrandi Channel requires the General Manager Operations' approval and a
+  > specific passage plan.
+  
+  Issue 2 is the current issue. No issue 3 exists.
+  
+  ## 6. Change record CHG-2026-014, "Winter timetable, Muntari Island route", 04/2026
+  
+  > Scope of change: winter timetable from 01/06/2026 to 31/08/2026. The last
+  > return service TF18 moves from 16:15 to 17:35 to meet the afternoon coach
+  > connection at the town wharf. TF18 continues not to run on Sundays or
+  > public holidays.
+  >
+  > Assessment: timetable change only. Existing route, existing vessel,
+  > existing crew qualifications, existing berths. No new hazard identified.
+  >
+  > Route risk assessment review required: No.
+  >
+  > Approved: Operations Manager, 22/04/2026.
+  
+  From 01/06/2026 the TF18 transit of the Merrandi Channel is made after the end
+  of civil twilight on every day the service runs. The daylight-only
+  restriction at RRA-07 issue 2 is not referenced anywhere in CHG-2026-014,
+  RRA-07 was not reopened, no night passage plan was written, and the General
+  Manager Operations' approval required by RRA-07 for a night transit was
+  neither sought nor given. The change was approved one level below the person
+  whose approval the restriction names.
+  
+  TF18 ran 31 times in darkness between 01/06/2026 and 07/07/2026: 37 days,
+  less five Sundays and the public holiday of 08/06/2026. The occurrence
+  transit was the thirty-first.
+  ```
+- Why Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026 matters: Ties the damage to the position and the position to the bed. It also kills the steering hypothesis in a second, independent way: every component was removed and tested and all of it was serviceable.
+- Attached extract (Post-grounding survey, slipping and steering gear examination) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  - Starboard hull: bottom plating set up over 4.1 m between frames 6 and 11,
+    with a 180 mm split in the plating on the centreline of the hull in way of
+    the No. 2 void. Ingress into the No. 2 void confirmed; the deckhand's
+    sounding rod gave approximately 75 mm at 18:16 and approximately 260 mm
+    when the vessel was refloated at 00:20.
+  - Starboard propeller: all three blades bent aft, tips distorted. Shaft bent
+    1.4 mm over its length. Stern gland undamaged.
+  - Starboard rudder stock distorted 3 degrees; starboard skeg torn away and
+    recovered from the bank on 08/07/2026.
+  - Port hull, propulsion and steering: no damage found.
+  - Steering gear: both rams, tiller arms, the hydraulic system and the
+    autopilot removed and function tested on 12/07/2026. All serviceable. No
+    internal leakage, no air in the system, no sign of any pre-existing defect.
+    The system passed a full lock-to-lock timing test inside the specified
+    period.
+  - Grounding position survey, 08/07/2026: bed level at the contact point
+    0.50 m below chart datum, rising to 0.15 m below datum 30 m further west.
+    The bank gradient across the contact section is about 1 in 70. Furrows in
+    the bed consistent with the starboard hull and the skeg run 11 m from the
+    point of first contact on a heading of 197 degrees.
+  ```
 - Why Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026 matters: The whole beacon story in one file: the solar conversion that halved the nominal range and was never told to anybody who uses the channel, the sightline work order deferred three rounds because an islet 240 m away is outside a 50 m scope, and a monthly check made from the one direction in which the screening cannot be seen.
 - Attached extract (Port Authority aids to navigation records for the No. 4 beacon) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1441,8 +2047,18 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Existence: The alarm log, the bridge audio and the recorded speed all agree to the second.
 - Note on Influence: Sixteen seconds at seven knots is 58 m against a 92 m crash stop. On the surveyed 1 in 70 slope a setting of about 1.6 m under the keel would have sounded about 107 m short of the contact, enough for a crash stop with four seconds to react, and still would not sound in the dredged channel at low water. A setting that gave forty seconds would, which is why the setting has to be chosen for the channel rather than simply raised.
 - Finalised: yes
-- Evidence: The echo sounder's shallow alarm is set to 0.9 m under the keel, the value written into the setup at commissioning in 2019 and never changed. It sounded once on the voyage, at 18:11:48, and the bridge audio records the tone beginning at that second. Both throttles were moved to astern together 4 seconds later and contact followed at 18:12:04, 16 seconds after the alarm. At 7.1 kt the vessel covered 58 m in that time; at the surveyed bank gradient of about 1 in 70 across that section the alarm could not have sounded appreciably earlier at that setting, and the vessel's own trials figure for a crash stop from 8 kt is 92 m. Astern thrust was developing but had not reached full at the moment of contact.
-- Significance: The last defence the vessel had gave sixteen seconds against a stopping distance it could not achieve in them. That is a finding about the setting and the speed, not about the equipment, which did exactly what it was set to do.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] The echo sounder's shallow alarm is set to 0.9 m under the keel, the value written into the setup at commissioning in 2019 and never changed.
+  - F2 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] It sounded once on the voyage, at 18:11:48, and the bridge audio records the tone beginning at that second.
+  - F3 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Both throttles were moved to astern together 4 seconds later.
+  - F4 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026; Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Contact followed at 18:12:04, 16 seconds after the alarm.
+  - F5 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] At 7.1 kt the vessel covered 58 m in that time.
+  - F6 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] At the surveyed bank gradient of about 1 in 70 across that section, the alarm could not have sounded appreciably earlier at that setting.
+  - F7 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] The vessel's own trials figure for a crash stop from 8 kt is 92 m.
+  - F8 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Astern thrust was developing but had not reached full at the moment of contact.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Echo sounder setup and alarm log, recovered 09/07/2026] The last defence the vessel had gave sixteen seconds against a stopping distance it could not achieve in them.
+  - F2 [supports] That is a finding about the setting and the speed, not about the equipment, which did exactly what it was set to do.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1527,10 +2143,30 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Argued and failed. The evidence does not leave the question open: each mechanism the code withholds runs into a fact the record settles against it. What remains is that nobody using the channel was ever told anything about its aids, which is an Importance question.
 - Note on Importance: A standing gap in what the users of an undeclared channel are told, which the Authority can close by its own practice whatever the code requires.
 - Finalised: yes
-- Evidence: WAN-2 section 4.2 applies an availability target of 99.0 per cent, an obligation to record availability, and an obligation to notify a change of character, position or range by notice to mariners, only where an aid stands on a declared shipping channel. The Merrandi Channel is not one, so section 4.3 applies instead and requires only that the responsible authority can demonstrate an inspection interval it has set itself. Neither 4.3 nor the services agreement that sets that interval asks for availability to be recorded or for any user of the channel to be told of a defect, a deferral or a change. Section 4.1, which requires every aid to be maintained so that it performs the function for which it was established, has no channel threshold and is not part of this proposition.
-- Evidence for influence: Had 4.2 applied, the range change of 11/2025 would have gone out as a notice to mariners before it took effect, and the Authority would have been recording the beacon's availability. Those are the only two mechanisms in the code that would have carried anything about the No. 4 beacon to the people using the channel, and neither existed for it.
-- Evidence against influence: Neither mechanism reaches this occurrence. A notice of the range change would have told the operator about a light that was screened over the stretch where the vessel left the channel, and a better known light is no more visible through a mangrove canopy; the solar conversion object fails on the same ground. An availability figure measures whether a light is lit, and this one was lit the whole time. The screening itself was not left because of the code: 4.1 applies to every aid whatever the channel's status, the Authority's own register has recorded the screening since 09/2023, and what kept WO-118 unfunded was the services agreement's 50 m vegetation scope, which put the work in the general waterways vote.
-- Importance: It did not influence this occurrence and it is still worth addressing. On a channel carrying a 96-passenger ferry in darkness, the code gives the operator no right to be told when a beacon's range, character or position changes and no figure for how often the aids work. The solar conversion reached nobody for eight months for exactly that reason, and the next change, to a light that is not screened, would reach nobody either.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] WAN-2 section 4.2 applies only where an aid stands on a declared shipping channel.
+  - F2 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Section 4.2 brings an availability target of 99.0 per cent, a duty to record availability, and notice to mariners of a change of character, position or range.
+  - F3 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] The Merrandi Channel is not a declared shipping channel, so section 4.3 applies instead.
+  - F4 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Section 4.3 requires only that the responsible authority can demonstrate an inspection interval it has set itself.
+  - F5 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4; Kanooka Shire Council and Kanooka Heads Port Authority services agreement, schedule 2] Neither 4.3 nor the services agreement that sets that interval asks for availability to be recorded.
+  - F6 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4; Kanooka Shire Council and Kanooka Heads Port Authority services agreement, schedule 2] Neither asks for any user of the channel to be told of a defect, a deferral or a change.
+  - F7 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Section 4.1, which requires every aid to be maintained so that it performs the function for which it was established, has no channel threshold and is not part of this proposition.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4; Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Had 4.2 applied, the range change of 11/2025 would have gone out as a notice to mariners before it took effect.
+  - F2 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Had 4.2 applied, the Authority would have been recording the beacon's availability.
+  - F3 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] Those are the code's only two mechanisms that would have carried anything about the No. 4 beacon to the channel's users, and neither existed for it.
+  - A1 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A notice of the range change would have told the operator about a light screened over the stretch where the vessel left the channel.
+  - A2 [opposes] A better known light is no more visible through a mangrove canopy; the solar conversion object fails on the same ground.
+  - A3 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] An availability figure measures whether a light is lit, and this one was lit the whole time.
+  - A4 [opposes; from: Waterways Aids to Navigation Code WAN-2, section 4] The screening was not left because of the code: 4.1 applies to every aid whatever the channel's status.
+  - A5 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The Authority's own register has recorded the screening since 09/2023.
+  - A6 [opposes; from: Kanooka Shire Council and Kanooka Heads Port Authority services agreement, schedule 2; Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] What kept WO-118 unfunded was the services agreement's 50 m vegetation scope, which put the work in the general waterways vote.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still worth addressing.
+  - F2 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] On a channel carrying a 96-passenger ferry in darkness, the code gives the operator no right to be told when a beacon's range, character or position changes.
+  - F3 [supports; from: Waterways Aids to Navigation Code WAN-2, section 4] It gives no figure for how often the aids work.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The solar conversion reached nobody for eight months for exactly that reason.
+  - F5 [supports] The next change, to a light that is not screened, would reach nobody either.
 - Why Waterways Aids to Navigation Code WAN-2, section 4 matters: The external requirement and its threshold. The Merrandi Channel is not a declared shipping channel, so none of the availability, recording or notification duties at 4.2 apply to any of its beacons. The general duty at 4.1 applies to every aid, and the Port Authority reads it as lit and on station.
 - Attached extract (Waterways Aids to Navigation Code WAN-2, section 4) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -1644,10 +2280,31 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Argued and failed. The one mechanism left is the light's conspicuity against the floodlights in the seconds after it cleared the islet, which is the floodlight object's question and stays unresolved there; this object adds nothing to it that the record can carry.
 - Note on Importance: A change to an aid that reached no user of the channel; answered in part by LNM-2026-14 and the release of the register (sa-3).
 - Finalised: yes
-- Evidence: The No. 4 beacon was converted from a mains supply to a solar lantern in 11/2025 under the Council's waterways energy programme. The replacement lantern is rated at a nominal 3 nautical miles against the 6 of the lantern it replaced; the character, Fl G 2.5s, did not change. A notification was lodged with the hydrographic service on 04/02/2026 and the chart correction was still pending on 07/07/2026. No local notice to mariners was issued and no operator using the channel was informed. The investigator's measurement from the port workboat on 18/07/2026 gives a luminous range of 2.6 nm. Tarrakin Ferries' passage plan appendix, issue 2 and current, records the No. 4 beacon at 6 M.
-- Evidence for influence: The master called the beacon 'a nothing' in front of the town and the new floodlights, and said 'It used to be a proper light. It was a mains light.' For at least the last 37 seconds of his search the light was clear of the islet and not yet seen, and a weaker light against a bright background is harder to pick up in that time. The passage plan he was working to still gave the No. 4 beacon at 6 M.
-- Evidence against influence: Over the half mile in which the vessel left the channel the beacon was screened by the canopy, and a screened light is not made visible by being brighter. The master already knew the light was weaker, in his own words, so a notice would have told him nothing he did not know. Range is not the limit at these distances either: the search ran from 0.47 nm to 0.25 nm, well inside even the measured 2.6 nm. Nothing in the record shows the plan's 6 M figure was used for anything on the night.
-- Importance: It did not influence this occurrence and it is still a finding. A light on a 96-passenger route had its nominal range halved, the chart correction was still pending eight months later, and no user of the channel was told. The operator's passage plan described a light that was no longer there. On a night when the light is not screened, or with another aid changed the same way, a master working to the plan is looking for something twice as strong as what is there.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The No. 4 beacon was converted from a mains supply to a solar lantern in 11/2025, under the Council's waterways energy programme.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The replacement lantern is rated at a nominal 3 nautical miles, against the 6 of the lantern it replaced.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The character, Fl G 2.5s, did not change.
+  - F4 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A notification was lodged with the hydrographic service on 04/02/2026; the chart correction was still pending on 07/07/2026.
+  - F5 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] No local notice to mariners was issued and no operator using the channel was informed.
+  - F6 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Measured by the investigator from the port workboat on 18/07/2026, the luminous range is 2.6 nm.
+  - F7 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2; Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Tarrakin Ferries' passage plan appendix, issue 2 and current, records the No. 4 beacon at 6 M.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] The master called the beacon 'a nothing' in front of the town and the new floodlights.
+  - F2 [supports] He said 'It used to be a proper light. It was a mains light.'
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] For at least the last 37 seconds of his search the light was clear of the islet and not yet seen.
+  - F4 [supports] A weaker light against a bright background is harder to pick up in that time.
+  - F5 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The passage plan he was working to still gave the No. 4 beacon at 6 M.
+  - A1 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Over the half mile in which the vessel left the channel the beacon was screened by the canopy.
+  - A2 [opposes] A screened light is not made visible by being brighter.
+  - A3 [opposes] The master already knew the light was weaker, in his own words, so a notice would have told him nothing he did not know.
+  - A4 [opposes; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] Range is not the limit at these distances: the search ran from 0.47 nm to 0.25 nm, well inside even the measured 2.6 nm.
+  - A5 [opposes] Nothing in the record shows the plan's 6 M figure was used for anything on the night.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still a finding.
+  - F2 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] A light on a 96-passenger route had its nominal range halved.
+  - F3 [supports; from: Kanooka Heads Port Authority aids to navigation register and register extract, copied 19/07/2026] The chart correction was still pending eight months later, and no user of the channel was told.
+  - F4 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The operator's passage plan described a light that was no longer there.
+  - F5 [supports] On a night when the light is not screened, or with another aid changed the same way, a master working to the plan is looking for something twice as strong as what is there.
 - Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
 - Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -1741,10 +2398,163 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Argued and failed on the evidence, not dismissed: the roster's only path to this occurrence runs through a fatigue the record does not establish.
 - Note on Importance: A standing exposure built into the winter roster rather than a one-day event; it recurs on every darkness transit of the timetable.
 - Finalised: yes
-- Evidence: In the winter timetable TF18 closes the afternoon half of a split duty, 05:40 to 08:40 and 13:00 to 19:20, worked by the master on that line on every day of a 12 days on, 2 days off tour. That is 9 hours 20 minutes of duty across a 13 hour 40 minute spread, against the operator's limits of 10 hours of duty and 14 hours of spread, so the darkness transit falls in the last hour and a quarter of a spread that ends 20 minutes inside the limit, on days nine to twelve of the tour as on the rest. No relief master is rostered; a master who reports unfit is covered by extending another master's tour. On 07/07/2026 the master was on day nine, and had made 26 of the 30 darkness transits before it.
-- Evidence for influence: The roster put the master through a darkness channel transit at the end of a split duty on day nine of twelve, after 6 hours 15 minutes of sleep, and he described himself as tired. The decisions the occurrence turned on, not stopping when the plotter froze and easing back rather than stopping once he saw the beacon dead ahead, are the kind fatigue is expected to degrade.
-- Evidence against influence: A roster can reach this occurrence only through the master's fatigue, and the recorded evidence gives no sign of it on the night (see the fatigue object). Helm work held the centreline to within 3 m for the first two minutes in the channel; the response to the shallow alarm was 4 seconds; the radio work after the grounding was complete and correct at the first attempt; and the decision not to refloat was made in about thirty seconds and was right. Not stopping when the plotter froze is what both masters said nothing in any document asks of them, and the outgoing master, off a morning shift, gave the same account of the handover and the beacon.
-- Importance: It failed Influence for this occurrence and remains a finding worth acting on. The winter timetable puts the last darkness transit of the day at the end of a split duty whose spread runs to within twenty minutes of the operator's own limit, on every day of a twelve-day tour, with a fatigue diary the operator asks for and never reads, and no relief master to break a tour when somebody reports unfit. Nothing about that changes because it did not bite here.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] In the winter timetable TF18 closes the afternoon half of a split duty, 05:40 to 08:40 and 13:00 to 19:20.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The master on that line works it on every day of a 12 days on, 2 days off tour.
+  - F3 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] That is 9 hours 20 minutes of duty across a 13 hour 40 minute spread, against the operator's limits of 10 hours of duty and 14 hours of spread.
+  - F4 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] So the darkness transit falls in the last hour and a quarter of a spread that ends 20 minutes inside the limit.
+  - F5 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] It falls there on days nine to twelve of the tour as on the rest.
+  - F6 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] No relief master is rostered; a master who reports unfit is covered by extending another master's tour.
+  - F7 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] On 07/07/2026 the master was on day nine, and had made 26 of the 30 darkness transits before it.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The roster put the master through a darkness channel transit at the end of a split duty on day nine of twelve.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] He had 6 hours 15 minutes of sleep, and described himself as tired.
+  - F3 [supports] The decisions the occurrence turned on (not stopping when the plotter froze, and easing back rather than stopping once he saw the beacon dead ahead) are the kind fatigue is expected to degrade.
+  - A1 [opposes] A roster can reach this occurrence only through the master's fatigue, and the recorded evidence gives no sign of it on the night (see the fatigue object).
+  - A2 [opposes; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Helm work held the centreline to within 3 m for the first two minutes in the channel.
+  - A3 [opposes; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The response to the shallow alarm was 4 seconds.
+  - A4 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The radio work after the grounding was complete and correct at the first attempt.
+  - A5 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The decision not to refloat was made in about thirty seconds and was right.
+  - A6 [opposes] Not stopping when the plotter froze is what both masters said nothing in any document asks of them.
+  - A7 [opposes; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The outgoing master, off a morning shift, gave the same account of the handover and the beacon.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It failed Influence for this occurrence and remains a finding worth acting on.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The winter timetable puts the last darkness transit of the day at the end of a split duty whose spread runs to within twenty minutes of the operator's own limit.
+  - F3 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] It does so on every day of a twelve-day tour.
+  - F4 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The operator asks for a fatigue diary and never reads it.
+  - F5 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] There is no relief master to break a tour when somebody reports unfit.
+  - F6 [supports] Nothing about that changes because it did not bite here.
+- Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
+- Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  | UTC | Local | Offset from centreline | North of No. 4 | Speed over ground | Course over ground | Note |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | 08:03:58 | 18:03:58 | 2 m east | 1.13 nm | 8.4 kt | 195 | Abeam No. 1 beacon, entering the channel |
+  | 08:05:30 | 18:05:30 | 1 m west | 0.90 nm | 8.4 kt | 195 | Abeam No. 2 beacon, on the centreline |
+  | 08:07:06 | 18:07:06 | 3 m west | 0.68 nm | 8.4 kt | 196 | Chart plotter event log records a display freeze at this time |
+  | 08:08:00 | 18:08:00 | 7 m west | 0.54 nm | 8.1 kt | 198 | |
+  | 08:08:31 | 18:08:31 | 12 m west | 0.47 nm | 8.0 kt | 199 | Bridge audio: "Right. Where's four" |
+  | 08:09:00 | 18:09:00 | 20 m west | 0.40 nm | 8.0 kt | 199 | Vessel now at the channel's western edge |
+  | 08:10:02 | 18:10:02 | 39 m west | 0.25 nm | 7.9 kt | 200 | Bridge audio: "There's four"; outside the dredged channel |
+  | 08:11:00 | 18:11:00 | 58 m west | 0.13 nm | 7.6 kt | 199 | Over Boolarong Bank |
+  | 08:11:48 | 18:11:48 | 70 m west | 0.03 nm | 7.1 kt | 198 | Echo sounder shallow alarm, 0.9 m under keel |
+  | 08:11:52 | 18:11:52 | 71 m west | -- | 7.0 kt | 198 | Both engine throttles to astern |
+  | 08:12:04 | 18:12:04 | 74 m west | abeam | 6.8 kt | 197 | Contact. Longitudinal deceleration spike; speed to zero in 11 m |
+  | 08:12:31 | 18:12:31 | -- | -- | 0 kt | -- | Both engines stopped |
+  
+  The grounding position was surveyed on 08/07/2026 at 74 m west of the charted
+  channel centreline, which is 54 m west of the channel's western edge and
+  34 m west of the No. 4 beacon.
+  
+  ## What the track shows
+  
+  The vessel was on the charted centreline abeam the No. 2 beacon and held it
+  until 08:07:06. From that time the heading increased steadily from 195 to
+  200 degrees and the vessel set west, at about 20 m per minute once the new
+  heading was held, crossing the channel's western edge at about 08:09:00 and
+  reaching the bank at about 08:11:00.
+  
+  The set is not a current effect. It is a continuous heading change of five
+  degrees applied over about a minute and then held, consistent with a vessel
+  steered onto a new heading and kept there. The recorded rate of turn peaks at
+  6 degrees per minute at 08:07:40 and returns to zero by 08:08:50.
+  
+  After 08:10:02 the course over ground eases back from 200 to 197 degrees, a
+  turn of about three degrees to port. It slows the westing but does not stop
+  it: the course stays west of the channel's 195 degrees to the contact.
+  
+  Speed over the ground fell from 8.4 kt to 7.6 kt between 08:07 and 08:11 with
+  no throttle movement recorded, consistent with the increasing drag of
+  shoaling water beneath the hulls.
+  
+  The distance north of the No. 4 beacon is given at each point because the
+  beacon's own visibility varies with it. The vessel was 1.13 nm north of the
+  beacon entering the channel, 0.90 nm abeam the No. 2, 0.68 nm when the
+  plotter froze, 0.47 nm when the master began looking for it, and 0.25 nm when
+  he called it.
+  
+  ## Engine monitoring recorder
+  
+  Both engines ran at 1,780 and 1,784 rpm from 08:03 to 08:11:52, within
+  12 rpm of each other throughout, with no alarm, no temperature or pressure
+  excursion and no throttle movement in that period. Steering gear hydraulic
+  pressure is recorded continuously at 96 to 99 bar against a normal band of
+  90 to 105 bar, with no loss at any point. Rudder angle follows helm demand
+  within 1.5 degrees throughout the transit.
+  
+  At 08:11:52 both throttles move to the astern detent together. Astern thrust
+  is developing at the moment of contact but had not reached full.
+  ```
+- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
+                  about twenty five minutes across to the town wharf tonight.
+                  It's dark and it's a bit fresh out on the aft deck, so if
+                  you'd rather be inside there's plenty of room.
+  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
+                  eight for Kanooka Heads, thirty eight passengers.
+  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
+                  channel's clear.
+  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
+  08:04:10  DEC   Want me to stay up?
+  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
+                  the wharf.
+  08:05:33  MAS   [Bridge, to himself] Two ... good.
+  08:07:11  MAS   Oh, come on.
+  08:07:26  MAS   [Sound consistent with repeated screen taps.]
+  08:07:44  MAS   (unintelligible) frozen again.
+  08:08:31  MAS   Right. Where's four.
+  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
+  08:10:02  MAS   [To himself] There's four. Bring her back.
+  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
+  08:11:50  MAS   No no no.
+  08:11:52  [Sound consistent with both throttles being moved together.]
+  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
+             9 seconds.]
+  08:12:16  KIO   (unintelligible) is everyone alright back there?
+  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
+  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
+                  have touched the bottom. The vessel is stopped and she is
+                  safe. Please stay in your seats, my crew are coming round to
+                  you now, and I'll be back to you in one minute.
+  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
+                  Control, Tarrakin Star. We are aground on Boolarong Bank,
+                  west side of the Merrandi Channel, abeam number four. Thirty
+                  eight passengers, three crew, no injuries reported, no
+                  pollution. Vessel is stable, we are upright, I am not
+                  attempting to refloat. Request the workboat for a passenger
+                  transfer.
+  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
+                  abeam number four, thirty eight passengers, three crew, no
+                  injuries, not refloating. Workboat is being called now.
+                  Confirm you are not taking water?
+  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
+                  now, I'll come back to you. Be aware the tide is falling, she
+                  will sit down further.
+  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
+                  have run aground in the channel. Nobody is hurt and the
+                  vessel is not in danger. My crew are handing out lifejackets
+                  now and I would like everyone to put one on and keep it on.
+                  We are not going into the water. A boat is coming out from
+                  the town to take you off and it will be about half an hour.
+  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
+                  inches on the sounding rod.
+  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
+                  moves.
+  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
+                  number two starboard void, approximately seventy five
+                  millimetres on the sounding rod, being monitored ten minutely.
+                  No ingress anywhere else. No change to my intentions.
+  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
+                  saloon I had to go round the servery for, the locker's behind
+                  the counter and there's people standing at it.
+  08:22:51  MAS   Yeah. Write that one down.
+  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
+                  port quarter now.
+  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
+                  passengers ashore, crew of three remaining on board.
+  ```
 - Why Crew records and roster, Tarrakin Ferries, copied 13/07/2026 matters: Establishes competence, currency and the shape of the duty: a master with eleven years and about 4,100 transits of this channel, on day nine of twelve, on a split duty inside every limit that applies to it, with 26 of the 30 darkness transits before the occurrence made by him. It also holds the winter roster that puts the TF18 transit at the end of that split on every day of the tour.
 - Attached extract (Crew records, certificates and the roster for 07/07/2026) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -1792,11 +2602,98 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: The vessel grounded with the locker where it was and would have grounded with it anywhere. All 38 passengers were in lifejackets within about eight minutes and ashore within 74. There is no path by which this affected the grounding or its outcome.
 - Note on Importance: A degraded escape defence still in place, created by a refit that triggered no re-survey; whether it is fleet-wide waits on the operator's and the regulator's answers.
 - Finalised: no
-- Evidence: Raised by the deckhand, who had to ask three passengers to move away from the kiosk counter and pass behind it through a 0.6 m gap to reach the forward saloon locker while issuing lifejackets. The survey on 16/07/2026 found the locker face cannot be reached from 22 of the 34 forward saloon seats without passing behind the counter, and that with people standing at the counter the inboard gap is the only route. The muster placard directs passengers to a locker they cannot see from their seats. The arrangement approved at build in 2011 had an open bench in that position with the locker face clear; the counter was fitted in a 2019 interior refit carried out under a minor modification notice that did not trigger a re-survey of the safety equipment arrangement. The operator says the same counter is fitted to its two other 24 m vessels.
-- Significance: Forty lifejackets behind a counter, in a saloon of 34 seats, with a placard pointing at something nobody can see, is a defence that is not there when it is needed.
-- Importance: It did not influence this occurrence and it is still a finding. The vessel was aground, upright, stable and not sinking; the muster was unhurried and took a couple of minutes longer than it should have. Change one thing (a fire, a capsize risk, a night evacuation into the water, or a deckhand injured in the impact) and a locker the passengers cannot reach without crew help becomes the difference between a saloon that equips itself and one that waits. The locker is still behind the counter on this vessel, and on the operator's answer of 16/07 it is behind the same counter on the other two.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports] Raised by the deckhand while issuing lifejackets in the forward saloon.
+  - F2 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] To reach the locker she had to ask three passengers to move away from the kiosk counter and pass behind it through a 0.6 m gap.
+  - F3 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The survey on 16/07/2026 found the locker face cannot be reached from 22 of the 34 forward saloon seats without passing behind the counter.
+  - F4 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] With people standing at the counter, the inboard gap is the only route.
+  - F5 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The muster placard directs passengers to a locker they cannot see from their seats.
+  - F6 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The arrangement approved at build in 2011 had an open bench in that position, with the locker face clear.
+  - F7 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The counter was fitted in a 2019 interior refit under a minor modification notice that did not trigger a re-survey of the safety equipment arrangement.
+  - F8 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The operator says the same counter is fitted to its two other 24 m vessels.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] Forty lifejackets sit behind a counter, in a saloon of 34 seats, with a placard pointing at something nobody can see.
+  - F2 [supports] That is a defence that is not there when it is needed.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still a finding.
+  - F2 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The vessel was aground, upright, stable and not sinking.
+  - F3 [supports] The muster was unhurried and took a couple of minutes longer than it should have.
+  - F4 [supports] Change one thing: a fire, a capsize risk, a night evacuation into the water, or a deckhand injured in the impact.
+  - F5 [supports] Then a locker the passengers cannot reach without crew help becomes the difference between a saloon that equips itself and one that waits.
+  - F6 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] The locker is still behind the counter on this vessel.
+  - F7 [supports; from: Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026] On the operator's answer of 16/07 it is behind the same counter on the other two.
+- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
+                  about twenty five minutes across to the town wharf tonight.
+                  It's dark and it's a bit fresh out on the aft deck, so if
+                  you'd rather be inside there's plenty of room.
+  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
+                  eight for Kanooka Heads, thirty eight passengers.
+  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
+                  channel's clear.
+  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
+  08:04:10  DEC   Want me to stay up?
+  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
+                  the wharf.
+  08:05:33  MAS   [Bridge, to himself] Two ... good.
+  08:07:11  MAS   Oh, come on.
+  08:07:26  MAS   [Sound consistent with repeated screen taps.]
+  08:07:44  MAS   (unintelligible) frozen again.
+  08:08:31  MAS   Right. Where's four.
+  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
+  08:10:02  MAS   [To himself] There's four. Bring her back.
+  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
+  08:11:50  MAS   No no no.
+  08:11:52  [Sound consistent with both throttles being moved together.]
+  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
+             9 seconds.]
+  08:12:16  KIO   (unintelligible) is everyone alright back there?
+  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
+  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
+                  have touched the bottom. The vessel is stopped and she is
+                  safe. Please stay in your seats, my crew are coming round to
+                  you now, and I'll be back to you in one minute.
+  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
+                  Control, Tarrakin Star. We are aground on Boolarong Bank,
+                  west side of the Merrandi Channel, abeam number four. Thirty
+                  eight passengers, three crew, no injuries reported, no
+                  pollution. Vessel is stable, we are upright, I am not
+                  attempting to refloat. Request the workboat for a passenger
+                  transfer.
+  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
+                  abeam number four, thirty eight passengers, three crew, no
+                  injuries, not refloating. Workboat is being called now.
+                  Confirm you are not taking water?
+  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
+                  now, I'll come back to you. Be aware the tide is falling, she
+                  will sit down further.
+  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
+                  have run aground in the channel. Nobody is hurt and the
+                  vessel is not in danger. My crew are handing out lifejackets
+                  now and I would like everyone to put one on and keep it on.
+                  We are not going into the water. A boat is coming out from
+                  the town to take you off and it will be about half an hour.
+  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
+                  inches on the sounding rod.
+  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
+                  moves.
+  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
+                  number two starboard void, approximately seventy five
+                  millimetres on the sounding rod, being monitored ten minutely.
+                  No ingress anywhere else. No change to my intentions.
+  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
+                  saloon I had to go round the servery for, the locker's behind
+                  the counter and there's people standing at it.
+  08:22:51  MAS   Yeah. Write that one down.
+  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
+                  port quarter now.
+  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
+                  passengers ashore, crew of three remaining on board.
+  ```
 - Why Stowage survey, MV Tarrakin Star forward saloon, 16/07/2026 matters: A defect the investigation found rather than looked for, raised by the deckhand's own account. The locker cannot be reached from most of the saloon it serves, the arrangement was created by a refit that triggered no re-survey, and the same counter is fitted to two other vessels.
-- Attached extract (Forward saloon lifejacket stowage survey) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+- Attached extract (Forward saloon lifejacket stowage survey) (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
   ```
   Carried out following the deckhand's account and safety report.
   
@@ -1825,10 +2722,33 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Failed: a contribution is not shown, and the object is kept rather than dropped. The alignment is real and the masters' accounts are consistent and independent; whether the floodlights delayed the sighting in the seconds after the light cleared the islet, and so the moment the held heading was noticed, cannot be established either way on the evidence available. The report owes the reader this reasoning rather than silence, and the Authority owes the channel a lighting assessment however this test lands.
 - Note on Importance: A lighting arrangement made with no assessment against the channel's aids, behind the beacon a master falls back on when the plotter fails. The Authority owes the channel a lighting assessment whatever the Influence test says.
 - Finalised: no
-- Evidence: The survey on 18/07/2026 found 14 unshielded LED floodlights on 12 m columns at the new boat ramp, each presenting about 4,800 candela toward the channel, commissioned on 22/05/2026, ten days before the winter timetable began. From 0.5 nm north of the beacon the array lies behind it within 4 degrees of the same bearing and within 1.5 degrees of the same elevation, and it is continuously lit while the beacon flashes green for 0.4 seconds every 2.5 seconds. The Port Authority's aids to navigation officer was not consulted on the development and no assessment against the channel's aids was required or made.
-- Evidence for influence: The master described looking 'into a wall of light' and called the beacon 'a nothing' against the town and the new car park, and the outgoing master independently called it 'washed out altogether from up the top'. For at least the last 37 seconds before the master called the beacon it was clear of the islet and not seen, which is the stretch in which the floodlights, rather than the canopy, stood between him and the light.
-- Evidence against influence: Over most of the search the beacon was screened by the canopy and would not have been visible against a black background either. The heading change began at the plotter, before the search, so the floodlights cannot have caused the turn. No measurement exists of what could be seen on the night, only a survey eleven days later, nothing establishes a detection threshold for a 0.4 second green flash against that background, and the master himself said twice that he could not tell whether the lights were why he could not see the beacon.
-- Importance: It was not shown to have contributed to this occurrence and it is still worth reporting. Fourteen unshielded floodlights, each presenting about 4,800 candela toward the channel, stand behind the No. 4 beacon from 0.5 nm north, within 4 degrees of its bearing and 1.5 degrees of its elevation, continuously lit behind a green flash of 0.4 seconds every 2.5 seconds. They were commissioned ten days before the winter timetable began, with no assessment against the channel's aids and without the Authority's aids to navigation officer being consulted. Both masters describe the beacon as lost against them, and wherever the canopy does not screen the light, the array is the background it has to be picked out against.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] The survey on 18/07/2026 found 14 unshielded LED floodlights on 12 m columns at the new boat ramp.
+  - F2 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] Each presents about 4,800 candela toward the channel.
+  - F3 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] They were commissioned on 22/05/2026, ten days before the winter timetable began.
+  - F4 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] From 0.5 nm north of the beacon the array lies behind it, within 4 degrees of the same bearing and within 1.5 degrees of the same elevation.
+  - F5 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] The array is continuously lit while the beacon flashes green for 0.4 seconds every 2.5 seconds.
+  - F6 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] The Port Authority's aids to navigation officer was not consulted on the development.
+  - F7 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] No assessment against the channel's aids was required or made.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] The master described looking 'into a wall of light'.
+  - F2 [supports] He called the beacon 'a nothing' against the town and the new car park.
+  - F3 [supports] The outgoing master independently called it 'washed out altogether from up the top'.
+  - F4 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] For at least the last 37 seconds before the master called the beacon it was clear of the islet and not seen.
+  - F5 [supports] In that stretch the floodlights, rather than the canopy, stood between him and the light.
+  - A1 [opposes] Over most of the search the beacon was screened by the canopy, and would not have been visible against a black background either.
+  - A2 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The heading change began at the plotter, before the search, so the floodlights cannot have caused the turn.
+  - A3 [opposes; from: Foreshore lighting survey from the port workboat, 18/07/2026] No measurement exists of what could be seen on the night, only a survey eleven days later.
+  - A4 [opposes] Nothing establishes a detection threshold for a 0.4 second green flash against that background.
+  - A5 [opposes] The master himself said twice that he could not tell whether the lights were why he could not see the beacon.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It was not shown to have contributed to this occurrence and it is still worth reporting.
+  - F2 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] Fourteen unshielded floodlights, each presenting about 4,800 candela toward the channel, stand behind the No. 4 beacon from 0.5 nm north.
+  - F3 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] They are within 4 degrees of its bearing and 1.5 degrees of its elevation, continuously lit behind a green flash of 0.4 seconds every 2.5 seconds.
+  - F4 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] They were commissioned ten days before the winter timetable began, with no assessment against the channel's aids.
+  - F5 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] The Authority's aids to navigation officer was not consulted.
+  - F6 [supports] Both masters describe the beacon as lost against them.
+  - F7 [supports; from: Foreshore lighting survey from the port workboat, 18/07/2026] Wherever the canopy does not screen the light, the array is the background it has to be picked out against.
 - Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
 - Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
   ```
@@ -1926,9 +2846,22 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: Failed. The freeze at 18:07 was a firmware fault. An entry made at 13:05 would have been reviewed by the Operations Manager at the end of the week, and nothing written that afternoon could have applied firmware to the unit, or taken the vessel off TF18, by 18:07. The defect chain that does reach the freeze runs through the procedure, tested on its own object: a year of freezes that were never written down, of which these two are the last.
 - Note on Importance: The instance of the procedure gap, worth addressing with it rather than as a matter for the two men.
 - Finalised: yes
-- Evidence: The plotter's log records two freezes on the morning shift, at 10:42 and 11:17 local, both of which the unit recovered from by itself. The outgoing master told the relieving master about both at the handover at about 13:05 at the town wharf; the relieving master replied that it had done the same to him the month before. Neither entered it in the wheelhouse defect book, neither reported it to the Operations Manager, and no entry of any kind was made for 07/07/2026 before the occurrence. Both accounts of the handover agree in every particular and both men volunteered the omission before they were asked about it.
-- Significance: An entry at 13:05 would have put the fault in the book a foot from where the relieving master was standing, in about eleven seconds, and nothing required either man to make it.
-- Importance: It did not influence this occurrence and it is still a finding, because it is the practice and not a lapse: both masters made the same omission, both volunteered it, and both described the same rule for it. A cleared fault on the vessel's primary means of position fixing passed on by word of mouth leaves the next master knowing and everyone ashore not, and the next fault passed on that way may be one that an entry on the day would catch.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026] The plotter's log records two freezes on the morning shift, at 10:42 and 11:17 local, both of which the unit recovered from by itself.
+  - F2 [supports] The outgoing master told the relieving master about both at the handover, at about 13:05 at the town wharf.
+  - F3 [supports] The relieving master replied that it had done the same to him the month before.
+  - F4 [supports; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] Neither entered it in the wheelhouse defect book, and neither reported it to the Operations Manager.
+  - F5 [supports; from: Defect book and maintenance system extract, MV Tarrakin Star, copied 10/07/2026] No entry of any kind was made for 07/07/2026 before the occurrence.
+  - F6 [supports] Both accounts of the handover agree in every particular.
+  - F7 [supports] Both men volunteered the omission before they were asked about it.
+- Points on Influence (rating, and the evidence each came from):
+  - F1 [supports] An entry at 13:05 would have put the fault in the book a foot from where the relieving master was standing, in about eleven seconds.
+  - F2 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] Nothing required either man to make it.
+- Points on Importance (rating, and the evidence each came from):
+  - F1 [supports] It did not influence this occurrence and it is still a finding, because it is the practice and not a lapse.
+  - F2 [supports] Both masters made the same omission, both volunteered it, and both described the same rule for it.
+  - F3 [supports; from: Tarrakin Ferries Operations Manual OPS-9 revision 4, 08/2024] A cleared fault on the vessel's primary means of position fixing passed on by word of mouth leaves the next master knowing and everyone ashore not.
+  - F4 [supports] The next fault passed on that way may be one that an entry on the day would catch.
 - Why Plotter event log recovered 09/07/2026; contractor bench test report, 21/07/2026 matters: The unit's own account of itself, and the one piece of evidence that ties the morning's two freezes to the evening's. It also sets the limit of what can be proved: the fault did not recur on a 46 hour bench test and no defect was found.
 - Attached extract (Chart plotter internal event log and bench test) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -2010,8 +2943,397 @@ One line per object that leads, through other such objects, to the critical even
 - Tests: Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Not a contribution test - this reduced risk (say what it limited; never say it contributed)
 - Note on Existence: Recorded audio and the engine recorder throughout, with the survey confirming the breach.
 - Finalised: yes
-- Evidence: Both engines were stopped 27 seconds after contact and were not restarted. The master's pan pan at 18:13:04 states 'I am not attempting to refloat' as a decision already made, 60 seconds after the vessel came to rest. He directed the No. 2 starboard void to be sounded, reported 75 mm of ingress to Port Control at 18:17:05 and had it sounded ten minutely thereafter. Passengers were addressed within 36 seconds of the impact and again at 18:14:52, and lifejackets were issued to all 38. The survey later confirmed a 180 mm split in the starboard hull plating in way of that void, with ingress reaching approximately 260 mm by the time the vessel refloated on the tide at 00:20. His reasoning in interview: falling tide, unknown bottom, thirty eight people aboard, and a vessel that cannot sink while it is on the bank.
-- What it limited: The vessel was holed. Backing a holed vessel off a bank into the channel on a falling tide, at night, with 38 passengers aboard and no assessment of the damage, is the decision that turns a grounding into something else. That decision was never taken, and the decision against it was made inside a minute. The breach was in the compartment the vessel was sitting on; refloating it into 3.2 m of water with the ingress unassessed would have put a flooding compartment into deep water with the passengers still aboard.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Both engines were stopped 27 seconds after contact and were not restarted.
+  - F2 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The master's pan pan at 18:13:04 states 'I am not attempting to refloat' as a decision already made, 60 seconds after the vessel came to rest.
+  - F3 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] He directed the No. 2 starboard void to be sounded, and reported 75 mm of ingress to Port Control at 18:17:05.
+  - F4 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] He had it sounded ten minutely thereafter.
+  - F5 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] Passengers were addressed within 36 seconds of the impact and again at 18:14:52.
+  - F6 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] Lifejackets were issued to all 38.
+  - F7 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] The survey later confirmed a 180 mm split in the starboard hull plating in way of that void.
+  - F8 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] Ingress reached approximately 260 mm by the time the vessel refloated on the tide at 00:20.
+  - F9 [supports] His reasoning in interview: falling tide, unknown bottom, thirty eight people aboard, and a vessel that cannot sink while it is on the bank.
+- What it limited (rating, and the evidence each came from):
+  - F1 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] The vessel was holed.
+  - F2 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] Backing a holed vessel off a bank into the channel on a falling tide, at night, with 38 passengers aboard and no assessment of the damage, is the decision that turns a grounding into something else.
+  - F3 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] That decision was never taken, and the decision against it was made inside a minute.
+  - F4 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] The breach was in the compartment the vessel was sitting on.
+  - F5 [supports; from: Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] Refloating it into 3.2 m of water with the ingress unassessed would have put a flooding compartment into deep water with the passengers still aboard.
+- Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
+- Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  | UTC | Local | Offset from centreline | North of No. 4 | Speed over ground | Course over ground | Note |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | 08:03:58 | 18:03:58 | 2 m east | 1.13 nm | 8.4 kt | 195 | Abeam No. 1 beacon, entering the channel |
+  | 08:05:30 | 18:05:30 | 1 m west | 0.90 nm | 8.4 kt | 195 | Abeam No. 2 beacon, on the centreline |
+  | 08:07:06 | 18:07:06 | 3 m west | 0.68 nm | 8.4 kt | 196 | Chart plotter event log records a display freeze at this time |
+  | 08:08:00 | 18:08:00 | 7 m west | 0.54 nm | 8.1 kt | 198 | |
+  | 08:08:31 | 18:08:31 | 12 m west | 0.47 nm | 8.0 kt | 199 | Bridge audio: "Right. Where's four" |
+  | 08:09:00 | 18:09:00 | 20 m west | 0.40 nm | 8.0 kt | 199 | Vessel now at the channel's western edge |
+  | 08:10:02 | 18:10:02 | 39 m west | 0.25 nm | 7.9 kt | 200 | Bridge audio: "There's four"; outside the dredged channel |
+  | 08:11:00 | 18:11:00 | 58 m west | 0.13 nm | 7.6 kt | 199 | Over Boolarong Bank |
+  | 08:11:48 | 18:11:48 | 70 m west | 0.03 nm | 7.1 kt | 198 | Echo sounder shallow alarm, 0.9 m under keel |
+  | 08:11:52 | 18:11:52 | 71 m west | -- | 7.0 kt | 198 | Both engine throttles to astern |
+  | 08:12:04 | 18:12:04 | 74 m west | abeam | 6.8 kt | 197 | Contact. Longitudinal deceleration spike; speed to zero in 11 m |
+  | 08:12:31 | 18:12:31 | -- | -- | 0 kt | -- | Both engines stopped |
+  
+  The grounding position was surveyed on 08/07/2026 at 74 m west of the charted
+  channel centreline, which is 54 m west of the channel's western edge and
+  34 m west of the No. 4 beacon.
+  
+  ## What the track shows
+  
+  The vessel was on the charted centreline abeam the No. 2 beacon and held it
+  until 08:07:06. From that time the heading increased steadily from 195 to
+  200 degrees and the vessel set west, at about 20 m per minute once the new
+  heading was held, crossing the channel's western edge at about 08:09:00 and
+  reaching the bank at about 08:11:00.
+  
+  The set is not a current effect. It is a continuous heading change of five
+  degrees applied over about a minute and then held, consistent with a vessel
+  steered onto a new heading and kept there. The recorded rate of turn peaks at
+  6 degrees per minute at 08:07:40 and returns to zero by 08:08:50.
+  
+  After 08:10:02 the course over ground eases back from 200 to 197 degrees, a
+  turn of about three degrees to port. It slows the westing but does not stop
+  it: the course stays west of the channel's 195 degrees to the contact.
+  
+  Speed over the ground fell from 8.4 kt to 7.6 kt between 08:07 and 08:11 with
+  no throttle movement recorded, consistent with the increasing drag of
+  shoaling water beneath the hulls.
+  
+  The distance north of the No. 4 beacon is given at each point because the
+  beacon's own visibility varies with it. The vessel was 1.13 nm north of the
+  beacon entering the channel, 0.90 nm abeam the No. 2, 0.68 nm when the
+  plotter froze, 0.47 nm when the master began looking for it, and 0.25 nm when
+  he called it.
+  
+  ## Engine monitoring recorder
+  
+  Both engines ran at 1,780 and 1,784 rpm from 08:03 to 08:11:52, within
+  12 rpm of each other throughout, with no alarm, no temperature or pressure
+  excursion and no throttle movement in that period. Steering gear hydraulic
+  pressure is recorded continuously at 96 to 99 bar against a normal band of
+  90 to 105 bar, with no loss at any point. Rudder angle follows helm demand
+  within 1.5 degrees throughout the transit.
+  
+  At 08:11:52 both throttles move to the astern detent together. Astern thrust
+  is developing at the moment of contact but had not reached full.
+  ```
+- Why AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer matters: What was actually said, in order. It fixes the plotter freeze, the 91 seconds between 'Where's four' and 'There's four', the decision not to refloat, and the deckhand's account of the forward lifejacket locker as it was happening rather than in hindsight.
+- Attached extract (VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  07:32:10  MAS   [Public address] Good evening everyone, welcome aboard, we're
+                  about twenty five minutes across to the town wharf tonight.
+                  It's dark and it's a bit fresh out on the aft deck, so if
+                  you'd rather be inside there's plenty of room.
+  07:35:02  MAS   [VHF 12] Port Control, Tarrakin Star, departing Muntari, one
+                  eight for Kanooka Heads, thirty eight passengers.
+  07:35:11  PC    Tarrakin Star, Port Control, copied, nothing to affect you,
+                  channel's clear.
+  08:03:44  MAS   [Bridge] Number one's coming up. Right, that's us in.
+  08:04:10  DEC   Want me to stay up?
+  08:04:14  MAS   Nah, go and do the fares, I'll give you a yell coming up on
+                  the wharf.
+  08:05:33  MAS   [Bridge, to himself] Two ... good.
+  08:07:11  MAS   Oh, come on.
+  08:07:26  MAS   [Sound consistent with repeated screen taps.]
+  08:07:44  MAS   (unintelligible) frozen again.
+  08:08:31  MAS   Right. Where's four.
+  08:09:40  MAS   [Sound consistent with a window or door being slid open.]
+  08:10:02  MAS   [To himself] There's four. Bring her back.
+  08:11:48  [Shallow alarm tone begins. Continues to 08:12:20.]
+  08:11:50  MAS   No no no.
+  08:11:52  [Sound consistent with both throttles being moved together.]
+  08:12:04  [Heavy impact. Sustained grinding and vibration for approximately
+             9 seconds.]
+  08:12:16  KIO   (unintelligible) is everyone alright back there?
+  08:12:31  MAS   [Sound consistent with engine stop controls being operated.]
+  08:12:40  MAS   [Public address] Ladies and gentlemen, this is the master. We
+                  have touched the bottom. The vessel is stopped and she is
+                  safe. Please stay in your seats, my crew are coming round to
+                  you now, and I'll be back to you in one minute.
+  08:13:04  MAS   [VHF 16] Pan pan, pan pan, pan pan, Kanooka Heads Port
+                  Control, Tarrakin Star. We are aground on Boolarong Bank,
+                  west side of the Merrandi Channel, abeam number four. Thirty
+                  eight passengers, three crew, no injuries reported, no
+                  pollution. Vessel is stable, we are upright, I am not
+                  attempting to refloat. Request the workboat for a passenger
+                  transfer.
+  08:13:29  PC    Tarrakin Star, Port Control, copied your pan pan, aground
+                  abeam number four, thirty eight passengers, three crew, no
+                  injuries, not refloating. Workboat is being called now.
+                  Confirm you are not taking water?
+  08:13:47  MAS   Port Control, Tarrakin Star, deckhand is sounding the voids
+                  now, I'll come back to you. Be aware the tide is falling, she
+                  will sit down further.
+  08:14:52  MAS   [Public address] Ladies and gentlemen, the master again. We
+                  have run aground in the channel. Nobody is hurt and the
+                  vessel is not in danger. My crew are handing out lifejackets
+                  now and I would like everyone to put one on and keep it on.
+                  We are not going into the water. A boat is coming out from
+                  the town to take you off and it will be about half an hour.
+  08:16:20  DEC   Number two void's got water in it. Not fast. Two, maybe three
+                  inches on the sounding rod.
+  08:16:31  MAS   Right. Keep sounding it every ten minutes and tell me if it
+                  moves.
+  08:17:05  MAS   [VHF 16] Port Control, Tarrakin Star. Slow ingress into the
+                  number two starboard void, approximately seventy five
+                  millimetres on the sounding rod, being monitored ten minutely.
+                  No ingress anywhere else. No change to my intentions.
+  08:22:40  DEC   That's everyone in a jacket. There's two in the forward
+                  saloon I had to go round the servery for, the locker's behind
+                  the counter and there's people standing at it.
+  08:22:51  MAS   Yeah. Write that one down.
+  08:41:15  PC    Tarrakin Star, Port Control, workboat is coming alongside your
+                  port quarter now.
+  09:26:08  MAS   [VHF 16] Port Control, Tarrakin Star, all thirty eight
+                  passengers ashore, crew of three remaining on board.
+  ```
+- Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
+- Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  > 3.2 A written passage plan is held for each scheduled route. The master
+  > will conduct the passage in accordance with the plan and will record any
+  > departure from it in the deck log.
+  >
+  > 3.4 The Merrandi Channel transit will be made on the charted centreline,
+  > monitored on the chart plotter, with the No. 2 and No. 4 beacons
+  > identified visually before the vessel passes the No. 1 beacon.
+  >
+  > 3.6 In reduced visibility the master will reduce to a speed at which the
+  > vessel can be stopped within the distance in which the channel can be
+  > seen, and will consider anchoring or returning to open water.
+  
+  > **OPS-3 Appendix A, Merrandi Channel passage plan, issue 2, 02/2023.**
+  > Transit speed 8 knots. Course 195 degrees true inbound. Primary means of
+  > position fixing: chart plotter. Secondary means: visual transit of the
+  > No. 4 beacon and the town wharf leading lights. Aids: No. 1 (Fl G 4s,
+  > range 4 M), No. 2 (Fl R 4s, range 4 M), No. 4 (Fl G 2.5s, range 6 M),
+  > No. 6 (Fl R 2.5s, range 4 M). Hazards: Boolarong Bank to the west of the
+  > channel, drying. Minimum depth 3.2 m below datum. Note: this plan is
+  > written for the daylight transit. **Night transits are not scheduled on
+  > this route.**
+  
+  The appendix is issue 2, dated 02/2023, and is the current issue. The last
+  line is the plan's only reference to darkness. There is no night passage
+  plan for the Merrandi Channel, no guidance on what to do if the plotter is
+  lost during the transit, and no abort or hold point named anywhere in the
+  plan. The town wharf leading lights named as the secondary means bear 195
+  degrees but are about 1.9 nm beyond the No. 6 beacon and do not resolve as two
+  lights until the vessel is inside the channel's southern third.
+  ```
+- Why Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026 matters: Ties the damage to the position and the position to the bed. It also kills the steering hypothesis in a second, independent way: every component was removed and tested and all of it was serviceable.
+- Attached extract (Post-grounding survey, slipping and steering gear examination) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  - Starboard hull: bottom plating set up over 4.1 m between frames 6 and 11,
+    with a 180 mm split in the plating on the centreline of the hull in way of
+    the No. 2 void. Ingress into the No. 2 void confirmed; the deckhand's
+    sounding rod gave approximately 75 mm at 18:16 and approximately 260 mm
+    when the vessel was refloated at 00:20.
+  - Starboard propeller: all three blades bent aft, tips distorted. Shaft bent
+    1.4 mm over its length. Stern gland undamaged.
+  - Starboard rudder stock distorted 3 degrees; starboard skeg torn away and
+    recovered from the bank on 08/07/2026.
+  - Port hull, propulsion and steering: no damage found.
+  - Steering gear: both rams, tiller arms, the hydraulic system and the
+    autopilot removed and function tested on 12/07/2026. All serviceable. No
+    internal leakage, no air in the system, no sign of any pre-existing defect.
+    The system passed a full lock-to-lock timing test inside the specified
+    period.
+  - Grounding position survey, 08/07/2026: bed level at the contact point
+    0.50 m below chart datum, rising to 0.15 m below datum 30 m further west.
+    The bank gradient across the contact section is about 1 in 70. Furrows in
+    the bed consistent with the starboard hull and the skeg run 11 m from the
+    point of first contact on a heading of 197 degrees.
+  ```
+- Led to: Grounding on Boolarong Bank with 38 passengers embarked
+
+## Excluded hypotheses (not supported by the evidence - retain in report as considered and not supported, never as ruled out and never as the opposite being true)
+
+### Tide set down below prediction over Boolarong Bank
+- Lane: Local Conditions
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: The gauge record and the tide table are independent of each other and of the vessel, and they agree to within 0.03 m at the moment of the grounding, which is the ordinary scatter between a gauge and a table rather than a set-down. Taken at face value it changes nothing: at the predicted height there would have been 1.44 m of water against an effective draught of 1.53 m, and the vessel would have touched at the predicted tide as well. The Fail is the standing of the hypothesis and not of those readings, which are themselves settled.
+- Finalised: yes
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: MET-TIDE-0093-070726, retrieved 09/07/2026] Tested because the vessel grounded three hours into a falling tide with a two-day westerly behind it, when a set-down of a few tenths would have mattered.
+  - F2 [supports] It fails, and what refutes it is measurement rather than argument.
+  - F3 [supports; from: MET-TIDE-0093-070726, retrieved 09/07/2026] The Port Authority's gauge at Kanooka Heads read 0.91 m at 18:12, against 0.94 m predicted for that minute: 0.03 m under the tide table.
+  - F4 [supports; from: MET-TIDE-0093-070726, retrieved 09/07/2026] The gauge's largest departure from the table in the twelve hours to 20:00 was 0.07 m.
+  - F5 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026; MET-TIDE-0093-070726, retrieved 09/07/2026] With the bed at the contact point surveyed at 0.50 m below chart datum, there was 1.41 m of water over it.
+  - F6 [supports; from: MET-TIDE-0093-070726, retrieved 09/07/2026] That was against a static draught of 1.35 m and a calculated squat of 0.18 m at 6.8 kt.
+  - F7 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026; Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2] The vessel touched because it was 54 m outside a channel dredged to 3.2 m, not because the water was lower than the chart and the tide table said it would be.
+- Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
+- Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  | UTC | Local | Offset from centreline | North of No. 4 | Speed over ground | Course over ground | Note |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | 08:03:58 | 18:03:58 | 2 m east | 1.13 nm | 8.4 kt | 195 | Abeam No. 1 beacon, entering the channel |
+  | 08:05:30 | 18:05:30 | 1 m west | 0.90 nm | 8.4 kt | 195 | Abeam No. 2 beacon, on the centreline |
+  | 08:07:06 | 18:07:06 | 3 m west | 0.68 nm | 8.4 kt | 196 | Chart plotter event log records a display freeze at this time |
+  | 08:08:00 | 18:08:00 | 7 m west | 0.54 nm | 8.1 kt | 198 | |
+  | 08:08:31 | 18:08:31 | 12 m west | 0.47 nm | 8.0 kt | 199 | Bridge audio: "Right. Where's four" |
+  | 08:09:00 | 18:09:00 | 20 m west | 0.40 nm | 8.0 kt | 199 | Vessel now at the channel's western edge |
+  | 08:10:02 | 18:10:02 | 39 m west | 0.25 nm | 7.9 kt | 200 | Bridge audio: "There's four"; outside the dredged channel |
+  | 08:11:00 | 18:11:00 | 58 m west | 0.13 nm | 7.6 kt | 199 | Over Boolarong Bank |
+  | 08:11:48 | 18:11:48 | 70 m west | 0.03 nm | 7.1 kt | 198 | Echo sounder shallow alarm, 0.9 m under keel |
+  | 08:11:52 | 18:11:52 | 71 m west | -- | 7.0 kt | 198 | Both engine throttles to astern |
+  | 08:12:04 | 18:12:04 | 74 m west | abeam | 6.8 kt | 197 | Contact. Longitudinal deceleration spike; speed to zero in 11 m |
+  | 08:12:31 | 18:12:31 | -- | -- | 0 kt | -- | Both engines stopped |
+  
+  The grounding position was surveyed on 08/07/2026 at 74 m west of the charted
+  channel centreline, which is 54 m west of the channel's western edge and
+  34 m west of the No. 4 beacon.
+  
+  ## What the track shows
+  
+  The vessel was on the charted centreline abeam the No. 2 beacon and held it
+  until 08:07:06. From that time the heading increased steadily from 195 to
+  200 degrees and the vessel set west, at about 20 m per minute once the new
+  heading was held, crossing the channel's western edge at about 08:09:00 and
+  reaching the bank at about 08:11:00.
+  
+  The set is not a current effect. It is a continuous heading change of five
+  degrees applied over about a minute and then held, consistent with a vessel
+  steered onto a new heading and kept there. The recorded rate of turn peaks at
+  6 degrees per minute at 08:07:40 and returns to zero by 08:08:50.
+  
+  After 08:10:02 the course over ground eases back from 200 to 197 degrees, a
+  turn of about three degrees to port. It slows the westing but does not stop
+  it: the course stays west of the channel's 195 degrees to the contact.
+  
+  Speed over the ground fell from 8.4 kt to 7.6 kt between 08:07 and 08:11 with
+  no throttle movement recorded, consistent with the increasing drag of
+  shoaling water beneath the hulls.
+  
+  The distance north of the No. 4 beacon is given at each point because the
+  beacon's own visibility varies with it. The vessel was 1.13 nm north of the
+  beacon entering the channel, 0.90 nm abeam the No. 2, 0.68 nm when the
+  plotter froze, 0.47 nm when the master began looking for it, and 0.25 nm when
+  he called it.
+  
+  ## Engine monitoring recorder
+  
+  Both engines ran at 1,780 and 1,784 rpm from 08:03 to 08:11:52, within
+  12 rpm of each other throughout, with no alarm, no temperature or pressure
+  excursion and no throttle movement in that period. Steering gear hydraulic
+  pressure is recorded continuously at 96 to 99 bar against a normal band of
+  90 to 105 bar, with no loss at any point. Rudder angle follows helm demand
+  within 1.5 degrees throughout the transit.
+  
+  At 08:11:52 both throttles move to the astern detent together. Astern thrust
+  is developing at the moment of contact but had not reached full.
+  ```
+- Why MET-TIDE-0093-070726, retrieved 09/07/2026 matters: Disposes of the weather and the tide as factors and establishes the one environmental condition that matters: a transit made 35 minutes after the end of civil twilight with no moon, in which every reference available to the master was an artificial light.
+- Attached extract (Tide predictions and gauge record, weather observations, light and moon) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  Kanooka River entrance, 07/07/2026 (local, UTC+10)
+  Predicted high water   15:20   1.66 m above chart datum
+  Predicted low water    21:34   0.30 m above chart datum
+  Predicted height at 18:12      0.94 m
+  
+  Port Authority gauge, Kanooka Heads (same datum)
+  Recorded height at 18:00       0.99 m
+  Recorded height at 18:12       0.91 m
+  Recorded height at 18:30       0.79 m
+  Largest departure from prediction in the 12 hours to 20:00: 0.07 m at 11:40
+  
+  
+  ## Weather
+  
+  
+  Kanooka Heads weather station, 07/07/2026 (local)
+  17:30  Wind 310 degrees 9 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 14  Pressure 1021 hPa
+  18:00  Wind 305 degrees 8 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 13  Pressure 1021 hPa
+  18:30  Wind 310 degrees 7 kt   Vis >10 km  Cloud SCT 3,500 ft  Temp 13  Pressure 1022 hPa
+  Rainfall since 09:00: 0.0 mm
+  Sea state in the channel, reported by the port workboat at 18:45: slight,
+  wind ripple only, no swell penetrating the entrance.
+  
+  
+  ## Light and moon
+  
+  
+  Kanooka Heads, 07/07/2026 (local, UTC+10)
+  Sunset                 17:02
+  End of civil twilight  17:29
+  Moonrise               06:12 (waning crescent, 2% illuminated)
+  ```
+- Why Tarrakin Ferries Operations Manual OPS-3 revision 6, 02/2023, and appendix A issue 2 matters: The procedure the transit was made under, and the shape of the hole in it. The plan names a speed, a course, a primary and a secondary means of fixing, and states that night transits are not scheduled. It gives no hold point, no abort criterion, and nothing at all about losing the plotter.
+- Attached extract (Operations Manual OPS-3, passage planning, and the Merrandi Channel plan) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  > 3.2 A written passage plan is held for each scheduled route. The master
+  > will conduct the passage in accordance with the plan and will record any
+  > departure from it in the deck log.
+  >
+  > 3.4 The Merrandi Channel transit will be made on the charted centreline,
+  > monitored on the chart plotter, with the No. 2 and No. 4 beacons
+  > identified visually before the vessel passes the No. 1 beacon.
+  >
+  > 3.6 In reduced visibility the master will reduce to a speed at which the
+  > vessel can be stopped within the distance in which the channel can be
+  > seen, and will consider anchoring or returning to open water.
+  
+  > **OPS-3 Appendix A, Merrandi Channel passage plan, issue 2, 02/2023.**
+  > Transit speed 8 knots. Course 195 degrees true inbound. Primary means of
+  > position fixing: chart plotter. Secondary means: visual transit of the
+  > No. 4 beacon and the town wharf leading lights. Aids: No. 1 (Fl G 4s,
+  > range 4 M), No. 2 (Fl R 4s, range 4 M), No. 4 (Fl G 2.5s, range 6 M),
+  > No. 6 (Fl R 2.5s, range 4 M). Hazards: Boolarong Bank to the west of the
+  > channel, drying. Minimum depth 3.2 m below datum. Note: this plan is
+  > written for the daylight transit. **Night transits are not scheduled on
+  > this route.**
+  
+  The appendix is issue 2, dated 02/2023, and is the current issue. The last
+  line is the plan's only reference to darkness. There is no night passage
+  plan for the Merrandi Channel, no guidance on what to do if the plotter is
+  lost during the transit, and no abort or hold point named anywhere in the
+  plan. The town wharf leading lights named as the secondary means bear 195
+  degrees but are about 1.9 nm beyond the No. 6 beacon and do not resolve as two
+  lights until the vessel is inside the channel's southern third.
+  ```
+- Why Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026 matters: Ties the damage to the position and the position to the bed. It also kills the steering hypothesis in a second, independent way: every component was removed and tested and all of it was serviceable.
+- Attached extract (Post-grounding survey, slipping and steering gear examination) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  ```
+  - Starboard hull: bottom plating set up over 4.1 m between frames 6 and 11,
+    with a 180 mm split in the plating on the centreline of the hull in way of
+    the No. 2 void. Ingress into the No. 2 void confirmed; the deckhand's
+    sounding rod gave approximately 75 mm at 18:16 and approximately 260 mm
+    when the vessel was refloated at 00:20.
+  - Starboard propeller: all three blades bent aft, tips distorted. Shaft bent
+    1.4 mm over its length. Stern gland undamaged.
+  - Starboard rudder stock distorted 3 degrees; starboard skeg torn away and
+    recovered from the bank on 08/07/2026.
+  - Port hull, propulsion and steering: no damage found.
+  - Steering gear: both rams, tiller arms, the hydraulic system and the
+    autopilot removed and function tested on 12/07/2026. All serviceable. No
+    internal leakage, no air in the system, no sign of any pre-existing defect.
+    The system passed a full lock-to-lock timing test inside the specified
+    period.
+  - Grounding position survey, 08/07/2026: bed level at the contact point
+    0.50 m below chart datum, rising to 0.15 m below datum 30 m further west.
+    The bank gradient across the contact section is about 1 in 70. Furrows in
+    the bed consistent with the starboard hull and the skeg run 11 m from the
+    point of first contact on a heading of 197 degrees.
+  ```
+
+### Steering or propulsion failure before the vessel left the centreline
+- Lane: Occurrence Events
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The Fail is the standing of the hypothesis and not of the traces, which are themselves settled.
+- Finalised: yes
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports] Tested because a five degree heading change followed by a steady set out of the channel is what a jammed rudder or a lost engine looks like from outside.
+  - F2 [supports] It fails, on two independent grounds, and what refutes it is measurement rather than argument.
+  - F3 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The engine recorder gives both engines at 1,780 and 1,784 rpm, within 12 rpm of each other, from 18:03 to 18:11:52.
+  - F4 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] In that time there was no alarm, no excursion and no throttle movement.
+  - F5 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Steering gear hydraulic pressure holds continuously at 96 to 99 bar against a normal band of 90 to 105.
+  - F6 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Rudder angle follows helm demand within 1.5 degrees throughout.
+  - F7 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] The rate of turn peaks at 6 degrees per minute and returns to zero: a heading applied and then held, not a sheer.
+  - F8 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] Separately, the whole steering system was removed and function tested on 12/07/2026.
+  - F9 [supports; from: Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026] Every component was serviceable, with no internal leakage and no sign of a pre-existing defect.
+  - F10 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The bridge audio contains no steering or engine remark at any point.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -2167,167 +3489,6 @@ One line per object that leads, through other such objects, to the critical even
     the bed consistent with the starboard hull and the skeg run 11 m from the
     point of first contact on a heading of 197 degrees.
   ```
-- Led to: Grounding on Boolarong Bank with 38 passengers embarked
-
-## Excluded hypotheses (not supported by the evidence - retain in report as considered and not supported, never as ruled out and never as the opposite being true)
-
-### Tide set down below prediction over Boolarong Bank
-- Lane: Local Conditions
-- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
-- Note on Existence: The gauge record and the tide table are independent of each other and of the vessel, and they agree to within 0.03 m at the moment of the grounding, which is the ordinary scatter between a gauge and a table rather than a set-down. Taken at face value it changes nothing: at the predicted height there would have been 1.44 m of water against an effective draught of 1.53 m, and the vessel would have touched at the predicted tide as well. The Fail is the standing of the hypothesis and not of those readings, which are themselves settled.
-- Finalised: yes
-- Evidence: Hypothesis tested because the vessel grounded three hours into a falling tide with a two-day westerly behind it, and a set-down of a few tenths would have mattered. It fails, and what refutes it is measurement rather than argument. The Port Authority's gauge at Kanooka Heads read 0.91 m at 18:12. The height predicted for that minute was 0.94 m, so the stand was 0.03 m under the tide table, and the gauge's largest departure from the table in the twelve hours to 20:00 was 0.07 m. With the bed at the contact point surveyed at 0.50 m below chart datum there was 1.41 m of water over it, against a static draught of 1.35 m and a calculated squat of 0.18 m at 6.8 kt. The vessel touched because it was 54 m outside a channel dredged to 3.2 m, not because the water was lower than the chart and the tide table said it would be.
-- Why MET-TIDE-0093-070726, retrieved 09/07/2026 matters: Disposes of the weather and the tide as factors and establishes the one environmental condition that matters: a transit made 35 minutes after the end of civil twilight with no moon, in which every reference available to the master was an artificial light.
-- Attached extract (Tide predictions and gauge record, weather observations, light and moon) (verbatim record of the source; recorded speech: each timed line is an utterance by the role shown, such as a call between the crew, a radio transmission or an announcement; may be quoted, and reproduce any figure exactly as it appears):
-  ```
-  Kanooka River entrance, 07/07/2026 (local, UTC+10)
-  Predicted high water   15:20   1.66 m above chart datum
-  Predicted low water    21:34   0.30 m above chart datum
-  Predicted height at 18:12      0.94 m
-  
-  Port Authority gauge, Kanooka Heads (same datum)
-  Recorded height at 18:00       0.99 m
-  Recorded height at 18:12       0.91 m
-  Recorded height at 18:30       0.79 m
-  Largest departure from prediction in the 12 hours to 20:00: 0.07 m at 11:40
-  
-  
-  ## Weather
-  
-  
-  Kanooka Heads weather station, 07/07/2026 (local)
-  17:30  Wind 310 degrees 9 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 14  Pressure 1021 hPa
-  18:00  Wind 305 degrees 8 kt   Vis >10 km  Cloud FEW 3,500 ft  Temp 13  Pressure 1021 hPa
-  18:30  Wind 310 degrees 7 kt   Vis >10 km  Cloud SCT 3,500 ft  Temp 13  Pressure 1022 hPa
-  Rainfall since 09:00: 0.0 mm
-  Sea state in the channel, reported by the port workboat at 18:45: slight,
-  wind ripple only, no swell penetrating the entrance.
-  
-  
-  ## Light and moon
-  
-  
-  Kanooka Heads, 07/07/2026 (local, UTC+10)
-  Sunset                 17:02
-  End of civil twilight  17:29
-  Moonrise               06:12 (waning crescent, 2% illuminated)
-  ```
-- Why Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026 matters: Ties the damage to the position and the position to the bed. It also kills the steering hypothesis in a second, independent way: every component was removed and tested and all of it was serviceable.
-- Attached extract (Post-grounding survey, slipping and steering gear examination) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  - Starboard hull: bottom plating set up over 4.1 m between frames 6 and 11,
-    with a 180 mm split in the plating on the centreline of the hull in way of
-    the No. 2 void. Ingress into the No. 2 void confirmed; the deckhand's
-    sounding rod gave approximately 75 mm at 18:16 and approximately 260 mm
-    when the vessel was refloated at 00:20.
-  - Starboard propeller: all three blades bent aft, tips distorted. Shaft bent
-    1.4 mm over its length. Stern gland undamaged.
-  - Starboard rudder stock distorted 3 degrees; starboard skeg torn away and
-    recovered from the bank on 08/07/2026.
-  - Port hull, propulsion and steering: no damage found.
-  - Steering gear: both rams, tiller arms, the hydraulic system and the
-    autopilot removed and function tested on 12/07/2026. All serviceable. No
-    internal leakage, no air in the system, no sign of any pre-existing defect.
-    The system passed a full lock-to-lock timing test inside the specified
-    period.
-  - Grounding position survey, 08/07/2026: bed level at the contact point
-    0.50 m below chart datum, rising to 0.15 m below datum 30 m further west.
-    The bank gradient across the contact section is about 1 in 70. Furrows in
-    the bed consistent with the starboard hull and the skeg run 11 m from the
-    point of first contact on a heading of 197 degrees.
-  ```
-
-### Steering or propulsion failure before the vessel left the centreline
-- Lane: Occurrence Events
-- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
-- Note on Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The Fail is the standing of the hypothesis and not of the traces, which are themselves settled.
-- Finalised: yes
-- Evidence: Hypothesis tested because a five degree heading change followed by a steady set out of the channel is what a jammed rudder or a lost engine looks like from outside. It fails, on two independent grounds, and what refutes it is measurement rather than argument. The engine recorder gives both engines at 1,780 and 1,784 rpm within 12 rpm of each other from 18:03 to 18:11:52 with no alarm, no excursion and no throttle movement; steering gear hydraulic pressure holds continuously at 96 to 99 bar against a normal band of 90 to 105; and rudder angle follows helm demand within 1.5 degrees throughout. The rate of turn on the recorder peaks at 6 degrees per minute and returns to zero, which is a heading applied and then held, not a sheer. Separately, the whole steering system was removed and function tested on 12/07/2026 and every component was serviceable with no internal leakage and no sign of a pre-existing defect. The bridge audio contains no steering or engine remark at any point.
-- Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
-- Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  | UTC | Local | Offset from centreline | North of No. 4 | Speed over ground | Course over ground | Note |
-  | --- | --- | --- | --- | --- | --- | --- |
-  | 08:03:58 | 18:03:58 | 2 m east | 1.13 nm | 8.4 kt | 195 | Abeam No. 1 beacon, entering the channel |
-  | 08:05:30 | 18:05:30 | 1 m west | 0.90 nm | 8.4 kt | 195 | Abeam No. 2 beacon, on the centreline |
-  | 08:07:06 | 18:07:06 | 3 m west | 0.68 nm | 8.4 kt | 196 | Chart plotter event log records a display freeze at this time |
-  | 08:08:00 | 18:08:00 | 7 m west | 0.54 nm | 8.1 kt | 198 | |
-  | 08:08:31 | 18:08:31 | 12 m west | 0.47 nm | 8.0 kt | 199 | Bridge audio: "Right. Where's four" |
-  | 08:09:00 | 18:09:00 | 20 m west | 0.40 nm | 8.0 kt | 199 | Vessel now at the channel's western edge |
-  | 08:10:02 | 18:10:02 | 39 m west | 0.25 nm | 7.9 kt | 200 | Bridge audio: "There's four"; outside the dredged channel |
-  | 08:11:00 | 18:11:00 | 58 m west | 0.13 nm | 7.6 kt | 199 | Over Boolarong Bank |
-  | 08:11:48 | 18:11:48 | 70 m west | 0.03 nm | 7.1 kt | 198 | Echo sounder shallow alarm, 0.9 m under keel |
-  | 08:11:52 | 18:11:52 | 71 m west | -- | 7.0 kt | 198 | Both engine throttles to astern |
-  | 08:12:04 | 18:12:04 | 74 m west | abeam | 6.8 kt | 197 | Contact. Longitudinal deceleration spike; speed to zero in 11 m |
-  | 08:12:31 | 18:12:31 | -- | -- | 0 kt | -- | Both engines stopped |
-  
-  The grounding position was surveyed on 08/07/2026 at 74 m west of the charted
-  channel centreline, which is 54 m west of the channel's western edge and
-  34 m west of the No. 4 beacon.
-  
-  ## What the track shows
-  
-  The vessel was on the charted centreline abeam the No. 2 beacon and held it
-  until 08:07:06. From that time the heading increased steadily from 195 to
-  200 degrees and the vessel set west, at about 20 m per minute once the new
-  heading was held, crossing the channel's western edge at about 08:09:00 and
-  reaching the bank at about 08:11:00.
-  
-  The set is not a current effect. It is a continuous heading change of five
-  degrees applied over about a minute and then held, consistent with a vessel
-  steered onto a new heading and kept there. The recorded rate of turn peaks at
-  6 degrees per minute at 08:07:40 and returns to zero by 08:08:50.
-  
-  After 08:10:02 the course over ground eases back from 200 to 197 degrees, a
-  turn of about three degrees to port. It slows the westing but does not stop
-  it: the course stays west of the channel's 195 degrees to the contact.
-  
-  Speed over the ground fell from 8.4 kt to 7.6 kt between 08:07 and 08:11 with
-  no throttle movement recorded, consistent with the increasing drag of
-  shoaling water beneath the hulls.
-  
-  The distance north of the No. 4 beacon is given at each point because the
-  beacon's own visibility varies with it. The vessel was 1.13 nm north of the
-  beacon entering the channel, 0.90 nm abeam the No. 2, 0.68 nm when the
-  plotter froze, 0.47 nm when the master began looking for it, and 0.25 nm when
-  he called it.
-  
-  ## Engine monitoring recorder
-  
-  Both engines ran at 1,780 and 1,784 rpm from 08:03 to 08:11:52, within
-  12 rpm of each other throughout, with no alarm, no temperature or pressure
-  excursion and no throttle movement in that period. Steering gear hydraulic
-  pressure is recorded continuously at 96 to 99 bar against a normal band of
-  90 to 105 bar, with no loss at any point. Rudder angle follows helm demand
-  within 1.5 degrees throughout the transit.
-  
-  At 08:11:52 both throttles move to the astern detent together. Astern thrust
-  is developing at the moment of contact but had not reached full.
-  ```
-- Why Survey and slipping report, MV Tarrakin Star, 09/07/2026 to 14/07/2026 matters: Ties the damage to the position and the position to the bed. It also kills the steering hypothesis in a second, independent way: every component was removed and tested and all of it was serviceable.
-- Attached extract (Post-grounding survey, slipping and steering gear examination) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
-  ```
-  - Starboard hull: bottom plating set up over 4.1 m between frames 6 and 11,
-    with a 180 mm split in the plating on the centreline of the hull in way of
-    the No. 2 void. Ingress into the No. 2 void confirmed; the deckhand's
-    sounding rod gave approximately 75 mm at 18:16 and approximately 260 mm
-    when the vessel was refloated at 00:20.
-  - Starboard propeller: all three blades bent aft, tips distorted. Shaft bent
-    1.4 mm over its length. Stern gland undamaged.
-  - Starboard rudder stock distorted 3 degrees; starboard skeg torn away and
-    recovered from the bank on 08/07/2026.
-  - Port hull, propulsion and steering: no damage found.
-  - Steering gear: both rams, tiller arms, the hydraulic system and the
-    autopilot removed and function tested on 12/07/2026. All serviceable. No
-    internal leakage, no air in the system, no sign of any pre-existing defect.
-    The system passed a full lock-to-lock timing test inside the specified
-    period.
-  - Grounding position survey, 08/07/2026: bed level at the contact point
-    0.50 m below chart datum, rising to 0.15 m below datum 30 m further west.
-    The bank gradient across the contact section is about 1 in 70. Furrows in
-    the bed consistent with the starboard hull and the skeg run 11 m from the
-    point of first contact on a heading of 197 degrees.
-  ```
 
 ## Unresolved matters (examined, could not be determined - no conclusion may be drawn, but each MUST be discussed in the report: what the evidence showed, the argument either way, and why it could not be determined)
 
@@ -2336,8 +3497,21 @@ One line per object that leads, through other such objects, to the critical even
 - Tests: Existence Fail - could not be determined (say it could not be determined; never give it a probability word) / Influence Not tested / Importance Not tested
 - Note on Existence: Could not be determined, and closed as undetermined rather than dropped. The duty and the sleep make fatigue plausible and his own account admits tiredness; the recorded performance shows no sign of it. No detailed fatigue assessment was made, because whatever it found the object would carry no arrow: every decision that mattered on the night is either answered by another factor (no plan, no hold point) or contradicted by the recorded data, so an established fatigue would still fail Influence on this record. Whether he was rostered into that position is tested on the roster object.
 - Finalised: yes, closed as undetermined
-- Evidence for: Day nine of a twelve-day tour, on a split duty of 05:40 to 08:40 and 13:00 to 19:20 with a 13 hour 40 minute spread, the channel transit falling in its last hour and a quarter. The master's own fatigue diary gives 6 hours 15 minutes of sleep the night before, and in interview he said 'I was tired. I'd be lying if I said otherwise.' Having seen the beacon dead ahead at 18:10:02 and known he was off the line, he eased the vessel back to port rather than stopping, on his account because he took himself to be just outside the edge when he was nearly 40 m west of the centreline, which is the kind of misjudgement fatigue is expected to produce.
-- Evidence against: In the same answer he said 'I wasn't fighting to stay awake and I wasn't slow', and the recorded performance agrees with him. Helm work held the centreline to within 3 m for the first two minutes in the channel; the response to the shallow alarm was 4 seconds; the radio work after the grounding was complete and correct at the first attempt; and the decision not to refloat was made in about thirty seconds and was right. Six and a quarter hours is what he says is normal for him on a split, and nothing else in the record bears on his state.
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] Day nine of a twelve-day tour, on a split duty of 05:40 to 08:40 and 13:00 to 19:20.
+  - F2 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] A 13 hour 40 minute spread, with the channel transit in its last hour and a quarter.
+  - F3 [supports; from: Crew records and roster, Tarrakin Ferries, copied 13/07/2026] The master's own fatigue diary gives 6 hours 15 minutes of sleep the night before.
+  - F4 [supports] In interview he said 'I was tired. I'd be lying if I said otherwise.'
+  - F5 [supports; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer; Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Having seen the beacon dead ahead at 18:10:02 and known he was off the line, he eased the vessel back to port rather than stopping.
+  - F6 [supports; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] On his account he took himself to be just outside the edge when he was nearly 40 m west of the centreline.
+  - F7 [supports] That is the kind of misjudgement fatigue is expected to produce.
+  - A1 [opposes] In the same answer he said 'I wasn't fighting to stay awake and I wasn't slow', and the recorded performance agrees with him.
+  - A2 [opposes; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026] Helm work held the centreline to within 3 m for the first two minutes in the channel.
+  - A3 [opposes; from: Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026; AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The response to the shallow alarm was 4 seconds.
+  - A4 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The radio work after the grounding was complete and correct at the first attempt.
+  - A5 [opposes; from: AUD-2026-0093, transcribed 16/07/2026, verified by the Port Authority's traffic officer] The decision not to refloat was made in about thirty seconds and was right.
+  - A6 [opposes] Six and a quarter hours is what he says is normal for him on a split.
+  - A7 [opposes] Nothing else in the record bears on his state.
 - Why Port Control AIS receiver log and vessel recorder readout AIS-2026-0093-R1, issued 15/07/2026 matters: The load-bearing physical evidence for where the vessel was and what was being done with it. It fixes the moment the vessel left the centreline, shows the set west as a held heading change rather than a current effect, and disposes of a steering or propulsion failure on recorded parameters.
 - Attached extract (AIS track, engine monitoring recorder and steering data, service TF18) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
   ```
@@ -2518,7 +3692,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
 - Plotter fault passed on verbally at the change of master and not entered in the defect book (other factor that increased risk; Existence Pass - stated plainly (state it as fact, with no probability word) / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute)): reason recorded at Influence: Failed. The freeze at 18:07 was a firmware fault. An entry made at 13:05 would have been reviewed by the Operations Manager at the end of the week, and nothing written that afternoon could have applied firmware to the unit, or taken the vessel off TF18, by 18:07. The defect chain that does reach the freeze runs through the procedure, tested on its own object: a year of freezes that were never written down, of which these two are the last.
 - Steering or propulsion failure before the vessel left the centreline (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: The recorder traces, the shape of the turn and the post-occurrence examination agree. The starboard shaft, propeller and rudder damage all date from the contact, not before it. The Fail is the standing of the hypothesis and not of the traces, which are themselves settled.
 
-## Timeline (sequence of events, all times local time; corrections are the investigator's zone or clock adjustments)
+## Timeline (sequence of events; corrections are the investigator's zone or clock adjustments)
 
 
 **Before the voyage**
@@ -2574,7 +3748,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
 **The voyage**
 
 - 17:35:02 [Vessel] Service TF18 departs Muntari Island (recorded 07:35:02 UTC, correction +10:00) (established) - The last service of the day, one of the winter timetable's evening returns, which have been made in darkness on every day the service has run since 01/06/2026 (it does not run on Sundays or public holidays); this was the thirty-first of them. 38 passengers and 3 crew. Departure reported to Port Control on VHF channel 12. Sunset was at 17:02 and the end of civil twilight at 17:29. [Location: Muntari Island jetty] [Source: Voice recording: Port Control VHF channel 12 recording AUD-2026-0093 and the operator's departure record] [Factors: Last service moved into darkness without reopening the daylight-only risk assessment]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
     ```
     TF18 was the last service of the day, one of the winter timetable's evening
     returns, which since 01/06/2026 have been made in darkness. It departed
@@ -3174,7 +4348,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     ```
     Investigator note: VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local
 - 18:12:04 [Vessel] Contact with Boolarong Bank at 6.8 kt (recorded 08:12:04 UTC, correction +10:00) (established) - 74 m west of the charted centreline and 54 m outside the dredged channel. The vessel stopped within 11 m and came to rest heeled 4 degrees to starboard, holed in way of the No. 2 starboard void. [Location: Boolarong Bank, 74 m west of the charted centreline, abeam the No. 4 beacon] [Source: Surveillance track: Shore AIS receiver log AIS-2026-0093-R1, the survey of 08/07/2026 and notification TFP-OCC-2026-0093] [Factors: Grounding on Boolarong Bank with 38 passengers embarked]
-  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  - Supporting extract (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
     ```
     TF18 was the last service of the day, one of the winter timetable's evening
     returns, which since 01/06/2026 have been made in darkness. It departed
@@ -3432,7 +4606,7 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
                     passengers ashore, crew of three remaining on board.
     ```
     Investigator note: VHF channels 12 and 16 and bridge camera audio, 17:32 to 19:26 local
-  - Supporting extract (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+  - Supporting extract (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
     ```
     Carried out following the deckhand's account and safety report.
     
@@ -3714,7 +4888,7 @@ timetable moved into the dark in June and nothing else about the run changed
 at all. I would like somebody to look at that, because the next bloke will be
 me on a worse night.
 
-- Attached extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+- Attached extract (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
   ```
   TF18 was the last service of the day, one of the winter timetable's evening
   returns, which since 01/06/2026 have been made in darkness. It departed
@@ -3767,7 +4941,7 @@ I am not raising this about the grounding. I am raising it because I think it
 is the same on the other two boats and I would not know how to get forty
 jackets out of there in a hurry.
 
-- Attached extract (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
+- Attached extract (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
   ```
   Carried out following the deckhand's account and safety report.
   
