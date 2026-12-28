@@ -8,7 +8,7 @@ Where an object's arrows are listed one by one, each is its own Influence test. 
 
 Standard of proof: "Likely or probable", under which a proposition is taken as established where the evidence makes it likely or higher.
 
-Generated: 2026-12-27T21:30:24.449Z
+Generated: 2026-12-28T13:11:50.346Z
 
 ## Sources requested for this section that are empty
 
@@ -249,14 +249,14 @@ One line per object that leads, through other such objects, to the critical even
 - Points on Existence (rating, and the evidence each came from):
   - F1 [strongly supports; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026)] WR-221 recorded the northern fence failed, with animals passing through, in 04/2023.
   - F2 [strongly supports; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026)] It was deferred unfunded at the 2023, 2024 and 2025 budget rounds, and WR-263 (02/2026) recorded it worsening.
-  - F3 [strongly supports; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026); The northern perimeter fence at the 1,050 m mark, photographed on the site visit: the fallen section and the animal pad through it] The site visit on 23/06/2026 found a continuous 140 m gap with an animal pad through it at 1,050 m.
-  - F4 [strongly supports; from: The northern perimeter fence at the 1,050 m mark, photographed on the site visit: the fallen section and the animal pad through it] The pad is 138 m before the first carcass.
+  - F3 [strongly supports; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026); The northern perimeter fence at the 1,050 m mark as found on the site visit of 23/06/2026, in an illustration: the failed section and the animal pad through it] The site visit on 23/06/2026 found a continuous 140 m gap with an animal pad through it at 1,050 m.
+  - F4 [strongly supports; from: The northern perimeter fence at the 1,050 m mark as found on the site visit of 23/06/2026, in an illustration: the failed section and the animal pad through it] The pad is 138 m before the first carcass.
 - Points on Influence (rating, and the evidence each came from):
-  - F1 [supports; from: The northern perimeter fence at the 1,050 m mark, photographed on the site visit: the fallen section and the animal pad through it] The pad at 1,050 m and the carcasses at 1,188 m and 1,221 m are on the same side, so the gap marks the route.
+  - F1 [supports; from: The northern perimeter fence at the 1,050 m mark as found on the site visit of 23/06/2026, in an illustration: the failed section and the animal pad through it] The pad at 1,050 m and the carcasses at 1,188 m and 1,221 m are on the same side, so the gap marks the route.
   - F2 [supports; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026)] Animals were recorded passing through this section from the day it was raised.
   - F3 [supports; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026)] Repaired in 2023, the 700 m to 1,300 m section would have been intact in 06/2026 and this route closed.
   - A1 [opposes; from: Tarlton Shire Council aerodrome works register WR-221 (04/2023), WR-263 (02/2026)] WR-221 gives no specification, and kangaroos can clear a stock fence.
-  - A2 [opposes; from: The northern perimeter fence at the 1,050 m mark, photographed on the site visit: the fallen section and the animal pad through it] The pad shows the route these two took, not that an intact fence would have stopped them.
+  - A2 [opposes; from: The northern perimeter fence at the 1,050 m mark as found on the site visit of 23/06/2026, in an illustration: the failed section and the animal pad through it] The pad shows the route these two took, not that an intact fence would have stopped them.
   - A3 [opposes; from: Tarlton Springs Aerodrome wildlife sighting log, copied 23/06/2026] The sighting log does not say where any of its 41 kangaroos came onto the aerodrome.
 - Why Tarlton Springs Aerodrome wildlife sighting log, copied 23/06/2026 matters: The aerodrome held the knowledge and it never reached an operator: 41 kangaroo entries, 38 of them around last light and eleven on the sealed surface, in a paper register that no operator has ever asked to see.
 - Attached extract (Tarlton Springs wildlife sighting log, 01/2025 to 06/2026) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
@@ -282,8 +282,8 @@ One line per object that leads, through other such objects, to the critical even
   northern fence with the bottom two wires separated from the posts and a clear
   animal pad through it at the 1,050 m mark.
   ```
-- Why Site inspection photograph SV-2026-0417-07, northern boundary at the 1,050 m runway marker, taken 23/06/2026 matters: The works register says the fence was failed and the deferral entries say it stayed failed; this is what that looks like on the ground, 138 m upstream of the first carcass and on the same side of the runway. It shows the route from the paddock to the sealed surface.
-- Attached image, captioned "The northern perimeter fence at the 1,050 m mark, photographed on the site visit: the fallen section and the animal pad through it" (file attachments/Failed_northern_fence_left_unrepaired_through_three_budget_rounds_1.jpg, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Site inspection SV-2026-0417-07, northern boundary at the 1,050 m runway marker, 23/06/2026: an illustration of the fence as found, not a photograph matters: The works register says the fence was failed and the deferral entries say it stayed failed; this is what that looks like on the ground, 138 m upstream of the first carcass and on the same side of the runway. It shows the route from the paddock to the sealed surface.
+- Attached image, captioned "The northern perimeter fence at the 1,050 m mark as found on the site visit of 23/06/2026, in an illustration: the failed section and the animal pad through it" (file attachments/Failed_northern_fence_left_unrepaired_through_three_budget_rounds_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Two kangaroos crossed the strip onto the sealed runway
 - Safety actions recorded against it:
   - [proactive] Aerodrome operator funded works register item WR-221 out of the 2026 contingency and programmed the 140 m northern boundary fence replacement for 09/2026, with a temporary electric wire installed on 25/06/2026. (Aerodrome Reporting Officer, Tarlton Springs), In progress, 2026-06-25

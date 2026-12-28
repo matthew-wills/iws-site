@@ -6,7 +6,7 @@ A point's rating is the investigator's weighing of that point, not a probability
 
 Standard of proof: "Likely or probable", under which a proposition is taken as established where the evidence makes it likely or higher.
 
-Generated: 2026-12-27T21:31:41.974Z
+Generated: 2026-12-28T15:15:41.665Z
 
 ## Sources requested for this section that are empty
 
@@ -109,6 +109,12 @@ naming what is missing, and draft the rest from what IS here.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
   
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
+  
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
   31/07/2026. The in-cab display therefore showed the main ramp with no
@@ -155,6 +161,21 @@ naming what is missing, and draft the rest from what IS here.
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
 - Why Bindarra emergency response log and post-incident review, obtained 26/08/2026 matters: The response as it actually ran, and the nine minutes in the middle of it. One paramedic is rostered on night shift and the second responder, who must be present before an extrication, comes in from the village 11 km away in the vehicle that carries the tool.
 - Attached extract (Emergency response log and post-incident review) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
@@ -373,6 +394,12 @@ One line per object that leads, through other such objects, to the critical even
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -731,15 +758,15 @@ One line per object that leads, through other such objects, to the critical even
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
   - F1 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] The collision awareness system runs at Level 8, operator advisory; Level 9 intervention is not enabled at Bindarra.
-  - F2 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] Alerts sound at the 60 m ring above a 10 km/h closing rate, except inside a suppression geofence.
-  - F3 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] Inside one nothing sounds at any range, and an event is logged only below 25 m.
+  - F2 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114; Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year] Alerts sound at the 60 m ring above a 10 km/h closing rate, except inside a suppression geofence.
+  - F3 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114; Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year] Inside one nothing sounds at any range, and an event is logged only below 25 m.
   - F4 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] The S4-LOAD geofence was drawn around the loading face on 14/03/2025 to stop nuisance alerts.
-  - F5 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] Extended on 09/06/2026, it reached up the main ramp to 180 m above the RL 312 intersection.
+  - F5 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114; Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year] Extended on 09/06/2026, it reached up the main ramp to 180 m above the RL 312 intersection.
   - F6 [supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114; Works order WO-26-4471, raised 28/07/2026, completed 31/07/2026] The spur, cut from 28/07/2026, therefore joined the ramp inside the suppressed area.
   - F7 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] The extension was a technical services configuration task, not recorded in or reviewed against the plan.
-  - F8 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] At 02:47:09.2 (18:47:09.2 UTC) the log has the light vehicle at 21.4 m, closing at 32 km/h, alert suppressed.
-  - F9 [strongly supports; from: Tarrowen technical services fleet CAS event log extract, 12 months to 11/08/2026] In the prior twelve months HT-407 raised 1,684 alerts, all outside the geofence, none inside.
-  - F10 [strongly supports; from: Tarrowen technical services fleet CAS event log extract, 12 months to 11/08/2026] Fleet-wide, 68 events inside it were suppressed, nine of them a light vehicle on the ramp, all after 09/06/2026.
+  - F8 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114; Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year] At 02:47:09.2 (18:47:09.2 UTC) the log has the light vehicle at 21.4 m, closing at 32 km/h, alert suppressed.
+  - F9 [strongly supports; from: Tarrowen technical services fleet CAS event log extract, 12 months to 11/08/2026; Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year] In the prior twelve months HT-407 raised 1,684 alerts, all outside the geofence, none inside.
+  - F10 [strongly supports; from: Tarrowen technical services fleet CAS event log extract, 12 months to 11/08/2026; Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year] Fleet-wide, 68 events inside it were suppressed, nine of them a light vehicle on the ramp, all after 09/06/2026.
   - F11 [strongly supports; from: Tarrowen training file, Hallorn training file and the Bindarra gatehouse access card register] No training record anywhere on site, for any person, covers the geofences.
   - F12 [supports] The operator and the supervisor each said they did not know it was off on the ramp.
 - Points on Influence (rating, and the evidence each came from):
@@ -868,6 +895,8 @@ One line per object that leads, through other such objects, to the critical even
   it: the technical services group's standing report covers alert counts and
   system health, and does not report suppressed events at all.
   ```
+- Why Investigation diagram D-2026-0332-03, drawn from TRW-TS-2026-114 and the fleet event log extract to 11/08/2026, 28/08/2026 matters: Shows why the system said nothing and why the operator expected it to: the intersection lies inside the suppression geofence, and a year of alerts all came from outside it while 68 suppressed events inside it went unreported.
+- Attached image, captioned "Collision awareness coverage at the spur: the S4-LOAD geofence boundary 180 m up-ramp, the detection and logging rings, and the alert counts for the year" (file attachments/Collision_alerts_suppressed_at_the_spur_by_a_geofence_operators_knew_nothing_of_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Neither driver aware of the other until the truck came over the crest
 - Safety actions recorded against it:
   - [proactive] Tarrowen technical services added suppressed proximity events to the monthly collision awareness report on 28/08/2026, broken down by geofence and by vehicle class, and re-cut the previous twelve months on the same basis for the Stage 4 fleet. The sixty-eight suppressed events inside S4-LOAD, nine of them a light vehicle on the main ramp below the boundary, had been recorded and visible in the system throughout and had never been reported to anybody. (Technical Services Manager, Tarrowen Mining Services), In progress, first report due 30/09/2026, 2026-08-28
@@ -1050,19 +1079,19 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Importance: A standing exposure built into the roster rather than a feature of one night.
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] The Stage 4 haul roster is 14 nights on, 7 off, 18:00 to 06:30 local: 12 hours 30 minutes with a 30 minute crib.
+  - F1 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] The Stage 4 haul roster is 14 nights on, 7 off, 18:00 to 06:30 local: 12 hours 30 minutes with a 30 minute crib.
   - F2 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] The fatigue standard permits up to 14 consecutive night shifts with a minimum 10 hour break.
-  - F3 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] The operator was on night 10 of 14; the collision at 02:47 was 8 hours 47 minutes into the shift.
-  - F4 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] That is the shift's ninth hour, inside the window of lowest circadian alertness.
-  - F5 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] Every limit was met; none of the previous nine shifts ran beyond 12 hours 40 minutes.
+  - F3 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] The operator was on night 10 of 14; the collision at 02:47 was 8 hours 47 minutes into the shift.
+  - F4 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] That is the shift's ninth hour, inside the window of lowest circadian alertness.
+  - F5 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] Every limit was met; none of the previous nine shifts ran beyond 12 hours 40 minutes.
   - F6 [supports] The night shift supervisor works the same pattern as the crews he supervises.
 - Points on Influence (rating, and the evidence each came from):
   - F1 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] A shorter roster would not have put the operator at the wheel at 02:47 on a tenth consecutive night.
   - F2 [supports] That is where degraded detection and slowed response are expected.
   - F3 [supports] The task, picking out a hazard in an unlit pit, is the one fatigue degrades first.
-  - A1 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The recorded response was 1.4 seconds, beacon to brake pressure, inside the plan's own 1.5 second allowance.
+  - A1 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] The recorded response was 1.4 seconds, beacon to brake pressure, inside the plan's own 1.5 second allowance.
   - A2 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] The braking and steering that followed were correct and immediate.
-  - A3 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] Braking at the recorded 0.78 m/s2 from 53 m, a zero response still collides, at about 17 km/h instead of 24.
+  - A3 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] Braking at the recorded 0.78 m/s2 from 53 m, a zero response still collides, at about 17 km/h instead of 24.
   - A4 [opposes] The 1.4 seconds cost about 7 km/h of impact speed, not the collision.
   - A5 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] The download holds no decision or omission for a roster to have worked through.
 - Points on Importance (rating, and the evidence each came from):
@@ -1097,6 +1126,12 @@ One line per object that leads, through other such objects, to the critical even
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -1144,14 +1179,34 @@ One line per object that leads, through other such objects, to the critical even
   roster and site access records. A 14 night on, 7 off roster, working 18:00
   to 06:30 local, a 12 hour 30 minute shift with a 30 minute crib. The
   occurrence was on night 10 of 14, 8 hours 47 minutes into the shift, in its
-  ninth hour, at 02:47 local. Site access records confirm the previous nine shifts worked in
+  ninth hour, at 02:47 local, inside the window of lowest circadian alertness,
+  about 02:00 to 06:00. The swing began with night 1 on 02/08/2026. Stage 4
+  took its crib on the night from 01:52 to 02:22 local, 25 minutes before the
+  occurrence. Site access records confirm the previous nine shifts worked in
   sequence with no shift extended beyond 12 hours 40 minutes. The contractor's
   fatigue management standard sets a maximum of 14 consecutive night shifts
   and a minimum 10 hour break, both of which were met. The operator's own
   sleep record, kept voluntarily and provided by him, records 6 hours 30
   minutes of sleep in the day before the occurrence and between 5 and 7 hours
-  on each of the preceding nine days.
+  on each of the preceding nine days:
+  
+  | Sleep before | Sleep recorded |
+  | --- | --- |
+  | Night 1 (02/08) | 6 h 00 min |
+  | Night 2 (03/08) | 5 h 30 min |
+  | Night 3 (04/08) | 7 h 00 min |
+  | Night 4 (05/08) | 6 h 30 min |
+  | Night 5 (06/08) | 5 h 00 min |
+  | Night 6 (07/08) | 6 h 00 min |
+  | Night 7 (08/08) | 5 h 30 min |
+  | Night 8 (09/08) | 6 h 30 min |
+  | Night 9 (10/08) | 5 h 30 min |
+  | Night 10 (11/08) | 6 h 30 min |
   ```
+- Why Investigation diagram D-2026-0332-02, drawn from TRW-TS-2026-114 and RAD-2026-0332, 28/08/2026 matters: Shows the recorded speed and the moments that matter on one time axis: the 1.4 second response from the beacon coming into view, the braking at 0.78 m/s2, the collision awareness event that raised nothing, and the impact at 24 km/h.
+- Attached image, captioned "HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked" (file attachments/Haul_operators_rostered_for_fourteen_consecutive_12_5_hour_night_shifts_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-04, drawn from the Tarrowen roster and the operator's own sleep record, 28/08/2026 matters: Sets the exposure the roster and fatigue objects rest on beside its limits: night 10 of 14, 02:47 in the window of lowest circadian alertness, after crib, with between 5 and 7 hours of sleep recorded before each night.
+- Attached image, captioned "The haul truck operator's swing, the night 10 shift and the sleep recorded before each night" (file attachments/Haul_operators_rostered_for_fourteen_consecutive_12_5_hour_night_shifts_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 
 ### Night shift extrication waits on a second responder called from the village
 - Lane: Risk Controls
@@ -1211,6 +1266,21 @@ One line per object that leads, through other such objects, to the critical even
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
 - Why Bindarra emergency response log and post-incident review, obtained 26/08/2026 matters: The response as it actually ran, and the nine minutes in the middle of it. One paramedic is rostered on night shift and the second responder, who must be present before an extrication, comes in from the village 11 km away in the vehicle that carries the tool.
 - Attached extract (Emergency response log and post-incident review) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
@@ -1243,16 +1313,16 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: The geometry put the first sight of the light vehicle's beacon at 53 m and of the vehicle itself at 41 m, against a truck needing 96 m to stop from the posted speed, and about 68 m on brakes alone from 37 km/h at the recorded 0.78 m/s2. With twice the sight line, the same 1.4 second response and the same braking stop the truck short of the spur. The 10% allows that a sight line is only fatal once something is in it, and the other objects on the map are what put something in it.
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The survey of 13/08/2026 puts the spur mouth 34 m below the crest, a convex grade break.
-  - F2 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] A descending operator, eye height 5.80 m, first sees the spur mouth at 41 m.
-  - F3 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] He first sees an approaching light vehicle's 4.5 m beacon whip at 53 m.
-  - F4 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] A driver at the mouth, eye height 1.45 m, first sees a descending truck at 38 m.
-  - F5 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The 1.6 m windrow hides the truck's lower body for the last 25 m of the spur.
-  - F6 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] An empty 220 t class truck at the posted 40 km/h on that grade needs 96 m to stop, with a 1.5 second response.
-  - F7 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] BIN-TMP-004 clause 6.2 requires at least that stopping distance, and never under 120 m.
+  - F1 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] The survey of 13/08/2026 puts the spur mouth 34 m below the crest, a convex grade break.
+  - F2 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] A descending operator, eye height 5.80 m, first sees the spur mouth at 41 m.
+  - F3 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances; Illustration, not a photograph: the night sight line check from the operator's seat 53 m up-ramp, standing in for photograph P-41] He first sees an approaching light vehicle's 4.5 m beacon whip at 53 m.
+  - F4 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] A driver at the mouth, eye height 1.45 m, first sees a descending truck at 38 m.
+  - F5 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] The 1.6 m windrow hides the truck's lower body for the last 25 m of the spur.
+  - F6 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] An empty 220 t class truck at the posted 40 km/h on that grade needs 96 m to stop, with a 1.5 second response.
+  - F7 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] BIN-TMP-004 clause 6.2 requires at least that stopping distance, and never under 120 m.
   - F8 [strongly supports; from: Hazard report HAZ-2026-0917, submitted 04/08/2026, closed 06/08/2026] Seven days earlier a dewatering technician reported the same sight line in his own words.
 - Points on Influence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] With 41 m against 96 m, a truck at the posted speed cannot stop for anything here.
+  - F1 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] With 41 m against 96 m, a truck at the posted speed cannot stop for anything here.
   - F2 [supports] That holds whatever the operator does and however alert he is.
 - Why Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request matters: The single measurement the organisational half of this investigation rests on. 41 m of available sight distance against a stopping distance of 96 m and a plan minimum of 120 m: the intersection could not be made safe by anybody's attention. It also places the first sight of a light vehicle's beacon at 53 m.
 - Attached extract (Survey of the RL 312 intersection and sight distances) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
@@ -1324,6 +1394,10 @@ One line per object that leads, through other such objects, to the critical even
   survey department or the traffic management plan owner. The closure entry is
   the only action recorded against it.
   ```
+- Why Investigation diagram D-2026-0332-01, drawn from SUR-26-1188, INV-2026-0332-SCENE and TRW-TS-2026-114, 28/08/2026 matters: Puts the survey, the scene marks and the download on one scale plan, so the 41 m of available sight distance can be read against the 82 m the truck needed from 37 km/h, the 96 m stopping distance and the 120 m plan minimum.
+- Attached image, captioned "Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances" (file attachments/Sight_line_of_41_m_at_the_spur_against_a_96_m_stopping_distance_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Fictional illustration standing in for INV-2026-0332-SCENE photograph P-41, taken 13/08/2026 02:47 during the night sight line check matters: Shows what the survey's 53 m means from the cab: the road falls away at the grade break, the windrow hides the spur, and the light vehicle's beacon is the only thing in view above it. The in-cab map shows no intersection.
+- Attached image, captioned "Illustration, not a photograph: the night sight line check from the operator's seat 53 m up-ramp, standing in for photograph P-41" (file attachments/Sight_line_of_41_m_at_the_spur_against_a_96_m_stopping_distance_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Neither driver aware of the other until the truck came over the crest
 
 ### Neither driver made a positive call before entering the intersection
@@ -1453,9 +1527,9 @@ One line per object that leads, through other such objects, to the critical even
   - F1 [supports] He says he slowed at the mouth, looked right up the ramp, saw nothing and turned right onto it; on read-back he corrected stopped to slowed.
   - F2 [supports] He puts his speed at about 25 km/h and does not believe he came to a complete stop.
   - F3 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] The collision awareness log has him at the mouth at 02:47:09.2, the truck 21.4 m above.
-  - F4 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] The impact is 6.2 m into the ramp, 2.8 seconds later.
-  - F5 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] From the mouth he can see 38 m up the ramp to a descending truck.
-  - F6 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The windrow hides the truck's lower body for the last 25 m of the spur.
+  - F4 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] The impact is 6.2 m into the ramp, 2.8 seconds later.
+  - F5 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] From the mouth he can see 38 m up the ramp to a descending truck.
+  - F6 [strongly supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] The windrow hides the truck's lower body for the last 25 m of the spur.
   - F7 [supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] On the recorded times his look came a second or two before the truck came over the crest, beyond his view.
   - F8 [supports; from: Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] The truck was within his 38 m from about 02:47:07.4, nearly two seconds before he reached the mouth.
   - F9 [supports; from: BIN-TMP-004 revision 7, issued 12/11/2025, next review due 12/11/2026] BIN-TMP-004 clause 4.1 makes light vehicles give way to heavy vehicles at all times, the rule he says he applied.
@@ -1491,6 +1565,12 @@ One line per object that leads, through other such objects, to the critical even
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -1581,6 +1661,21 @@ One line per object that leads, through other such objects, to the critical even
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
 - Why Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request matters: The single measurement the organisational half of this investigation rests on. 41 m of available sight distance against a stopping distance of 96 m and a plan minimum of 120 m: the intersection could not be made safe by anybody's attention. It also places the first sight of a light vehicle's beacon at 53 m.
 - Attached extract (Survey of the RL 312 intersection and sight distances) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
@@ -1707,6 +1802,8 @@ One line per object that leads, through other such objects, to the critical even
   issued, and neither was asked for. The driver had worked three night shifts
   at Bindarra: 09/08, 10/08 and 11/08.
   ```
+- Why Investigation diagram D-2026-0332-01, drawn from SUR-26-1188, INV-2026-0332-SCENE and TRW-TS-2026-114, 28/08/2026 matters: Puts the survey, the scene marks and the download on one scale plan, so the 41 m of available sight distance can be read against the 82 m the truck needed from 37 km/h, the 96 m stopping distance and the 120 m plan minimum.
+- Attached image, captioned "Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances" (file attachments/Light_vehicle_drove_out_of_the_spur_onto_the_ramp_without_stopping_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Neither driver aware of the other until the truck came over the crest
 
 ### Neither driver aware of the other until the truck came over the crest
@@ -1753,6 +1850,12 @@ One line per object that leads, through other such objects, to the critical even
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -1891,13 +1994,13 @@ One line per object that leads, through other such objects, to the critical even
 - Note on Influence: The impact is the mechanism by which the convergence became an injury.
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] Impact at 02:47:12.0 (18:47:12.0 UTC) at 24 km/h, 4.6 seconds after the brake application.
-  - F2 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] It was 6.2 m into the ramp, 3.1 m out from the inner (pit side) windrow.
+  - F1 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] Impact at 02:47:12.0 (18:47:12.0 UTC) at 24 km/h, 4.6 seconds after the brake application.
+  - F2 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] It was 6.2 m into the ramp, 3.1 m out from the inner (pit side) windrow.
   - F3 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] LV-118 was crossing the descending lane, turning right, its right side to the truck.
   - F4 [strongly supports; from: CAS configuration and event log, HT-407, extracted 12/08/2026, TRW-TS-2026-114] The truck's accelerometer logged 1.9 g longitudinal.
-  - F5 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] LV-118's damage is on the right side from the B pillar forward.
-  - F6 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] HT-407's damage is confined to the front left, below the bumper line.
-  - F7 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] Glass and mirror fragments lie 4.8 m to 14 m down-ramp of the impact.
+  - F5 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Damage to LV-118 and HT-407 as recorded at the scene examination (outlines indicative, not to scale); Illustration, not a photograph: LV-118's right side after recovery, standing in for photograph P-27] LV-118's damage is on the right side from the B pillar forward.
+  - F6 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Damage to LV-118 and HT-407 as recorded at the scene examination (outlines indicative, not to scale)] HT-407's damage is confined to the front left, below the bumper line.
+  - F7 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] Glass and mirror fragments lie 4.8 m to 14 m down-ramp of the impact.
 - Significance: A 220 tonne truck striking the side of a 3 tonne vehicle leaves the outcome to its structure, the restraint and the speed.
 
 Two of those three were already settled before the sighting.
@@ -1928,6 +2031,12 @@ Two of those three were already settled before the sighting.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -2018,7 +2127,30 @@ Two of those three were already settled before the sighting.
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
+- Why Investigation diagram D-2026-0332-01, drawn from SUR-26-1188, INV-2026-0332-SCENE and TRW-TS-2026-114, 28/08/2026 matters: Puts the survey, the scene marks and the download on one scale plan, so the 41 m of available sight distance can be read against the 82 m the truck needed from 37 km/h, the 96 m stopping distance and the 120 m plan minimum.
+- Attached image, captioned "Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances" (file attachments/The_haul_truck_s_front_left_struck_the_right_side_of_the_light_vehicle_at_24_km_h_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-02, drawn from TRW-TS-2026-114 and RAD-2026-0332, 28/08/2026 matters: Shows the recorded speed and the moments that matter on one time axis: the 1.4 second response from the beacon coming into view, the braking at 0.78 m/s2, the collision awareness event that raised nothing, and the impact at 24 km/h.
+- Attached image, captioned "HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked" (file attachments/The_haul_truck_s_front_left_struck_the_right_side_of_the_light_vehicle_at_24_km_h_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-05, drawn from INV-2026-0332-SCENE, 28/08/2026 matters: Shows the side impact the geometry made inevitable: the light vehicle crushed on its right side from the B pillar forward, the roll-over structure deformed and not breached, and the truck damaged only at the front left below the bumper line.
+- Attached image, captioned "Damage to LV-118 and HT-407 as recorded at the scene examination (outlines indicative, not to scale)" (file attachments/The_haul_truck_s_front_left_struck_the_right_side_of_the_light_vehicle_at_24_km_h_3.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Fictional illustration standing in for INV-2026-0332-SCENE photograph P-27, taken 13/08/2026 14:20 in the light vehicle quarantine bay matters: Shows the struck side: the cab crushed from the B pillar forward, the front door and window gone in, the rear door intact, and the roll-over frame kinked at its rear mounting.
+- Attached image, captioned "Illustration, not a photograph: LV-118's right side after recovery, standing in for photograph P-27" (file attachments/The_haul_truck_s_front_left_struck_the_right_side_of_the_light_vehicle_at_24_km_h_4.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: The light vehicle was pushed 18 m down the ramp and rolled onto its left side
 
 ### The light vehicle was pushed 18 m down the ramp and rolled onto its left side
@@ -2028,9 +2160,9 @@ Two of those three were already settled before the sighting.
 - Note on Influence: The roll-over is how the collision produced the injuries that make this a serious occurrence.
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] A gouge runs 18.4 m down-ramp, turning from tyre scuff to body panel at 11.2 m, where the vehicle went over.
-  - F2 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] LV-118 came to rest on its left side against the inner windrow, facing down-ramp.
-  - F3 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] The roll-over structure is deformed at the right rear mounting and was not breached.
+  - F1 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] A gouge runs 18.4 m down-ramp, turning from tyre scuff to body panel at 11.2 m, where the vehicle went over.
+  - F2 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances; Illustration, not a photograph: the scene at first light looking up-ramp, standing in for scene photograph P-03] LV-118 came to rest on its left side against the inner windrow, facing down-ramp.
+  - F3 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Damage to LV-118 and HT-407 as recorded at the scene examination (outlines indicative, not to scale); Illustration, not a photograph: LV-118's right side after recovery, standing in for photograph P-27] The roll-over structure is deformed at the right rear mounting and was not breached.
   - F4 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] The driver's seatbelt was found fastened, with loading marks on the webbing.
   - F5 [strongly supports; from: Notification ORR-OCC-2026-0332, raised 12/08/2026 03:26 local (11/08/2026 19:26 UTC)] He sustained a fractured left clavicle, three fractured left ribs and a small pneumothorax, and was conscious throughout.
   - F6 [strongly supports; from: Notification ORR-OCC-2026-0332, raised 12/08/2026 03:26 local (11/08/2026 19:26 UTC)] The door on the resting side was against the ground, so he came out through the rear.
@@ -2117,7 +2249,30 @@ Two of those three were already settled before the sighting.
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
+- Why Investigation diagram D-2026-0332-01, drawn from SUR-26-1188, INV-2026-0332-SCENE and TRW-TS-2026-114, 28/08/2026 matters: Puts the survey, the scene marks and the download on one scale plan, so the 41 m of available sight distance can be read against the 82 m the truck needed from 37 km/h, the 96 m stopping distance and the 120 m plan minimum.
+- Attached image, captioned "Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances" (file attachments/The_light_vehicle_was_pushed_18_m_down_the_ramp_and_rolled_onto_its_left_side_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-05, drawn from INV-2026-0332-SCENE, 28/08/2026 matters: Shows the side impact the geometry made inevitable: the light vehicle crushed on its right side from the B pillar forward, the roll-over structure deformed and not breached, and the truck damaged only at the front left below the bumper line.
+- Attached image, captioned "Damage to LV-118 and HT-407 as recorded at the scene examination (outlines indicative, not to scale)" (file attachments/The_light_vehicle_was_pushed_18_m_down_the_ramp_and_rolled_onto_its_left_side_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Fictional illustration standing in for INV-2026-0332-SCENE photograph P-03, taken 12/08/2026 06:24 matters: Shows how the scene was found before recovery: the light vehicle on its left side against the inner windrow, the truck stopped beyond it, the gouge and debris marked, and the spur and the crest behind.
+- Attached image, captioned "Illustration, not a photograph: the scene at first light looking up-ramp, standing in for scene photograph P-03" (file attachments/The_light_vehicle_was_pushed_18_m_down_the_ramp_and_rolled_onto_its_left_side_3.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Fictional illustration standing in for INV-2026-0332-SCENE photograph P-27, taken 13/08/2026 14:20 in the light vehicle quarantine bay matters: Shows the struck side: the cab crushed from the B pillar forward, the front door and window gone in, the rear door intact, and the roll-over frame kinked at its rear mounting.
+- Attached image, captioned "Illustration, not a photograph: LV-118's right side after recovery, standing in for photograph P-27" (file attachments/The_light_vehicle_was_pushed_18_m_down_the_ramp_and_rolled_onto_its_left_side_4.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Light vehicle driver seriously injured in a collision with a haul truck on the main ramp
 
 ## Other factors that increased risk (not shown to have contributed, passed Importance - never written as having contributed)
@@ -2130,19 +2285,19 @@ Two of those three were already settled before the sighting.
 - Note on Importance: A standing exposure built into the roster rather than a feature of one night.
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] The Stage 4 haul roster is 14 nights on, 7 off, 18:00 to 06:30 local: 12 hours 30 minutes with a 30 minute crib.
+  - F1 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] The Stage 4 haul roster is 14 nights on, 7 off, 18:00 to 06:30 local: 12 hours 30 minutes with a 30 minute crib.
   - F2 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] The fatigue standard permits up to 14 consecutive night shifts with a minimum 10 hour break.
-  - F3 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] The operator was on night 10 of 14; the collision at 02:47 was 8 hours 47 minutes into the shift.
-  - F4 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] That is the shift's ninth hour, inside the window of lowest circadian alertness.
-  - F5 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] Every limit was met; none of the previous nine shifts ran beyond 12 hours 40 minutes.
+  - F3 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] The operator was on night 10 of 14; the collision at 02:47 was 8 hours 47 minutes into the shift.
+  - F4 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] That is the shift's ninth hour, inside the window of lowest circadian alertness.
+  - F5 [strongly supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] Every limit was met; none of the previous nine shifts ran beyond 12 hours 40 minutes.
   - F6 [supports] The night shift supervisor works the same pattern as the crews he supervises.
 - Points on Influence (rating, and the evidence each came from):
   - F1 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] A shorter roster would not have put the operator at the wheel at 02:47 on a tenth consecutive night.
   - F2 [supports] That is where degraded detection and slowed response are expected.
   - F3 [supports] The task, picking out a hazard in an unlit pit, is the one fatigue degrades first.
-  - A1 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The recorded response was 1.4 seconds, beacon to brake pressure, inside the plan's own 1.5 second allowance.
+  - A1 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] The recorded response was 1.4 seconds, beacon to brake pressure, inside the plan's own 1.5 second allowance.
   - A2 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] The braking and steering that followed were correct and immediate.
-  - A3 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] Braking at the recorded 0.78 m/s2 from 53 m, a zero response still collides, at about 17 km/h instead of 24.
+  - A3 [strongly opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] Braking at the recorded 0.78 m/s2 from 53 m, a zero response still collides, at about 17 km/h instead of 24.
   - A4 [opposes] The 1.4 seconds cost about 7 km/h of impact speed, not the collision.
   - A5 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] The download holds no decision or omission for a roster to have worked through.
 - Points on Importance (rating, and the evidence each came from):
@@ -2177,6 +2332,12 @@ Two of those three were already settled before the sighting.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -2224,14 +2385,34 @@ Two of those three were already settled before the sighting.
   roster and site access records. A 14 night on, 7 off roster, working 18:00
   to 06:30 local, a 12 hour 30 minute shift with a 30 minute crib. The
   occurrence was on night 10 of 14, 8 hours 47 minutes into the shift, in its
-  ninth hour, at 02:47 local. Site access records confirm the previous nine shifts worked in
+  ninth hour, at 02:47 local, inside the window of lowest circadian alertness,
+  about 02:00 to 06:00. The swing began with night 1 on 02/08/2026. Stage 4
+  took its crib on the night from 01:52 to 02:22 local, 25 minutes before the
+  occurrence. Site access records confirm the previous nine shifts worked in
   sequence with no shift extended beyond 12 hours 40 minutes. The contractor's
   fatigue management standard sets a maximum of 14 consecutive night shifts
   and a minimum 10 hour break, both of which were met. The operator's own
   sleep record, kept voluntarily and provided by him, records 6 hours 30
   minutes of sleep in the day before the occurrence and between 5 and 7 hours
-  on each of the preceding nine days.
+  on each of the preceding nine days:
+  
+  | Sleep before | Sleep recorded |
+  | --- | --- |
+  | Night 1 (02/08) | 6 h 00 min |
+  | Night 2 (03/08) | 5 h 30 min |
+  | Night 3 (04/08) | 7 h 00 min |
+  | Night 4 (05/08) | 6 h 30 min |
+  | Night 5 (06/08) | 5 h 00 min |
+  | Night 6 (07/08) | 6 h 00 min |
+  | Night 7 (08/08) | 5 h 30 min |
+  | Night 8 (09/08) | 6 h 30 min |
+  | Night 9 (10/08) | 5 h 30 min |
+  | Night 10 (11/08) | 6 h 30 min |
   ```
+- Why Investigation diagram D-2026-0332-02, drawn from TRW-TS-2026-114 and RAD-2026-0332, 28/08/2026 matters: Shows the recorded speed and the moments that matter on one time axis: the 1.4 second response from the beacon coming into view, the braking at 0.78 m/s2, the collision awareness event that raised nothing, and the impact at 24 km/h.
+- Attached image, captioned "HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked" (file attachments/Haul_operators_rostered_for_fourteen_consecutive_12_5_hour_night_shifts_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-04, drawn from the Tarrowen roster and the operator's own sleep record, 28/08/2026 matters: Sets the exposure the roster and fatigue objects rest on beside its limits: night 10 of 14, 02:47 in the window of lowest circadian alertness, after crib, with between 5 and 7 hours of sleep recorded before each night.
+- Attached image, captioned "The haul truck operator's swing, the night 10 shift and the sleep recorded before each night" (file attachments/Haul_operators_rostered_for_fourteen_consecutive_12_5_hour_night_shifts_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 
 ### Night shift extrication waits on a second responder called from the village (safety issue)
 - Lane: Risk Controls
@@ -2291,6 +2472,21 @@ Two of those three were already settled before the sighting.
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
 - Why Bindarra emergency response log and post-incident review, obtained 26/08/2026 matters: The response as it actually ran, and the nine minutes in the middle of it. One paramedic is rostered on night shift and the second responder, who must be present before an extrication, comes in from the village 11 km away in the vehicle that carries the tool.
 - Attached extract (Emergency response log and post-incident review) (the investigator's description of what was observed, NOT anyone's words; summarise it, never quote it or attribute it as speech):
@@ -2372,6 +2568,12 @@ Two of those three were already settled before the sighting.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
   
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
+  
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
   31/07/2026. The in-cab display therefore showed the main ramp with no
@@ -2446,17 +2648,17 @@ Two of those three were already settled before the sighting.
 - Note on Existence: Recorded data throughout, corroborated by the scene marks.
 - Finalised: yes
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The last steady data point is 02:47:06.0 (18:47:06.0 UTC): 37 km/h, 53 m above the mouth, where the beacon first comes into sight.
-  - F2 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] From 02:47:07.4, 38.5 m above the mouth, brake pressure rose from 0 to 620 kPa in 0.4 seconds, with full retarder and 14 degrees of right steering in the same movement.
-  - F3 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] That is a 1.4 second response, inside the plan's own 1.5 second allowance.
-  - F4 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] Mean deceleration to the collision was 0.78 m/s2 net, against the unit's tested 0.80.
-  - F5 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] Impact was at 24 km/h, six seconds after the beacon appeared; unbraked it would have been 37 km/h.
-  - F6 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] The scuff deviates 1.4 m right over its first 20 m, away from the open side and towards the wall.
+  - F1 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] The last steady data point is 02:47:06.0 (18:47:06.0 UTC): 37 km/h, 53 m above the mouth, where the beacon first comes into sight.
+  - F2 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] From 02:47:07.4, 38.5 m above the mouth, brake pressure rose from 0 to 620 kPa in 0.4 seconds, with full retarder and 14 degrees of right steering in the same movement.
+  - F3 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] That is a 1.4 second response, inside the plan's own 1.5 second allowance.
+  - F4 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] Mean deceleration to the collision was 0.78 m/s2 net, against the unit's tested 0.80.
+  - F5 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] Impact was at 24 km/h, six seconds after the beacon appeared; unbraked it would have been 37 km/h.
+  - F6 [strongly supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] The scuff deviates 1.4 m right over its first 20 m, away from the open side and towards the wall.
   - F7 [supports] To his left was the pit edge and a drop of more than 100 m.
-  - F8 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] He stopped 19 m below the intersection and called the collision.
+  - F8 [strongly supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances] He stopped 19 m below the intersection and called the collision.
   - F9 [supports; from: RAD-2026-0332, transcribed 17/08/2026, verified by a second investigator] He stayed in the cab, as dispatch told him, until the ramp was stopped, then went down and stayed with the driver until the response team arrived.
 - What it limited (rating, and the evidence each came from):
-  - F1 [supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] A side impact at 24 km/h rather than 37 is the difference between the injuries sustained and a very different outcome.
+  - F1 [supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] A side impact at 24 km/h rather than 37 is the difference between the injuries sustained and a very different outcome.
   - F2 [supports; from: INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] Steering to the wall kept the push running down the ramp, against the pit side windrow, not through it and over the edge.
   - F3 [supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] Braking from 37 to 24 km/h in 4.6 seconds took about 58% of the impact energy out, since (24/37) squared is 0.42.
   - F4 [supports; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; INV-2026-0332-SCENE, scene examined 12/08/2026 before recovery] The steering input turned the truck away from the open edge.
@@ -2487,6 +2689,12 @@ Two of those three were already settled before the sighting.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -2580,6 +2788,21 @@ Two of those three were already settled before the sighting.
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
 - Why Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request matters: The single measurement the organisational half of this investigation rests on. 41 m of available sight distance against a stopping distance of 96 m and a plan minimum of 120 m: the intersection could not be made safe by anybody's attention. It also places the first sight of a light vehicle's beacon at 53 m.
 - Attached extract (Survey of the RL 312 intersection and sight distances) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
@@ -2609,6 +2832,10 @@ Two of those three were already settled before the sighting.
   The available sight distance at this intersection is 41 m. The intersection
   does not meet clause 6.2 on either limb.
   ```
+- Why Investigation diagram D-2026-0332-01, drawn from SUR-26-1188, INV-2026-0332-SCENE and TRW-TS-2026-114, 28/08/2026 matters: Puts the survey, the scene marks and the download on one scale plan, so the 41 m of available sight distance can be read against the 82 m the truck needed from 37 km/h, the 96 m stopping distance and the 120 m plan minimum.
+- Attached image, captioned "Plan of the RL 312 spur intersection to scale: the truck's recorded positions, the scuff, the impact, the rest positions and the sight distances against the stopping distances" (file attachments/Truck_operator_braked_and_steered_right_within_1_4_seconds_of_the_beacon_appearing_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-02, drawn from TRW-TS-2026-114 and RAD-2026-0332, 28/08/2026 matters: Shows the recorded speed and the moments that matter on one time axis: the 1.4 second response from the beacon coming into view, the braking at 0.78 m/s2, the collision awareness event that raised nothing, and the impact at 24 km/h.
+- Attached image, captioned "HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked" (file attachments/Truck_operator_braked_and_steered_right_within_1_4_seconds_of_the_beacon_appearing_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Light vehicle driver seriously injured in a collision with a haul truck on the main ramp
 
 ## Excluded hypotheses (not supported by the evidence - retain in report as considered and not supported, never as ruled out and never as the opposite being true)
@@ -2654,6 +2881,12 @@ Two of those three were already settled before the sighting.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -2701,6 +2934,21 @@ Two of those three were already settled before the sighting.
   HT-407 damage is confined to the front left bumper, the left mudguard and
   the lower two steps of the access ladder. There is no damage above the
   bumper line.
+  
+  Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+  three are filed as evidence:
+  
+  - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+    from below the light vehicle's rest position, with LV-118 on its left
+    side against the inner windrow, HT-407 stopped beyond it, and the spur
+    mouth and the crest behind.
+  - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+    survey pickup, the ramp closed to traffic: the view from the operator's
+    seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+    of the spur mouth, headlights on, with a light vehicle and its beacon
+    standing in the spur approach.
+  - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+    vehicle quarantine bay: the right side.
   ```
 - Why Met station, water cart log and fixed dust monitor records, night of 11 to 12/08/2026 matters: Disposes of the road surface as a factor and gives the dust hypothesis everything there is to give it: a water cart pass seven minutes overdue and a particulate reading well above the shift mean and well below the site trigger. It is not a measurement of what could be seen.
 - Attached extract (Light, surface, weather and dust records) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
@@ -2756,6 +3004,107 @@ Two of those three were already settled before the sighting.
   in the roll-over.
   ```
 
+### Light vehicle driver impaired by a medication when he drove out of the spur
+- Lane: Local Conditions
+- Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
+- Note on Existence: The screen is explained by the laboratory's result and the physician's confirmation of a prescribed treatment within its tolerances, and nothing in the record points the other way.
+- Finalised: yes
+- Points on Existence (rating, and the evidence each came from):
+  - F1 [supports; from: Bindarra Fitness for Work procedure BIN-FFW-002, testing record FFW-2026-0332, 12/08/2026] Tested because the light vehicle driver's oral fluid screen at 03:58 read non-negative for amphetamine-type substances. It fails.
+  - F2 [supports; from: Bindarra Fitness for Work procedure BIN-FFW-002, testing record FFW-2026-0332, 12/08/2026] He declared a prescribed medication to the collector before the screen was read.
+  - F3 [supports; from: Laboratory report TOX-26-08812, received 13/08/2026, reported 17/08/2026; Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved] The laboratory found amphetamine at 164 µg/L, the dextro-isomer only, which is the prescribed form.
+  - F4 [supports; from: Laboratory report TOX-26-08812, received 13/08/2026, reported 17/08/2026] That is within the laboratory's 20 to 450 µg/L range for therapeutic use; methamphetamine and MDMA were not detected.
+  - F5 [supports; from: Bindarra Fitness for Work procedure BIN-FFW-002, testing record FFW-2026-0332, 12/08/2026; Laboratory report TOX-26-08812, received 13/08/2026, reported 17/08/2026; Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved] Alcohol was not detected for the driver, and the truck operator and the supervisor were negative for alcohol and drugs.
+  - F6 [supports; from: Letter from the driver's treating general practitioner, 24/08/2026, released with the driver's written consent of 21/08/2026] His treating physician confirms the treatment on a stable dose, taken as prescribed before the shift.
+  - F7 [supports; from: Letter from the driver's treating general practitioner, 24/08/2026, released with the driver's written consent of 21/08/2026] In the physician's opinion, at that dose it is not considered likely to have impaired him or affected his driving.
+  - F8 [supports] No source gives any evidence of impairment.
+- Why Bindarra Fitness for Work procedure BIN-FFW-002, testing record FFW-2026-0332, 12/08/2026 matters: Who was tested, when and with what result. The truck operator and the supervisor were negative for alcohol and drugs. The light vehicle driver's oral fluid screen read non-negative for amphetamine-type substances, with a prescribed medication declared before it was read, and was sent for confirmation.
+- Attached extract (Site testing record FFW-2026-0332, post-occurrence drug and alcohol testing) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  **Record reference:** FFW-2026-0332
+  **Procedure:** Bindarra Fitness for Work procedure BIN-FFW-002 revision 6,
+  clause 8, post-incident testing. Every person directly involved in a
+  High-rated occurrence is tested as soon as practicable and, where injured,
+  only with the treating clinician's agreement that collection will not delay
+  treatment.
+  **Collector:** Night shift security supervisor, an accredited collector
+  under clause 4.2.
+  **Method:** Breath alcohol by a calibrated evidential breath analyser.
+  Drugs by an on-site oral fluid screening device, cut-off 50 µg/L for
+  amphetamine-type substances; a non-negative screen is split, sealed and sent
+  for laboratory confirmation under chain of custody, with a confirmation
+  cut-off of 25 µg/L.
+  
+  | Person | Place | Alcohol | Oral fluid screen | Result |
+  | --- | --- | --- | --- | --- |
+  | Haul truck operator, HT-407 | Gatehouse testing room | 03:32 local, 0.000 g/100 mL | 03:36 local, negative for all classes | Negative |
+  | Night shift supervisor | Gatehouse testing room | 03:44 local, 0.000 g/100 mL | 03:48 local, negative for all classes | Negative |
+  | Light vehicle driver, LV-118 | Surface medical facility | Breath test not attempted on the paramedic's advice (chest injury); tested on the oral fluid sample in the laboratory | Collected 03:58 local, read 04:06 local, non-negative for amphetamine-type substances, negative for all other classes | Sent for confirmation |
+  
+  Collector's notes. The light vehicle driver consented to collection, and the
+  mines rescue paramedic agreed it would not delay his treatment. Before the
+  screen was read he declared on the collection form that he takes a
+  prescribed medication, which he named. Analgesia given at the scene was
+  inhaled methoxyflurane only, which the screening panel does not test for.
+  The sample was split and sealed in his presence at 04:10 local and left
+  site with the courier at 09:15 local on 12/08/2026.
+  ```
+- Why Laboratory report TOX-26-08812, received 13/08/2026, reported 17/08/2026 matters: Settles what the screen found: amphetamine as the dextro-isomer only, the prescribed form, at a level within the laboratory's reference range for therapeutic use, with no methamphetamine, no MDMA and no alcohol. It states that a concentration does not by itself establish or exclude impairment.
+- Attached extract (Laboratory confirmation report TOX-26-08812, the light vehicle driver's oral fluid sample) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  **Laboratory:** Yarrandale Analytical Toxicology, an accredited workplace
+  testing laboratory.
+  **Received:** 13/08/2026, seals intact, chain of custody complete.
+  **Reported:** 17/08/2026.
+  **Specimen:** Oral fluid, sample A of FFW-2026-0332, collected 12/08/2026
+  03:58 local.
+  
+  | Analyte | Result | Confirmation cut-off |
+  | --- | --- | --- |
+  | Ethanol | Not detected | 0.01 g/100 mL |
+  | Amphetamine | 164 µg/L, dextro-isomer only | 25 µg/L |
+  | Methamphetamine | Not detected | 25 µg/L |
+  | MDMA | Not detected | 25 µg/L |
+  | All other classes on the panel | Not detected | as listed on page 2 |
+  
+  Interpretation. Amphetamine was confirmed, present as the dextro-isomer
+  only, which is the form supplied as a prescribed medication and not the
+  form found in illicit amphetamine or as a metabolite of methamphetamine. No
+  methamphetamine was detected. The concentration of 164 µg/L is within the
+  range of 20 to 450 µg/L the laboratory's reference data gives for oral fluid
+  during therapeutic use at prescribed doses. The result is consistent with
+  use of the medication the donor declared at collection, and is within the
+  tolerances for that prescribed medication. A concentration in oral fluid
+  does not by itself establish or exclude impairment.
+  ```
+- Why Letter from the driver's treating general practitioner, 24/08/2026, released with the driver's written consent of 21/08/2026 matters: Closes the question the laboratory leaves open. The physician confirms the driver is treated with the medication on a stable dose, taken as prescribed before the shift, and gives the opinion that at that dose it is not considered likely to have impaired him or affected his driving. Released with his written consent and limited to the questions asked.
+- Attached extract (Treating physician's letter of 24/08/2026) (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+  ```
+  **Dated:** 24/08/2026
+  **From:** The driver's treating general practitioner
+  **To:** Lead investigator, ORR-OCC-2026-0332
+  **Requested:** By the investigation on 21/08/2026, with the driver's written
+  consent given at interview that day, limited to the questions below.
+  
+  > I confirm that my patient has been under my care since 2019 and is
+  > treated for a diagnosed condition with dexamfetamine, at a stable daily
+  > dose that has not changed in more than two years. He has told me he took
+  > his usual dose on the afternoon of 11/08/2026, before his shift, as
+  > prescribed. I have reviewed the laboratory report TOX-26-08812 and the
+  > level found is consistent with that dose.
+  >
+  > In my opinion the medication, taken as prescribed at this dose, is not
+  > considered likely to have impaired him or to have affected his ability to
+  > drive safely on the night of 11 to 12/08/2026. He has had no side effects
+  > on this medication that bear on driving, and I have no concerns about his
+  > fitness to drive or to work.
+  >
+  > I have answered only the questions put to me and have not disclosed any
+  > other health information.
+  ```
+- Why Investigation diagram D-2026-0332-06, drawn from FFW-2026-0332, TOX-26-08812 and the physician's letter of 24/08/2026, 28/08/2026 matters: Sets out in one table what was tested, what it found and how the one non-negative screen was resolved by the laboratory and the treating physician, holding health information at the minimum.
+- Attached image, captioned "Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved" (file attachments/Light_vehicle_driver_impaired_by_a_medication_when_he_drove_out_of_the_spur_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+
 ### Service brakes delivered less than their tested deceleration during the stop
 - Lane: Occurrence Events
 - Tests: Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested / Importance Not tested
@@ -2797,6 +3146,12 @@ Two of those three were already settled before the sighting.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -2845,15 +3200,15 @@ Two of those three were already settled before the sighting.
 - Note on Existence: Could not be determined, and closed as undetermined rather than dropped or promoted. 'Tired' on a tenth night is what he said, and it is not the same as fatigued to a degree that degrades performance; the recorded response argues against that and no other evidence reaches it. Settling it would need a detailed fatigue assessment, which was not pursued: even had Existence passed, Influence would fail, because braking at 0.78 m/s2 from 53 m a response time of zero still ends in a collision, at about 17 km/h instead of 24.
 - Finalised: yes, closed as undetermined
 - Points on Existence (rating, and the evidence each came from):
-  - F1 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] Night 10 of a 14 night swing, 8 hours 47 minutes into a 12 hour 30 minute shift, at 02:47.
-  - F2 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] That is inside the window of lowest circadian alertness.
-  - F3 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] His own sleep record gives between 5 and 7 hours on each of the ten days before, 6 hours 30 minutes on the last.
+  - F1 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] Night 10 of a 14 night swing, 8 hours 47 minutes into a 12 hour 30 minute shift, at 02:47.
+  - F2 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] That is inside the window of lowest circadian alertness.
+  - F3 [supports; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily; The haul truck operator's swing, the night 10 shift and the sleep recorded before each night] His own sleep record gives between 5 and 7 hours on each of the ten days before, 6 hours 30 minutes on the last.
   - F4 [supports] That is a short recovery repeated across the swing.
   - F5 [supports] He described himself as tired 'the way you are on night ten'.
   - F6 [supports] The task on the approach was detection in an unlit pit, the task fatigue degrades first.
   - A1 [opposes] He described the tiredness as ordinary: 'Not falling asleep tired ... I was awake and I was driving properly.'
   - A2 [opposes; from: Tarrowen roster and site access records; the operator's own sleep record, provided voluntarily] Every limit in the contractor's fatigue standard was met.
-  - A3 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request] The recorded response shows none of the usual signs: 1.4 seconds, beacon to brakes, inside the plan's 1.5 second allowance.
+  - A3 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026; Mine survey pickup SUR-26-1188, 13/08/2026, at the investigation's request; HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked] The recorded response shows none of the usual signs: 1.4 seconds, beacon to brakes, inside the plan's 1.5 second allowance.
   - A4 [opposes; from: Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026] The braking and steering were correct and immediate.
 - Why Tarrowen Mining Services technical services report TRW-TS-2026-114, issued 18/08/2026 matters: The load-bearing physical evidence for the sequence. It settles the truck's speed, the 1.4 second response, the braking actually achieved against the unit's own tested figure, the 24 km/h impact speed, and that the in-cab road network never contained the spur.
 - Attached extract (Fleet management system download, HT-407) (the words of material filed with a protected safety report. Not to be quoted or reproduced: submitted under a confidential or just-culture reporting scheme. Use it to understand what happened and report that in the report's own words, attributing it by role where the report style calls for attribution; do NOT quote it verbatim, do not reproduce its wording or any identifying detail from it, and never describe it, or any source, as protected or confidential in the report.):
@@ -2882,6 +3237,12 @@ Two of those three were already settled before the sighting.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
@@ -2929,20 +3290,41 @@ Two of those three were already settled before the sighting.
   roster and site access records. A 14 night on, 7 off roster, working 18:00
   to 06:30 local, a 12 hour 30 minute shift with a 30 minute crib. The
   occurrence was on night 10 of 14, 8 hours 47 minutes into the shift, in its
-  ninth hour, at 02:47 local. Site access records confirm the previous nine shifts worked in
+  ninth hour, at 02:47 local, inside the window of lowest circadian alertness,
+  about 02:00 to 06:00. The swing began with night 1 on 02/08/2026. Stage 4
+  took its crib on the night from 01:52 to 02:22 local, 25 minutes before the
+  occurrence. Site access records confirm the previous nine shifts worked in
   sequence with no shift extended beyond 12 hours 40 minutes. The contractor's
   fatigue management standard sets a maximum of 14 consecutive night shifts
   and a minimum 10 hour break, both of which were met. The operator's own
   sleep record, kept voluntarily and provided by him, records 6 hours 30
   minutes of sleep in the day before the occurrence and between 5 and 7 hours
-  on each of the preceding nine days.
+  on each of the preceding nine days:
+  
+  | Sleep before | Sleep recorded |
+  | --- | --- |
+  | Night 1 (02/08) | 6 h 00 min |
+  | Night 2 (03/08) | 5 h 30 min |
+  | Night 3 (04/08) | 7 h 00 min |
+  | Night 4 (05/08) | 6 h 30 min |
+  | Night 5 (06/08) | 5 h 00 min |
+  | Night 6 (07/08) | 6 h 00 min |
+  | Night 7 (08/08) | 5 h 30 min |
+  | Night 8 (09/08) | 6 h 30 min |
+  | Night 9 (10/08) | 5 h 30 min |
+  | Night 10 (11/08) | 6 h 30 min |
   ```
+- Why Investigation diagram D-2026-0332-02, drawn from TRW-TS-2026-114 and RAD-2026-0332, 28/08/2026 matters: Shows the recorded speed and the moments that matter on one time axis: the 1.4 second response from the beacon coming into view, the braking at 0.78 m/s2, the collision awareness event that raised nothing, and the impact at 24 km/h.
+- Attached image, captioned "HT-407 speed against time on the approach, with the beacon, the brakes, the suppressed alert and the impact marked" (file attachments/Haul_truck_operator_fatigued_during_the_approach_to_the_intersection_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
+- Why Investigation diagram D-2026-0332-04, drawn from the Tarrowen roster and the operator's own sleep record, 28/08/2026 matters: Sets the exposure the roster and fatigue objects rest on beside its limits: night 10 of 14, 02:47 in the window of lowest circadian alertness, after crib, with between 5 and 7 hours of sleep recorded before each night.
+- Attached image, captioned "The haul truck operator's swing, the night 10 shift and the sleep recorded before each night" (file attachments/Haul_truck_operator_fatigued_during_the_approach_to_the_intersection_2.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 
 ## Considered and not found contributing
 
 Each of these was examined and is NOT a contributing factor, whatever its arrows on the map; its full record is under its own heading above. The report must still mention each one, say that it was considered, and explain from the reason recorded why it was not found to be contributing. Never describe one as having caused or contributed to the occurrence.
 
 - Ramp surface wet or slippery at and above the intersection (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: Three independent sources agree: the weather record, the surface as examined, and the deceleration actually achieved, which is the figure the truck achieves dry.
+- Light vehicle driver impaired by a medication when he drove out of the spur (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: The screen is explained by the laboratory's result and the physician's confirmation of a prescribed treatment within its tolerances, and nothing in the record points the other way.
 - Airborne dust on the ramp above the intersection during the truck's approach (other factor that increased risk; Existence Pass - likely / Influence Fail - not shown to have contributed (say that a contribution was not shown; never give it a probability word, and never say it did not contribute)): reason recorded at Influence: Failed: a contribution is not shown. The case against is strong. What keeps it on the map rather than dropped is that the sighting is inferred from the last steady data point and the survey, not recorded, so the record cannot exclude dust costing a fraction of a second at the edge of the lights. The report owes the reader this reasoning rather than silence.
 - Service brakes delivered less than their tested deceleration during the stop (excluded hypothesis; Existence Fail - not supported by the evidence (say it was not supported; never give it a probability word, and never say the opposite is true) / Influence Not tested): reason recorded at Existence: Two performance tests either side of the occurrence and the occurrence download itself agree to within 5 per cent, and no defect history exists.
 
@@ -3292,6 +3674,12 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     The impact and the push took the truck to about 20 km/h, and it came to rest
     about seven seconds after the collision.
     
+    On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+    about 14 m travelled in the 1.4 second response and about 68 m braking at
+    0.78 m/s2. Braking at the same rate from the point at which the beacon came
+    into view, with no response time at all, would still have ended in a
+    collision, at about 17 km/h.
+    
     Road network: the FMS in-cab map for the Stage 4 pit was last published on
     24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
     31/07/2026. The in-cab display therefore showed the main ramp with no
@@ -3407,6 +3795,12 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     The impact and the push took the truck to about 20 km/h, and it came to rest
     about seven seconds after the collision.
     
+    On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+    about 14 m travelled in the 1.4 second response and about 68 m braking at
+    0.78 m/s2. Braking at the same rate from the point at which the beacon came
+    into view, with no response time at all, would still have ended in a
+    collision, at about 17 km/h.
+    
     Road network: the FMS in-cab map for the Stage 4 pit was last published on
     24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
     31/07/2026. The in-cab display therefore showed the main ramp with no
@@ -3453,6 +3847,21 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     HT-407 damage is confined to the front left bumper, the left mudguard and
     the lower two steps of the access ladder. There is no damage above the
     bumper line.
+    
+    Photograph log, extract. The full set is held under INV-2026-0332-SCENE;
+    three are filed as evidence:
+    
+    - P-03, 12/08/2026 06:24 local, at first light: the scene looking up-ramp
+      from below the light vehicle's rest position, with LV-118 on its left
+      side against the inner windrow, HT-407 stopped beyond it, and the spur
+      mouth and the crest behind.
+    - P-41, 13/08/2026 02:47 local, the night sight line check made with the
+      survey pickup, the ramp closed to traffic: the view from the operator's
+      seat of a sister 220 t class truck, at the 5.80 m eye height, 53 m up-ramp
+      of the spur mouth, headlights on, with a light vehicle and its beacon
+      standing in the spur approach.
+    - P-27, 13/08/2026 14:20 local, LV-118 after recovery, in the light
+      vehicle quarantine bay: the right side.
     ```
     Investigator note: Scene examination, RL 312 intersection
 
@@ -3593,6 +4002,136 @@ Each of these was examined and is NOT a contributing factor, whatever its arrows
     injuries were stable and the patient was conscious throughout.
     ```
     Investigator note: Emergency response log and post-incident review
+- 12/08/2026 03:32 [Fitness for work testing] Post-occurrence testing begins: the truck operator and the supervisor test negative (established) - Under the fitness for work procedure. The truck operator's breath test at 03:32 read 0.000 g/100 mL and his oral fluid screen at 03:36 was negative; the night shift supervisor's tests at 03:44 and 03:48 were the same. [Location: Gatehouse testing room] [Source: Operator record: Site testing record FFW-2026-0332]
+  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+    ```
+    **Record reference:** FFW-2026-0332
+    **Procedure:** Bindarra Fitness for Work procedure BIN-FFW-002 revision 6,
+    clause 8, post-incident testing. Every person directly involved in a
+    High-rated occurrence is tested as soon as practicable and, where injured,
+    only with the treating clinician's agreement that collection will not delay
+    treatment.
+    **Collector:** Night shift security supervisor, an accredited collector
+    under clause 4.2.
+    **Method:** Breath alcohol by a calibrated evidential breath analyser.
+    Drugs by an on-site oral fluid screening device, cut-off 50 µg/L for
+    amphetamine-type substances; a non-negative screen is split, sealed and sent
+    for laboratory confirmation under chain of custody, with a confirmation
+    cut-off of 25 µg/L.
+    
+    | Person | Place | Alcohol | Oral fluid screen | Result |
+    | --- | --- | --- | --- | --- |
+    | Haul truck operator, HT-407 | Gatehouse testing room | 03:32 local, 0.000 g/100 mL | 03:36 local, negative for all classes | Negative |
+    | Night shift supervisor | Gatehouse testing room | 03:44 local, 0.000 g/100 mL | 03:48 local, negative for all classes | Negative |
+    | Light vehicle driver, LV-118 | Surface medical facility | Breath test not attempted on the paramedic's advice (chest injury); tested on the oral fluid sample in the laboratory | Collected 03:58 local, read 04:06 local, non-negative for amphetamine-type substances, negative for all other classes | Sent for confirmation |
+    
+    Collector's notes. The light vehicle driver consented to collection, and the
+    mines rescue paramedic agreed it would not delay his treatment. Before the
+    screen was read he declared on the collection form that he takes a
+    prescribed medication, which he named. Analgesia given at the scene was
+    inhaled methoxyflurane only, which the screening panel does not test for.
+    The sample was split and sealed in his presence at 04:10 local and left
+    site with the courier at 09:15 local on 12/08/2026.
+    ```
+    Investigator note: Site testing record FFW-2026-0332, post-occurrence drug and alcohol testing
+  - Supporting file: attachments/Timeline_Post_occurrence_testing_begins_the_truck_operator_and_the_supervisor_test_negative_1.png (written beside this collation)
+    Investigator note: Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved
+- 12/08/2026 03:58 [Fitness for work testing] The light vehicle driver's oral fluid screen reads non-negative (established) - Collected at the surface medical facility at 03:58 and read at 04:06: non-negative for amphetamine-type substances. He had declared a prescribed medication before it was read. No breath test, on the paramedic's advice; the sample was sealed for laboratory confirmation. [Location: Surface medical facility] [Source: Operator record: Site testing record FFW-2026-0332]
+  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+    ```
+    **Record reference:** FFW-2026-0332
+    **Procedure:** Bindarra Fitness for Work procedure BIN-FFW-002 revision 6,
+    clause 8, post-incident testing. Every person directly involved in a
+    High-rated occurrence is tested as soon as practicable and, where injured,
+    only with the treating clinician's agreement that collection will not delay
+    treatment.
+    **Collector:** Night shift security supervisor, an accredited collector
+    under clause 4.2.
+    **Method:** Breath alcohol by a calibrated evidential breath analyser.
+    Drugs by an on-site oral fluid screening device, cut-off 50 µg/L for
+    amphetamine-type substances; a non-negative screen is split, sealed and sent
+    for laboratory confirmation under chain of custody, with a confirmation
+    cut-off of 25 µg/L.
+    
+    | Person | Place | Alcohol | Oral fluid screen | Result |
+    | --- | --- | --- | --- | --- |
+    | Haul truck operator, HT-407 | Gatehouse testing room | 03:32 local, 0.000 g/100 mL | 03:36 local, negative for all classes | Negative |
+    | Night shift supervisor | Gatehouse testing room | 03:44 local, 0.000 g/100 mL | 03:48 local, negative for all classes | Negative |
+    | Light vehicle driver, LV-118 | Surface medical facility | Breath test not attempted on the paramedic's advice (chest injury); tested on the oral fluid sample in the laboratory | Collected 03:58 local, read 04:06 local, non-negative for amphetamine-type substances, negative for all other classes | Sent for confirmation |
+    
+    Collector's notes. The light vehicle driver consented to collection, and the
+    mines rescue paramedic agreed it would not delay his treatment. Before the
+    screen was read he declared on the collection form that he takes a
+    prescribed medication, which he named. Analgesia given at the scene was
+    inhaled methoxyflurane only, which the screening panel does not test for.
+    The sample was split and sealed in his presence at 04:10 local and left
+    site with the courier at 09:15 local on 12/08/2026.
+    ```
+    Investigator note: Site testing record FFW-2026-0332, post-occurrence drug and alcohol testing
+  - Supporting file: attachments/Timeline_The_light_vehicle_driver_s_oral_fluid_screen_reads_non_negative_1.png (written beside this collation)
+    Investigator note: Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved
+
+**After the occurrence**
+
+- 17/08/2026 [Fitness for work testing] The laboratory confirms a prescribed medication within its tolerances (established) - Report TOX-26-08812: amphetamine 164 µg/L, dextro-isomer only, within the 20 to 450 µg/L range for therapeutic use; methamphetamine, MDMA and ethanol not detected. [Location: Contracted laboratory] [Source: Operator record: Laboratory report TOX-26-08812]
+  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+    ```
+    **Laboratory:** Yarrandale Analytical Toxicology, an accredited workplace
+    testing laboratory.
+    **Received:** 13/08/2026, seals intact, chain of custody complete.
+    **Reported:** 17/08/2026.
+    **Specimen:** Oral fluid, sample A of FFW-2026-0332, collected 12/08/2026
+    03:58 local.
+    
+    | Analyte | Result | Confirmation cut-off |
+    | --- | --- | --- |
+    | Ethanol | Not detected | 0.01 g/100 mL |
+    | Amphetamine | 164 µg/L, dextro-isomer only | 25 µg/L |
+    | Methamphetamine | Not detected | 25 µg/L |
+    | MDMA | Not detected | 25 µg/L |
+    | All other classes on the panel | Not detected | as listed on page 2 |
+    
+    Interpretation. Amphetamine was confirmed, present as the dextro-isomer
+    only, which is the form supplied as a prescribed medication and not the
+    form found in illicit amphetamine or as a metabolite of methamphetamine. No
+    methamphetamine was detected. The concentration of 164 µg/L is within the
+    range of 20 to 450 µg/L the laboratory's reference data gives for oral fluid
+    during therapeutic use at prescribed doses. The result is consistent with
+    use of the medication the donor declared at collection, and is within the
+    tolerances for that prescribed medication. A concentration in oral fluid
+    does not by itself establish or exclude impairment.
+    ```
+    Investigator note: Laboratory confirmation report TOX-26-08812, the light vehicle driver's oral fluid sample
+  - Supporting file: attachments/Timeline_The_laboratory_confirms_a_prescribed_medication_within_its_tolerances_1.png (written beside this collation)
+    Investigator note: Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved
+- 24/08/2026 [Fitness for work testing] The treating physician confirms the treatment (established) - Released with the driver's written consent. The physician confirms the treatment on a stable dose, taken as prescribed, and that it is not considered likely to have impaired him or affected his driving. [Location: Not applicable] [Source: Operator record: Treating physician's letter of 24/08/2026]
+  - Supporting extract (verbatim record of the source; may be quoted, and reproduce any figure exactly as it appears):
+    ```
+    **Dated:** 24/08/2026
+    **From:** The driver's treating general practitioner
+    **To:** Lead investigator, ORR-OCC-2026-0332
+    **Requested:** By the investigation on 21/08/2026, with the driver's written
+    consent given at interview that day, limited to the questions below.
+    
+    > I confirm that my patient has been under my care since 2019 and is
+    > treated for a diagnosed condition with dexamfetamine, at a stable daily
+    > dose that has not changed in more than two years. He has told me he took
+    > his usual dose on the afternoon of 11/08/2026, before his shift, as
+    > prescribed. I have reviewed the laboratory report TOX-26-08812 and the
+    > level found is consistent with that dose.
+    >
+    > In my opinion the medication, taken as prescribed at this dose, is not
+    > considered likely to have impaired him or to have affected his ability to
+    > drive safely on the night of 11 to 12/08/2026. He has had no side effects
+    > on this medication that bear on driving, and I have no concerns about his
+    > fitness to drive or to work.
+    >
+    > I have answered only the questions put to me and have not disclosed any
+    > other health information.
+    ```
+    Investigator note: Treating physician's letter of 24/08/2026
+  - Supporting file: attachments/Timeline_The_treating_physician_confirms_the_treatment_1.png (written beside this collation)
+    Investigator note: Post-occurrence drug and alcohol testing: results for the three people tested and how the non-negative screen was resolved
 
 ## Interviews
 
@@ -3982,6 +4521,12 @@ back to is that I should have had more than forty metres.
   applied the collision speed would have been 37 km/h rather than 24 km/h.
   The impact and the push took the truck to about 20 km/h, and it came to rest
   about seven seconds after the collision.
+  
+  On the recorded figures the truck needed about 82 m to stop from 37 km/h:
+  about 14 m travelled in the 1.4 second response and about 68 m braking at
+  0.78 m/s2. Braking at the same rate from the point at which the beacon came
+  into view, with no response time at all, would still have ended in a
+  collision, at about 17 km/h.
   
   Road network: the FMS in-cab map for the Stage 4 pit was last published on
   24/07/2026. It does not contain the RL 312 dewatering spur, which was cut on
