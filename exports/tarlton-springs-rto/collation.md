@@ -8,7 +8,7 @@ Where an object's arrows are listed one by one, each is its own Influence test. 
 
 Standard of proof: "Likely or probable", under which a proposition is taken as established where the evidence makes it likely or higher.
 
-Generated: 2026-12-28T13:11:50.346Z
+Generated: 2026-12-31T13:18:14.776Z
 
 ## Sources requested for this section that are empty
 
@@ -286,7 +286,7 @@ One line per object that leads, through other such objects, to the critical even
 - Attached image, captioned "The northern perimeter fence at the 1,050 m mark as found on the site visit of 23/06/2026, in an illustration: the failed section and the animal pad through it" (file attachments/Failed_northern_fence_left_unrepaired_through_three_budget_rounds_1.png, written beside this collation; it is printed in the report as a figure: cite it only by the number the FIGURES list gives it). You cannot see this image: rely only on the caption.
 - Led to: Two kangaroos crossed the strip onto the sealed runway
 - Safety actions recorded against it:
-  - [proactive] Aerodrome operator funded works register item WR-221 out of the 2026 contingency and programmed the 140 m northern boundary fence replacement for 09/2026, with a temporary electric wire installed on 25/06/2026. (Aerodrome Reporting Officer, Tarlton Springs), In progress, 2026-06-25
+  - [proactive] The aerodrome operator funded works register item WR-221 from its 2026 contingency and programmed the replacement of the 140 m northern boundary fence for September 2026. A temporary electric wire was installed on 25 June 2026. (Aerodrome Reporting Officer, Tarlton Springs), In progress, 2026-06-25
 
 ### Evening service approved without reopening the daylight-only risk assessment
 - Lane: Organisational Influences
@@ -410,7 +410,7 @@ One line per object that leads, through other such objects, to the critical even
   ```
 - Led to: Roll in darkness, 5 minutes after last light, with no moon
 - Safety actions recorded against it:
-  - [action taken] Evening Tarlton Springs service suspended after the occurrence. (Head of Flying Operations), In place, 2026-06-19
+  - [action taken] The evening Tarlton Springs service was suspended after the occurrence. (Head of Flying Operations), In place, 2026-06-19
 
 ### Inspection after last light required only where a wildlife strike was reported in 24 months
 - Lane: Risk Controls
@@ -476,7 +476,7 @@ One line per object that leads, through other such objects, to the critical even
   ```
 - Led to: No runway inspection requested before departing after last light
 - Safety actions recorded against it:
-  - [action taken] Appendix 8A amended by temporary revision TR-2026-04 on 26/06/2026 to list Tarlton Springs, so the Part A 8.14.2 inspection requirement applies to every departure there after last light pending the permanent change. (Head of Flying Operations), Closed, 2026-06-26
+  - [action taken] Appendix 8A was amended by temporary revision TR-2026-04 on 26 June 2026 to list Tarlton Springs, so the Part A 8.14.2 inspection requirement now applies to every departure from Tarlton Springs after last light until the permanent change is made. (Head of Flying Operations), Closed, 2026-06-26
   - [recommendation] That the operator replace the Appendix 8A listing criterion so an aerodrome is listed on wildlife exposure rather than on a reported strike, and add a route risk assessment trigger for any aerodrome first operated into after last light. The present criterion can only be met by the occurrence the control exists to prevent, so no aerodrome can be listed before a strike has happened there. (Investigator in charge), Open, response due 30/09/2026, 2026-07-02
 
 ### No training or guidance for a runway obstruction during the take-off roll
@@ -2438,7 +2438,7 @@ No document put it in either pilot's mind.
 ### Flight crew fatigued at the time of the take-off
 - Lane: Local Conditions
 - Tests: Existence Fail - could not be determined (say it could not be determined; never give it a probability word) / Influence Not tested / Importance Not tested
-- Note on Existence: Could not be determined, and closed as undetermined rather than dropped or promoted: the evidence available cannot settle it either way. 'Tired' after 11 hours is what both crew said, and it is not the same as fatigued to a degree that degrades performance; the recorded performance argues against that, and no other evidence reaches it. Settling it would need a detailed fatigue assessment, with sleep history and the duty pattern before 18/06, which was judged not required: even had Existence passed, Influence would fail, because every mechanism fatigue would have had to work through here is contradicted by recorded data, and the one decision it could plausibly have touched, not requesting an inspection, was never prompted by any document.
+- Note on Existence: Could not be determined, and closed as undetermined rather than dropped or promoted: the evidence available cannot settle it either way. 'Tired' after 11 hours is what both crew said, and it is not the same as fatigued to a degree that degrades performance; the recorded performance argues against that, and no other evidence reaches it. Settling it would need a detailed fatigue assessment, with sleep history and the duty pattern before 18/06, which was judged not required: even if the crew were fatigued, every way fatigue could have affected this occurrence is contradicted by recorded data, and the one decision it could plausibly have touched, not requesting an inspection, was never prompted by any document.
 - Finalised: yes, closed as undetermined
 - Points on Existence (rating, and the evidence each came from):
   - F1 [supports; from: Crew records and duty record, 18/06/2026] The take-off was 11 hours into the duty, on the fifth sector, at 17:30 local after a 06:30 sign-on.

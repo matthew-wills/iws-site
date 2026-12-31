@@ -121,6 +121,17 @@
   font-weight: 600;
 }
 
+/* A [NOT ESTABLISHED: ...] marker in the Draft report page's editor
+   (issue #1874): the same marker, in bold, picked whole by a click and
+   removed by a double-click while the section is editable. */
+.md__marker--gap {
+  font-weight: 700;
+}
+
+.ProseMirror[contenteditable="true"] .md__marker--gap {
+  cursor: pointer;
+}
+
 /* The Interview Synopsis Tool's [[? ... ]] uncertainty marker: red,
    distinct from the amber drafting-pipeline markers above, since this
    is something the investigator resolves by editing the text. */
@@ -213,6 +224,14 @@
 .md__figure {
   margin: 16px 0 20px;
   text-align: center;
+}
+
+/* The figure picked on the Draft report page (issue #1859): outlined,
+   its strip standing on its top edge. */
+.md__figure--selected {
+  position: relative;
+  outline: 2px solid var(--chrome-accent, #2563eb);
+  outline-offset: 2px;
 }
 
 .md__figure img {
